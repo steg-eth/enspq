@@ -1,0 +1,55 @@
+<dialog id="shortcut-guide" aria-labelledby="shortcut-title">
+ <div class="guide-title">
+  <h2 id="shortcut-title" tabindex="-1" autofocus>Keyboard shortcuts</h2>
+  <button type="button" class="srb" aria-label="Close keyboard shortcuts"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4.5 4.5l11 11m0-11l-11 11"/></svg></button>
+ </div>
+ <div class="guide-body">
+  <div><h3 id="guide-nav">Navigation</h3>
+   <dl aria-labelledby="guide-nav">
+    <div><dt>Switch views<span class="guide-hint guide-views"><span>Report</span><span>Atlas</span><span>Ledger</span></span></dt>
+   <dd aria-label="Shift plus left or right arrow"><kbd class="chip pcl">Shift</kbd> + <kbd class="chip pcl" aria-label="Left arrow"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 8H2.5M7.5 3l-5 5 5 5"/></svg></kbd> / <kbd class="chip pcl" aria-label="Right arrow"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M8.5 3l5 5-5 5"/></svg></kbd></dd></div>
+    <div><dt>Previous or next<span class="guide-hint">Section, card or layer</span></dt><dd aria-label="Left or right arrow"><kbd class="chip pcl" aria-label="Left arrow"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 8H2.5M7.5 3l-5 5 5 5"/></svg></kbd> / <kbd class="chip pcl" aria-label="Right arrow"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M8.5 3l5 5-5 5"/></svg></kbd></dd></div>
+    <div><dt>Return to the start</dt><dd aria-label="Shift plus up arrow"><kbd class="chip pcl">Shift</kbd> + <kbd class="chip pcl" aria-label="Up arrow"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 13.5v-11M3 7.5l5-5 5 5"/></svg></kbd></dd></div>
+    <div><dt>Move focus</dt><dd aria-label="Tab or Shift plus Tab"><kbd class="chip pcl">Tab</kbd> / <kbd class="chip pcl">Shift</kbd> + <kbd class="chip pcl">Tab</kbd></dd></div>
+   </dl>
+  </div>
+  <div><h3 id="guide-controls">Search and controls</h3>
+   <dl aria-labelledby="guide-controls">
+    <div><dt>Search this view<span class="guide-hint">Report text, Atlas cards or files</span></dt><dd><kbd class="chip pcl">/</kbd></dd></div>
+    <div><dt>Open the first result<span class="guide-hint">Expands the first Ledger match</span></dt><dd><kbd class="chip pcl">Enter</kbd></dd></div>
+    <div><dt>Change the weather</dt><dd><kbd class="chip pcl">W</kbd></dd></div>
+    <div><dt>Play or pause the music</dt><dd><kbd class="chip pcl">M</kbd></dd></div>
+    <div><dt>Switch light and dark mode</dt><dd><kbd class="chip pcl">D</kbd></dd></div>
+   </dl>
+  </div>
+ </div>
+ <div class="guide-foot">
+  <span><kbd class="chip pcl">?</kbd> Reopen this guide</span>
+  <span><kbd class="chip pcl">Esc</kbd> Close search, menus or dialogs</span>
+ </div>
+</dialog>
+<script>
+(()=>{
+ const guide=document.getElementById('shortcut-guide');
+ const key='pq-shortcuts-seen-v1';
+ const demo=new URL(location.href).searchParams.has('shortcuts');
+ let seen=false;
+ try{seen=localStorage.getItem(key)==='1'}catch{}
+ guide.addEventListener('click',event=>{
+  if(event.target.closest('button')){guide.close();return}
+  if(event.target!==guide)return;
+  const r=guide.getBoundingClientRect();
+  if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)guide.close();
+ });
+ guide.addEventListener('close',()=>{
+  guide.scrollTop=0;
+  try{localStorage.setItem(key,'1')}catch{}
+  if(demo){
+   const url=new URL(location.href);
+   url.searchParams.delete('shortcuts');
+   history.replaceState(history.state,'',url);
+  }
+ });
+ if(demo||(!seen&&!['rain','mist','clouds'].some(key=>new URLSearchParams(location.search).has(key))))guide.showModal();
+})();
+</script>

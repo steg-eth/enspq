@@ -1,0 +1,176 @@
+[
+ {
+  "card_key": "E2-T8",
+  "field": "one_liner",
+  "old_text_in_data_package": "The library code that hashes names, keys and interface IDs, mostly with Keccak-256 and some SHA-1. A quantum computer barely weakens Keccak-256, and ordinary computers can already make SHA-1 collisions.",
+  "new_text": "The library code that hashes names, keys and interface IDs, mostly with Keccak-256. A quantum computer barely weakens Keccak-256."
+ },
+ {
+  "card_key": "E2-T8",
+  "field": "function",
+  "old_text_in_data_package": "ENS app libraries use hash functions (mostly Keccak-256) for names, lookup keys and interface IDs, and ensjs uses SHA-1 when it checks DNS import proofs (DS type 1).",
+  "new_text": "ENS app libraries use hash functions (mostly Keccak-256) for names, lookup keys and interface IDs."
+ },
+ {
+  "card_key": "E2-T8",
+  "field": "classical_exposure",
+  "old_text_in_data_package": "No report affects Keccak-256 or SHA-256, and ethereum.org recommends Keccak-256 for the future. SHA-1 is the exception: ordinary computers can already make SHA-1 collisions (1 use here).",
+  "new_text": "No report affects Keccak-256 or SHA-256, and ethereum.org recommends Keccak-256 for the future."
+ },
+ {
+  "card_key": "A6-T3",
+  "field": "one_liner",
+  "old_text_in_data_package": "The scripts that installed the DNSSEC contract, the DNS registrar and the suffix list. They ran from one deployer wallet, controlled by one secp256k1 key.",
+  "new_text": "The scripts that installed the DNSSEC contract, the DNS registrar and the suffix list. They ran from more than one account (a deployer and an owner, and one script with its own account), controlled by secp256k1 keys."
+ },
+ {
+  "card_key": "B8-T3",
+  "field": "attack_surface",
+  "old_text_in_data_package": "Only what a deployer account still controls.",
+  "new_text": "Whatever a deployer account still controls, and the role, token-holder and naming checks held by other wallets."
+ },
+ {
+  "card_key": "A6-T2",
+  "field": "function",
+  "old_text_in_data_package": "The owner of the DNSSEC contract can replace the code that checks each signature type. The owner of the ENS root can replace the contract the DNS registrar trusts and its list of allowed suffixes. Who may claim a web name comes from a DNS text record that DNSSEC proves.",
+  "new_text": "The owner of the DNSSEC contract can replace the code that checks each signature type. The owner of the ENS root can replace the registrar's list of allowed suffixes. Who may claim a web name comes from a DNS text record that DNSSEC proves."
+ },
+ {
+  "card_key": "A3-T3",
+  "field": "one_liner",
+  "old_text_in_data_package": "The scripts that installed the Name Wrapper and its image service. They ran from one deployer wallet, controlled by one secp256k1 key.",
+  "new_text": "The scripts that installed the Name Wrapper and its image service. They ran from two accounts, a deployer and an owner, controlled by secp256k1 keys."
+ },
+ {
+  "card_key": "E2-T1",
+  "field": "function",
+  "old_text_in_data_package": "go-ens signs and checks transactions with secp256k1. One library package is published with signed build records (Sigstore).",
+  "new_text": "go-ens signs and checks transactions with secp256k1. Four library packages are published with signed build records (Sigstore)."
+ },
+ {
+  "card_key": "E2-T9",
+  "field": "one_liner",
+  "old_text_in_data_package": "The library code that reads and writes the public-key record (EIP-619, ENSIP-5). That record holds one secp256k1 key, and has no room for another key type.",
+  "new_text": "The library code that reads and writes the public-key record (EIP-619). That record holds one secp256k1 key, and has no room for another key type."
+ },
+ {
+  "card_key": "E2-T9",
+  "field": "function",
+  "old_text_in_data_package": "go-ens reads and writes the public-key record format (EIP-619 and ENSIP-5).",
+  "new_text": "go-ens reads and writes the public-key record format (EIP-619)."
+ },
+ {
+  "card_key": "E1-T9",
+  "field": "function",
+  "old_text_in_data_package": "The apps read and copy the public-key record when they move a name to a new resolver.",
+  "new_text": "The apps read the public-key record when they move a name to a new resolver. They do not copy it: a move to the V2 PermissionedResolver drops it, and a resolver replacement is blocked when the source has one."
+ },
+ {
+  "card_key": "E1-T7",
+  "field": "function",
+  "old_text_in_data_package": "The apps and their servers hold shared secrets: login sessions (HS256 tokens) issued after wallet sign-in, and API keys for The Graph, SendGrid, Rhinestone, Crowdin and others.",
+  "new_text": "The apps and their servers hold shared secrets: login sessions (HS256 tokens) issued after wallet sign-in, and API keys for The Graph, SendGrid, Crowdin and others. The manager server also signs short-lived Rhinestone access tokens with a P-256 private key (ES256)."
+ },
+ {
+  "card_key": "E1-T7",
+  "field": "one_liner",
+  "old_text_in_data_package": "The app and server code that uses login-session tokens (HS256) and API keys for The Graph, SendGrid, Rhinestone and others. Most are read from the environment. This is not a quantum risk.",
+  "new_text": "The app and server code that uses login-session tokens (HS256) and API keys for The Graph, SendGrid and others. Most are read from the environment. It also signs Rhinestone access tokens with a P-256 key (ES256) and verifies Telegram login tokens signed with RS256. A quantum computer breaks both."
+ },
+ {
+  "card_key": "B7-T1",
+  "field": "boundaries",
+  "old_text_in_data_package": "This is library code; the risk depends on where ENSv2 calls it (see \"HCAOwnerAndSessionValidator and HCASignatureLib\" and \"L2ReverseRegistrar._validateSignature\").",
+  "new_text": "This is library code. ENSv2's own contracts do not call it; only the Nexus library does."
+ },
+ {
+  "card_key": "B3-T3",
+  "field": "claim_title",
+  "old_text_in_data_package": "The account that deployed the contract",
+  "new_text": "The account, its owner, or an account it names can set its primary name"
+ },
+ {
+  "card_key": "B3-T3",
+  "field": "one_liner",
+  "old_text_in_data_package": "A deploy step for primary names. It sends from a deployer wallet, controlled by one secp256k1 key.",
+  "new_text": "A library that decides who may set an account's primary name. It accepts the account itself, the contract's owner, or an account the contract names. It compares addresses, not signatures."
+ },
+ {
+  "card_key": "B3-T3",
+  "field": "function",
+  "old_text_in_data_package": "A deploy step for primary names sends from a deployer account.",
+  "new_text": "isNamer accepts the account itself. For a contract account it also accepts the address returned by owner() and any address that isContractNamer approves. requireNamer reverts if none applies."
+ },
+ {
+  "card_key": "B3-T3",
+  "field": "failure_mode",
+  "old_text_in_data_package": "Someone could work out a deployer account's private key and act as that account.",
+  "new_text": "Someone could work out the private key of an account that is allowed to name, such as a contract's owner, and set its primary name."
+ },
+ {
+  "card_key": "B3-T3",
+  "field": "attack_surface",
+  "old_text_in_data_package": "Only what a deployer account still controls.",
+  "new_text": "The primary names of accounts whose owner or namer is a wallet."
+ },
+ {
+  "card_key": "B3-T3",
+  "field": "boundaries",
+  "old_text_in_data_package": "The findings do not say whether any deployer account still holds a role. A check of the contracts on the blockchain would answer it.",
+  "new_text": "The library does not show which wallets are owners or namers of a given account. A check of the contracts on the blockchain would answer it."
+ },
+ {
+  "card_key": "E1-T3",
+  "field": "claim_title",
+  "old_text_in_data_package": "The NFT renderer trusts messages by which website they come from",
+  "new_text": "The app trusts a saved migration checkpoint only after checking it on chain"
+ },
+ {
+  "card_key": "E1-T3",
+  "field": "one_liner",
+  "old_text_in_data_package": "The NFT renderer check that accepts messages by website origin, not by signature. It uses no cryptography a quantum computer weakens.",
+  "new_text": "The app saves a migration-completion checkpoint in the browser and checks it against the chain before trusting it. It uses no cryptography a quantum computer weakens."
+ },
+ {
+  "card_key": "E1-T3",
+  "field": "function",
+  "old_text_in_data_package": "The commemorative NFT renderer accepts messages and frames by their website origin, not by a signature.",
+  "new_text": "After a name migration, the app saves a checkpoint in the browser: the transaction hash, the name and a keccak-256 fingerprint of the destination contracts. Before trusting it, the app reads the transaction and the registry from the chain and checks that the call upgraded the name and that the owner matches."
+ },
+ {
+  "card_key": "E1-T3",
+  "field": "attack_surface",
+  "old_text_in_data_package": "Interfere with NFT image export.",
+  "new_text": "The checkpoint saved in browser storage. The app treats it as untrusted until the chain check passes."
+ },
+ {
+  "card_key": "E1-T3",
+  "field": "classical_exposure",
+  "old_text_in_data_package": "A bug in the origin check would be a web-security issue.",
+  "new_text": "A bug in the checkpoint check would be an app-logic issue."
+ },
+ {
+  "card_key": "C2-T6",
+  "field": "one_liner",
+  "old_text_in_data_package": "The checkers that read L2 state from one rollup contract on Ethereum, fixed at deployment. They inherit whatever breaks that L2 chain's own proofs, such as BN254 on Linea.",
+  "new_text": "The checkers that confirm an L2 chain's state against commitments on Ethereum, using one rollup contract fixed at deployment. They depend on that chain's own proofs, such as BN254 on Linea."
+ },
+ {
+  "card_key": "C2-T6",
+  "field": "function",
+  "old_text_in_data_package": "Each proof checker reads the L2 state root from one rollup contract on Ethereum (OP, Arbitrum, Linea or Scroll), fixed when the checker was deployed.",
+  "new_text": "Each proof checker confirms L2 state against a commitment on Ethereum, using one rollup contract fixed when the checker was deployed. Linea and Scroll checkers read a finalized state root. The OP checker verifies a supplied root against an L1 output commitment. The Arbitrum checker verifies an L2 block header against a rollup assertion."
+ },
+ {
+  "card_key": "C2-BN254",
+  "field": "claim_title",
+  "old_text_in_data_package": "The Linea, Scroll and zkSync proofs ENS trusts are checked on L1 with BN254",
+  "new_text": "The Linea and Scroll proofs ENS trusts, and the zkSync proofs its gateway library supports, are checked on L1 with BN254"
+ },
+ {
+  "card_key": "C2-BN254",
+  "field": "function",
+  "old_text_in_data_package": "Linea, Scroll and zkSync prove their L2 state to Ethereum with zero-knowledge proofs. Their Ethereum contracts check those proofs over the BN254 curve. ENS's proof gateways for these chains start from those state roots.",
+  "new_text": "Linea, Scroll and zkSync prove their L2 state to Ethereum with zero-knowledge proofs. Their Ethereum contracts check those proofs over the BN254 curve. ENS has proof gateways for Linea and Scroll, and its gateway library also supports zkSync."
+ }
+]

@@ -1,0 +1,5084 @@
+{
+"need": 483,
+"today": 234,
+"rows": [
+{
+"repo": "ensdomains/apps-monorepo",
+"path": ".github/workflows/release-portal.yml",
+"sha": "74fc733646c839046bd753dc1d0064f11a4bd4e6",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"F3-T1",
+"F3-T5"
+],
+"n": 2,
+"layer": "F"
+},
+{
+"repo": "ensdomains/apps-monorepo",
+"path": "apps/manager/src/features/migration/commemorative-nft/contract.ts",
+"sha": "74fc733646c839046bd753dc1d0064f11a4bd4e6",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E1-T2"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/apps-monorepo",
+"path": "apps/manager/src/features/migration/components/revokeMigrationApproval.ts",
+"sha": "74fc733646c839046bd753dc1d0064f11a4bd4e6",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E1-T2"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/apps-monorepo",
+"path": "apps/manager/src/features/migration/service/graceRenewal.ts",
+"sha": "74fc733646c839046bd753dc1d0064f11a4bd4e6",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E1-T2"
+],
+"n": 2,
+"layer": "E"
+},
+{
+"repo": "ensdomains/apps-monorepo",
+"path": "apps/manager/src/features/notifications/data/queries/auth.ts",
+"sha": "74fc733646c839046bd753dc1d0064f11a4bd4e6",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E1-T2"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/apps-monorepo",
+"path": "apps/manager/src/features/profile/service/profileImageUpload.ts",
+"sha": "74fc733646c839046bd753dc1d0064f11a4bd4e6",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E1-T2"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/apps-monorepo",
+"path": "apps/manager/src/features/register-v2/service/l2FundingSource.ts",
+"sha": "74fc733646c839046bd753dc1d0064f11a4bd4e6",
+"act": "user-wallet",
+"g": [
+"o",
+"Multi",
+"Arbitrum, Base and Optimism"
+],
+"td": false,
+"st": null,
+"cards": [
+"E1-T2"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/apps-monorepo",
+"path": "apps/manager/src/features/wallet/service/leftoverFunds.ts",
+"sha": "74fc733646c839046bd753dc1d0064f11a4bd4e6",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E1-T2"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/apps-monorepo",
+"path": "apps/manager/src/lib/smart-account/issueRhinestoneAccessToken.ts",
+"sha": "74fc733646c839046bd753dc1d0064f11a4bd4e6",
+"act": "app-release",
+"g": [
+"o",
+"Rhinestone",
+"Rhinestone"
+],
+"td": false,
+"st": null,
+"cards": [
+"E1-T4"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/apps-monorepo",
+"path": "apps/portal/src/features/dns-import/queries/getDnsImportData.ts",
+"sha": "74fc733646c839046bd753dc1d0064f11a4bd4e6",
+"act": "dao-swappable",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"E1-T1"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/apps-monorepo",
+"path": "apps/portal/src/features/dnssec-debug/constants.ts",
+"sha": "74fc733646c839046bd753dc1d0064f11a4bd4e6",
+"act": "app-release",
+"g": [
+"o",
+"DNS root",
+"the DNS root"
+],
+"td": false,
+"st": null,
+"cards": [
+"E1-T6"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/apps-monorepo",
+"path": "apps/portal/src/features/dnssec-debug/utils/crypto.ts",
+"sha": "74fc733646c839046bd753dc1d0064f11a4bd4e6",
+"act": "app-release",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"E1-T1"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/apps-monorepo",
+"path": "apps/portal/src/features/reverse-resolution/hooks/useSetL2ReverseName.ts",
+"sha": "74fc733646c839046bd753dc1d0064f11a4bd4e6",
+"act": "user-wallet",
+"g": [
+"o",
+"Multi",
+"Arbitrum, Base, Linea, Optimism and Scroll"
+],
+"td": false,
+"st": null,
+"cards": [
+"E1-T2"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/apps-monorepo",
+"path": "packages/smart-account/src/providers/rhinestone/l2-bridge.ts",
+"sha": "74fc733646c839046bd753dc1d0064f11a4bd4e6",
+"act": "user-wallet",
+"g": [
+"o",
+"Multi",
+"Arbitrum, Base and Optimism"
+],
+"td": false,
+"st": null,
+"cards": [
+"E1-T1"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/apps-monorepo",
+"path": "packages/smart-account/src/providers/rhinestone/revoke-sessions.ts",
+"sha": "74fc733646c839046bd753dc1d0064f11a4bd4e6",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E1-T2"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/apps-monorepo",
+"path": "packages/smart-account/src/providers/rhinestone/session.ts",
+"sha": "74fc733646c839046bd753dc1d0064f11a4bd4e6",
+"act": "redeploy",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"E1-T1"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/apps-monorepo",
+"path": "packages/transaction-manager/src/actors/eoa-batch-transport.actor.ts",
+"sha": "74fc733646c839046bd753dc1d0064f11a4bd4e6",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E1-T2"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/apps-monorepo",
+"path": "packages/transaction-manager/src/actors/eoa-transport.actor.ts",
+"sha": "74fc733646c839046bd753dc1d0064f11a4bd4e6",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E1-T2"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/apps-monorepo",
+"path": "packages/transaction-manager/src/actors/warp-transport.actor.ts",
+"sha": "74fc733646c839046bd753dc1d0064f11a4bd4e6",
+"act": "redeploy",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"E1-T1"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/apps-monorepo",
+"path": "packages/transaction-manager/src/helpers/hca-funding-approval.ts",
+"sha": "74fc733646c839046bd753dc1d0064f11a4bd4e6",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E1-T2"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/apps-monorepo",
+"path": "packages/transaction-manager/src/helpers/hca-usdc-permit.ts",
+"sha": "74fc733646c839046bd753dc1d0064f11a4bd4e6",
+"act": "app-release",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E1-T1"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/apps-monorepo",
+"path": "packages/transaction-manager/src/machines/registration/registration.hca.actors.ts",
+"sha": "74fc733646c839046bd753dc1d0064f11a4bd4e6",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E1-T1"
+],
+"n": 2,
+"layer": "E"
+},
+{
+"repo": "ensdomains/apps-monorepo",
+"path": "packages/transaction-manager/src/machines/registration/withheld-867d42cb8c00.actors.ts",
+"sha": "74fc733646c839046bd753dc1d0064f11a4bd4e6",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E1-T2"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/apps-monorepo",
+"path": "workers/api-worker/src/app/routes/webhook/sendgrid.ts",
+"sha": "74fc733646c839046bd753dc1d0064f11a4bd4e6",
+"act": "app-release",
+"g": [
+"o",
+"SendGrid",
+"SendGrid"
+],
+"td": false,
+"st": null,
+"cards": [
+"E1-T1"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/apps-monorepo",
+"path": "workers/api-worker/src/services/auth/helpers.ts",
+"sha": "74fc733646c839046bd753dc1d0064f11a4bd4e6",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E1-T1"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/apps-monorepo",
+"path": "workers/api-worker/src/services/auth/index.ts",
+"sha": "74fc733646c839046bd753dc1d0064f11a4bd4e6",
+"act": "app-release",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E1-T4"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/apps-monorepo",
+"path": "workers/api-worker/src/services/delivery/push.ts",
+"sha": "74fc733646c839046bd753dc1d0064f11a4bd4e6",
+"act": "app-release",
+"g": [
+"o",
+"The Web Push standard",
+"the Web Push standard"
+],
+"td": false,
+"st": null,
+"cards": [
+"E1-T1",
+"E1-T4"
+],
+"n": 2,
+"layer": "E"
+},
+{
+"repo": "ensdomains/apps-monorepo",
+"path": "workers/api-worker/src/services/telegram/oidc.ts",
+"sha": "74fc733646c839046bd753dc1d0064f11a4bd4e6",
+"act": "app-release",
+"g": [
+"o",
+"Telegram",
+"Telegram"
+],
+"td": false,
+"st": null,
+"cards": [
+"E1-T1"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/lib/ens-contracts/contracts/ccipRead/GatewayProvider.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B7-T2"
+],
+"n": 1,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/lib/ens-contracts/contracts/resolvers/profiles/DNSResolver.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"B7-T2"
+],
+"n": 1,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/lib/ens-contracts/contracts/resolvers/profiles/PubkeyResolver.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "redeploy",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B7-T9"
+],
+"n": 1,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/lib/nexus/contracts/Nexus.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "redeploy",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B5-T1",
+"B5-T2"
+],
+"n": 2,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/lib/nexus/contracts/base/BaseAccount.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "redeploy",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B5-T8"
+],
+"n": 1,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/lib/nexus/contracts/lib/LibPREP.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "redeploy",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"B5-T1"
+],
+"n": 1,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/lib/solady/src/utils/ECDSA.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "redeploy",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B7-T1"
+],
+"n": 6,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/script/migrate.ts",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B6-T3",
+"B6-T8"
+],
+"n": 4,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/script/migration.ts",
+"sha": "48b3e2d39513b9dd32ef1850877a29009bc807b9",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B6-T3"
+],
+"n": 7,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/script/migrations/ownerTx.ts",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B6-T3"
+],
+"n": 1,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/script/migrations/prepareMigration.ts",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B6-T3"
+],
+"n": 1,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/script/migrations/rpc.ts",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B6-T3"
+],
+"n": 1,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/script/preMigration.ts",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B6-T3",
+"B6-T8"
+],
+"n": 2,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/script/prepareMigration.ts",
+"sha": "48b3e2d39513b9dd32ef1850877a29009bc807b9",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B6-T3"
+],
+"n": 1,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/src/access-control/EnhancedAccessControl.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B8-T3"
+],
+"n": 2,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/src/dns/DNSTLDResolver.sol",
+"sha": "db889488ec132c7c974102b1df424cbe7a7cb51d",
+"act": "dao-swappable",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B4-T1"
+],
+"n": 2,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/src/dns/DNSTXTResolver.sol",
+"sha": "48b3e2d39513b9dd32ef1850877a29009bc807b9",
+"act": "redeploy",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B4-T9"
+],
+"n": 1,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/src/dns/TemporaryDNSRegistrar.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B4-T2"
+],
+"n": 1,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/src/erc1155/ERC1155Singleton.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B8-T3"
+],
+"n": 2,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/src/hca/HCAFundingSessionValidator.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "redeploy",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": "planned",
+"cards": [
+"B5-T1",
+"B5-T2"
+],
+"n": 2,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/src/hca/HCAOwnerAndSessionValidator.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "redeploy",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B5-T1"
+],
+"n": 8,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/src/hca/StandaloneHCAFactory.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B5-T2"
+],
+"n": 1,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/src/hca/StandaloneSingleOwnerHCA.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"B5-T2"
+],
+"n": 1,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/src/hca/libraries/HCASignatureLib.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "redeploy",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B5-T1"
+],
+"n": 1,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/src/hca/libraries/HCASmartSessionLib.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "redeploy",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B5-T1"
+],
+"n": 1,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/src/migration/MigrationHelper.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"B6-T3"
+],
+"n": 1,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/src/migration/UnlockedMigrationController.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B6-T3"
+],
+"n": 1,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/src/registrar/AbstractETHRegistrar.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B1-T2"
+],
+"n": 1,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/src/registrar/ETHRenewerV1.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B1-T2"
+],
+"n": 2,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/src/registrar/StandardRentPriceOracle.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B1-T2"
+],
+"n": 3,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/src/registry/BoxedURIRenderer.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B1-T2"
+],
+"n": 1,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/src/registry/PermissionedRegistry.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B1-T2"
+],
+"n": 13,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/src/registry/StaticURIRenderer.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B1-T2"
+],
+"n": 1,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/src/registry/UserRegistry.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"B1-T2"
+],
+"n": 1,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/src/registry/WrapperRegistry.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"B1-T2"
+],
+"n": 2,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/src/resolver/PermissionedResolver.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "redeploy",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B2-T2",
+"B2-T8",
+"B2-T9"
+],
+"n": 21,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/src/resolver/PublicResolverV2.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "redeploy",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B2-T2",
+"B2-T8",
+"B2-T9"
+],
+"n": 7,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/src/reverse-registrar/DefaultReverseRegistrarAdapter.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "redeploy",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B3-T2"
+],
+"n": 3,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/src/reverse-registrar/L2ReverseRegistrar.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "user-wallet",
+"g": [
+"o",
+"Multi",
+"Arbitrum, Base, Linea, Optimism and Scroll"
+],
+"td": false,
+"st": "planned",
+"cards": [
+"B3-T1",
+"B3-T2"
+],
+"n": 8,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/src/reverse-registrar/L2ReverseRegistrarWithMigration.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "operator-config",
+"g": [
+"r",
+"ENS multisig",
+null
+],
+"td": true,
+"st": "planned",
+"cards": [
+"B3-T2",
+"B3-T8"
+],
+"n": 2,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/src/reverse-registrar/ReverseRegistrarAdapter.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "redeploy",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B3-T2"
+],
+"n": 3,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/src/reverse-registrar/libraries/AccountNamerLib.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"B3-T3"
+],
+"n": 1,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/src/universalResolver/UpgradableUniversalResolverProxy.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B2-T2"
+],
+"n": 2,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/src/utils/ContractNamer.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B8-T3"
+],
+"n": 2,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "contracts/src/utils/PermissionedAddressSet.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B8-T3"
+],
+"n": 2,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "sub/ensdomains/ens-contracts@f0151aa/contracts/dnssec-oracle/DNSSEC.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "dao-swappable",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B8-T1",
+"B8-T6"
+],
+"n": 2,
+"layer": "B"
+},
+{
+"repo": "ensdomains/contracts-v2",
+"path": "sub/ensdomains/ens-contracts@f0151aa/contracts/root/Controllable.sol",
+"sha": "68471ab593858708ba8af390914816972316dea7",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"B8-T2"
+],
+"n": 1,
+"layer": "B"
+},
+{
+"repo": "ensdomains/dnsprovejs",
+"path": ".github/workflows/publish.yml",
+"sha": "06b39dfbed0e03b0f4f69558fa13a4dbf0b05296",
+"act": "outside-only",
+"g": [
+"o",
+"Multi",
+"GitHub and npm"
+],
+"td": false,
+"st": null,
+"cards": [
+"F3-T3"
+],
+"n": 1,
+"layer": "F"
+},
+{
+"repo": "ensdomains/dnsprovejs",
+"path": "src/prove.ts",
+"sha": "06b39dfbed0e03b0f4f69558fa13a4dbf0b05296",
+"act": "app-release",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A6-T1",
+"A6-T6"
+],
+"n": 2,
+"layer": "A"
+},
+{
+"repo": "ensdomains/durin",
+"path": "gateway/src/handlers/getCcipRead.ts",
+"sha": "f19cd3e48f72a8c02cf43dad06002ffebe3e4a46",
+"act": "app-release",
+"g": [
+"r",
+"service operator",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"C1-T1"
+],
+"n": 1,
+"layer": "C"
+},
+{
+"repo": "ensdomains/durin",
+"path": "src/L1Resolver.sol",
+"sha": "f19cd3e48f72a8c02cf43dad06002ffebe3e4a46",
+"act": "operator-config",
+"g": [
+"r",
+"ENS multisig",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"C1-T2"
+],
+"n": 3,
+"layer": "C"
+},
+{
+"repo": "ensdomains/durin",
+"path": "src/L2Registry.sol",
+"sha": "f19cd3e48f72a8c02cf43dad06002ffebe3e4a46",
+"act": "user-wallet",
+"g": [
+"o",
+"Multi",
+"Arbitrum, Base, Celo, Linea, Optimism, Polygon, Scroll and World Chain"
+],
+"td": false,
+"st": null,
+"cards": [
+"C1-T2",
+"C1-T8"
+],
+"n": 2,
+"layer": "C"
+},
+{
+"repo": "ensdomains/durin",
+"path": "src/L2Resolver.sol",
+"sha": "f19cd3e48f72a8c02cf43dad06002ffebe3e4a46",
+"act": "user-wallet",
+"g": [
+"o",
+"Multi",
+"Arbitrum, Base, Celo, Linea, Optimism, Polygon, Scroll and World Chain"
+],
+"td": false,
+"st": null,
+"cards": [
+"C1-T1",
+"C1-T2"
+],
+"n": 5,
+"layer": "C"
+},
+{
+"repo": "ensdomains/ens",
+"path": "contracts/ENSRegistry.sol",
+"sha": "5ea18f062b1eac4b81145dfed073dfb99b692642",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A1-T3"
+],
+"n": 2,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens",
+"path": "contracts/FIFSRegistrar.sol",
+"sha": "5ea18f062b1eac4b81145dfed073dfb99b692642",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": "published",
+"cards": [],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens",
+"path": "contracts/ReverseRegistrar.sol",
+"sha": "5ea18f062b1eac4b81145dfed073dfb99b692642",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-app-v3",
+"path": "src/components/@molecules/ProfileEditor/Avatar/AvatarUpload.tsx",
+"sha": "2a91ebca7d7d3437cd2c42a79748095e42d5ab5a",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E1-T2"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ens-app-v3",
+"path": "src/components/@molecules/ProfileEditor/Header/HeaderUpload.tsx",
+"sha": "2a91ebca7d7d3437cd2c42a79748095e42d5ab5a",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E1-T2"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ens-app-v3",
+"path": "src/components/pages/profile/[name]/registration/steps/Transactions.tsx",
+"sha": "2a91ebca7d7d3437cd2c42a79748095e42d5ab5a",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E1-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ens-app-v3",
+"path": "src/utils/dns/rootKeyRollover/index.ts",
+"sha": "2a91ebca7d7d3437cd2c42a79748095e42d5ab5a",
+"act": "dao-swappable",
+"g": [
+"o",
+"DNS root",
+"the DNS root"
+],
+"td": false,
+"st": null,
+"cards": [
+"E1-T6"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ens-avatar-worker",
+"path": "src/utils/eth.ts",
+"sha": "a62ca626bc421939d6fcc201dbd11f39babb930a",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"F1-T1"
+],
+"n": 2,
+"layer": "F"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/ccipRead/GatewayProvider.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A7-T2"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/dnsregistrar/DNSRegistrar.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "dao-swappable",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A6-T1",
+"A6-T2"
+],
+"n": 7,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/dnsregistrar/OffchainDNSResolver.sol",
+"sha": "76768ccbe1b948c63b06cb0a2579957d539a73d6",
+"act": "dao-swappable",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A6-T1"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/dnsregistrar/SimplePublicSuffixList.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A6-T2"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/dnssec-oracle/DNSSEC.sol",
+"sha": "cbb30e6686b19c7e7a320fb6795c173243bd184d",
+"act": "dao-swappable",
+"g": [
+"o",
+"DNS root",
+"the DNS root"
+],
+"td": false,
+"st": null,
+"cards": [
+"A6-T6"
+],
+"n": 4,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/dnssec-oracle/DNSSECImpl.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "dao-swappable",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A6-T1",
+"A6-T2",
+"A6-T3",
+"A6-T6"
+],
+"n": 7,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/dnssec-oracle/Owned.sol",
+"sha": "cbb30e6686b19c7e7a320fb6795c173243bd184d",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A6-T2",
+"A6-T3"
+],
+"n": 2,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/dnssec-oracle/algorithms/EllipticCurve.sol",
+"sha": "126b7566a40906393cc1a04385e1f41db80abf98",
+"act": "dao-swappable",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A6-T1"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/dnssec-oracle/algorithms/P256SHA256Algorithm.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "dao-swappable",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A6-T1"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/dnssec-oracle/algorithms/RSASHA1Algorithm.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "dao-swappable",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A6-T1",
+"A6-T8"
+],
+"n": 2,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/dnssec-oracle/algorithms/RSASHA256Algorithm.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "dao-swappable",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A6-T6",
+"A6-T8"
+],
+"n": 2,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/ethregistrar/BaseRegistrarImplementation.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A2-T2"
+],
+"n": 5,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/ethregistrar/RegistrarSecurityController.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": "retired",
+"cards": [
+"A2-T2"
+],
+"n": 2,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/legacy/PublicResolver_mainnet_9412610.sol",
+"sha": "0c8057986af9ae956f974c47b8d6375cb369c8d3",
+"act": "redeploy",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A7-T2",
+"A7-T3",
+"A7-T9"
+],
+"n": 3,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/registry/ENSRegistry.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A1-T2",
+"A1-T8"
+],
+"n": 13,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/registry/FIFSRegistrar.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": "published",
+"cards": [
+"A1-T2"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/resolvers/OwnedResolver.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A4-T2"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/resolvers/PublicResolver.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"A4-T2"
+],
+"n": 3,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/resolvers/ResolverBase.sol",
+"sha": "6cb14bb154e359786f0f1efac150e015c65a2a18",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"A4-T2"
+],
+"n": 2,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/resolvers/profiles/ABIResolver.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"A4-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/resolvers/profiles/AddrResolver.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"A4-T2"
+],
+"n": 3,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/resolvers/profiles/ContentHashResolver.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"A4-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/resolvers/profiles/DNSResolver.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"A4-T2",
+"A4-T8"
+],
+"n": 2,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/resolvers/profiles/DataResolver.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"A4-T2"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/resolvers/profiles/InterfaceResolver.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"A4-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/resolvers/profiles/NameResolver.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"A4-T2"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/resolvers/profiles/PubkeyResolver.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "redeploy",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A4-T9"
+],
+"n": 2,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/resolvers/profiles/TextResolver.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"A4-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/reverseRegistrar/DefaultReverseRegistrar.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A5-T2"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/reverseRegistrar/L2ReverseRegistrar.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "user-wallet",
+"g": [
+"o",
+"Multi",
+"Arbitrum, Base, Linea, Optimism and Scroll"
+],
+"td": false,
+"st": null,
+"cards": [
+"A5-T2"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/reverseRegistrar/L2ReverseRegistrarWithMigration.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"ENS multisig",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A5-T2"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/reverseRegistrar/ReverseRegistrar.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A5-T2",
+"A5-T8"
+],
+"n": 2,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/reverseRegistrar/SignatureUtils.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "user-wallet",
+"g": [
+"o",
+"Multi",
+"Ethereum, Arbitrum, Base, Linea, Optimism and Scroll"
+],
+"td": false,
+"st": null,
+"cards": [
+"A5-T1"
+],
+"n": 2,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/reverseResolver/ChainReverseResolver.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A5-T1",
+"A5-T2",
+"A5-T4"
+],
+"n": 3,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/root/Controllable.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A1-T2"
+],
+"n": 3,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/root/Ownable.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A1-T2"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/root/Root.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A1-T2"
+],
+"n": 6,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/root/RootSecurityController.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"ENS multisig",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A1-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/utils/ERC20Recoverable.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A7-T2"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/utils/MigrationHelper.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": "retired",
+"cards": [
+"A7-T2"
+],
+"n": 2,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/utils/UniversalSigValidator.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "user-wallet",
+"g": [
+"o",
+"Multi",
+"Ethereum, Arbitrum, Base, Linea, Optimism and Scroll"
+],
+"td": false,
+"st": null,
+"cards": [
+"A7-T1"
+],
+"n": 2,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/wrapper/Controllable.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A3-T2"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/wrapper/ERC1155Fuse.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"A3-T2"
+],
+"n": 3,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "contracts/wrapper/NameWrapper.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "redeploy",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A3-T2",
+"A3-T8"
+],
+"n": 13,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/dnsregistrar/00_deploy_offchain_dns_resolver.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A6-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/dnsregistrar/05_deploy_public_suffix_list.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A6-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/dnsregistrar/10_deploy_dnsregistrar.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A6-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/dnsregistrar/20_set_tlds.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A6-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/dnssec-oracle/00_deploy_algorithms.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A6-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/dnssec-oracle/00_deploy_digests.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A6-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/dnssec-oracle/10_deploy_oracle.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A6-T3"
+],
+"n": 3,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/ethregistrar/00_deploy_base_registrar_implementation.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A2-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/ethregistrar/00_deploy_registrar_security_controller.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A2-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/ethregistrar/00_setup_base_registrar.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A2-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/ethregistrar/01_deploy_exponential_premium_price_oracle.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A2-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/ethregistrar/02_deploy_legacy_eth_registrar_controller.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A2-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/ethregistrar/03_deploy_wrapped_eth_registrar_controller.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A2-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/ethregistrar/04_deploy_eth_registrar_controller.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A2-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/ethregistrar/05_deploy_static_bulk_renewal.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A2-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/l2/00_deploy_l2_reverse_registrar.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"ENS multisig",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A5-T3"
+],
+"n": 2,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/registry/00_deploy_registry.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A1-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/resolvers/00_deploy_eth_owned_resolver.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A4-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/resolvers/00_deploy_extended_dns_resolver.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A4-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/resolvers/00_deploy_legacy_public_resolver.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A4-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/resolvers/00_deploy_public_resolver.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A4-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/reverseregistrar/00_deploy_reverse_registrar.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A5-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/reverseregistrar/01_deploy_default_reverse_registrar.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A5-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/reverseregistrar/02_deploy_chain_reverse_resolver/00_arbitrum.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A5-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/reverseregistrar/02_deploy_chain_reverse_resolver/00_base.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A5-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/reverseregistrar/02_deploy_chain_reverse_resolver/00_linea.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A5-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/reverseregistrar/02_deploy_chain_reverse_resolver/00_optimism.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A5-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/reverseregistrar/02_deploy_chain_reverse_resolver/00_scroll.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A5-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/root/00_deploy_root.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A1-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/root/00_setup_root.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A1-T3"
+],
+"n": 2,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/root/01_deploy_root_security_controller.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A1-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/utils/00_deploy_batch_gateway_provider.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A7-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/utils/01_deploy_universal_resolver.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A7-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/utils/10_deploy_migration_helper.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A7-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/utils/shared/00_deploy_multicall.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A7-T1",
+"A7-T3"
+],
+"n": 2,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/utils/shared/00_deploy_universal_sig_validator.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A7-T1",
+"A7-T3"
+],
+"n": 3,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/wrapper/00_deploy_static_metadata_service.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A3-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "deploy/wrapper/01_deploy_name_wrapper.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A3-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "npm/@openzeppelin/contracts@4.1.0/access/Ownable.sol",
+"sha": "126b7566a40906393cc1a04385e1f41db80abf98",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A7-T2"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "npm/@openzeppelin/contracts@4.8.3/access/Ownable.sol",
+"sha": "6cb14bb154e359786f0f1efac150e015c65a2a18",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A7-T2"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "npm/@openzeppelin/contracts@4.9.3/access/Ownable.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A7-T2"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "npm/@openzeppelin/contracts@5.1.0/access/Ownable.sol",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A7-T2"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-contracts",
+"path": "tasks/create_l2_safe.ts",
+"sha": "e2287fceb943ba06f4cace5c53bb01fa5c7521f1",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A7-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/ens-metadata-service",
+"path": "src/service/rasterize.ts",
+"sha": "2ba1baa37ac68c7c1f075704134889886f462c20",
+"act": "outside-only",
+"g": [
+"o",
+"Google Cloud",
+"Google Cloud"
+],
+"td": false,
+"st": null,
+"cards": [
+"F1-T0"
+],
+"n": 1,
+"layer": "F"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": ".github/workflows/deploy-docs.yml",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"F3-T1"
+],
+"n": 2,
+"layer": "F"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": ".github/workflows/publish.yml",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "outside-only",
+"g": [
+"o",
+"Multi",
+"GitHub and npm"
+],
+"td": false,
+"st": null,
+"cards": [
+"F3-T3"
+],
+"n": 1,
+"layer": "F"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "package.json",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "app-release",
+"g": [
+"o",
+"Multi",
+"npm and Sigstore"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T1"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/dns/getDnsImportData.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "dao-swappable",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/dns/getDnsOwner.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "outside-only",
+"g": [
+"o",
+"Multi",
+"the DNS root and DNS zone owners"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/dns/importDnsName.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T2"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/wallet/registrar/commitName.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/wallet/registrar/registerName.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/wallet/registrar/renewName.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/wallet/resolver/setAbiRecord.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/wallet/resolver/setAddressRecord.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/wallet/resolver/setContentHashRecord.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/wallet/resolver/setTextRecord.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/wallet/v1/nameWrapper/setChildFuses.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/wallet/v1/nameWrapper/setFuses.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/wallet/v1/nameWrapper/unwrapName.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/wallet/v1/nameWrapper/wrapName.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/wallet/v1/registry/createSubname.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/wallet/v1/registry/deleteSubname.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/wallet/v1/registry/setResolver.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/wallet/v1/registry/transferName.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/wallet/v1/resolver/clearRecords.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/wallet/v1/resolver/setRecords.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/wallet/v1/reverseRegistrar/setPrimaryName.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/wallet/v2/accessControl/revokeRoles.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/wallet/v2/registry/createSubname.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/wallet/v2/registry/deleteSubname.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/wallet/v2/registry/deleteSubnames.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/wallet/v2/registry/setParent.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/wallet/v2/registry/setResolver.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/wallet/v2/registry/setSubregistry.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/wallet/v2/resolver/grantResolverRoles.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/wallet/v2/resolver/linkToNode.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/wallet/v2/resolver/linkToRecord.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/wallet/v2/resolver/revokeResolverRoles.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/wallet/v2/resolver/setRecords.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/wallet/v2/verifiableFactory/deploySubregistry.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/ensjs/src/actions/wallet/v2/verifiableFactory/deployVerifiableProxy.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/ensjs",
+"path": "packages/react/src/query/writeEnsRecords.ts",
+"sha": "dc18f742a351faa83123ee52074ea9c5b35ab3f2",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T2"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/go-ens",
+"path": "call.go",
+"sha": "22a6893d30da1aa14e896526d691b0d1b0aa9f98",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T1",
+"E2-T2"
+],
+"n": 2,
+"layer": "E"
+},
+{
+"repo": "ensdomains/go-ens",
+"path": "contracts/v1/resolver/contract.go",
+"sha": "22a6893d30da1aa14e896526d691b0d1b0aa9f98",
+"act": "redeploy",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"E2-T9"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/go-ens",
+"path": "contracts/v2/publicresolver/contract.go",
+"sha": "22a6893d30da1aa14e896526d691b0d1b0aa9f98",
+"act": "redeploy",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"E2-T9"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/go-ens",
+"path": "util/signer.go",
+"sha": "22a6893d30da1aa14e896526d691b0d1b0aa9f98",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T1",
+"E2-T2"
+],
+"n": 2,
+"layer": "E"
+},
+{
+"repo": "ensdomains/go-ens",
+"path": "v1/name.go",
+"sha": "22a6893d30da1aa14e896526d691b0d1b0aa9f98",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"E2-T8"
+],
+"n": 1,
+"layer": "E"
+},
+{
+"repo": "ensdomains/governance-contracts",
+"path": "contracts/ENSGovernor.sol",
+"sha": "5a6e46e8dec518bfba46ac47a68b7baae96b2163",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"D1-T1",
+"D1-T2",
+"D1-T8"
+],
+"n": 4,
+"layer": "D"
+},
+{
+"repo": "ensdomains/governance-contracts",
+"path": "contracts/ENSToken.sol",
+"sha": "5a6e46e8dec518bfba46ac47a68b7baae96b2163",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"D1-T1",
+"D1-T2",
+"D1-T5",
+"D1-T8"
+],
+"n": 8,
+"layer": "D"
+},
+{
+"repo": "ensdomains/governance-contracts",
+"path": "contracts/ERC20MultiDelegate.sol",
+"sha": "5a6e46e8dec518bfba46ac47a68b7baae96b2163",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"D1-T2"
+],
+"n": 4,
+"layer": "D"
+},
+{
+"repo": "ensdomains/governance-contracts",
+"path": "contracts/MerkleAirdrop.sol",
+"sha": "5a6e46e8dec518bfba46ac47a68b7baae96b2163",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": "retired",
+"cards": [
+"D1-T2"
+],
+"n": 1,
+"layer": "D"
+},
+{
+"repo": "ensdomains/governance-contracts",
+"path": "contracts/TimelockController.sol",
+"sha": "5a6e46e8dec518bfba46ac47a68b7baae96b2163",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"D1-T8"
+],
+"n": 1,
+"layer": "D"
+},
+{
+"repo": "ensdomains/governance-contracts",
+"path": "contracts/TokenLock.sol",
+"sha": "5a6e46e8dec518bfba46ac47a68b7baae96b2163",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"D1-T2"
+],
+"n": 2,
+"layer": "D"
+},
+{
+"repo": "ensdomains/governance-contracts",
+"path": "contracts/TokenStream.sol",
+"sha": "5a6e46e8dec518bfba46ac47a68b7baae96b2163",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"D1-T2"
+],
+"n": 2,
+"layer": "D"
+},
+{
+"repo": "ensdomains/governance-contracts",
+"path": "deploy/00_timelock.js",
+"sha": "5a6e46e8dec518bfba46ac47a68b7baae96b2163",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"D1-T3"
+],
+"n": 1,
+"layer": "D"
+},
+{
+"repo": "ensdomains/governance-contracts",
+"path": "deploy/00_token.js",
+"sha": "5a6e46e8dec518bfba46ac47a68b7baae96b2163",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"D1-T3"
+],
+"n": 1,
+"layer": "D"
+},
+{
+"repo": "ensdomains/governance-contracts",
+"path": "deploy/10_governor.js",
+"sha": "5a6e46e8dec518bfba46ac47a68b7baae96b2163",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"D1-T3"
+],
+"n": 1,
+"layer": "D"
+},
+{
+"repo": "ensdomains/governance-contracts",
+"path": "deploy/10_multi_delegate.js",
+"sha": "5a6e46e8dec518bfba46ac47a68b7baae96b2163",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"D1-T3"
+],
+"n": 1,
+"layer": "D"
+},
+{
+"repo": "ensdomains/governance-contracts",
+"path": "deploy/10_tokenlock.js",
+"sha": "5a6e46e8dec518bfba46ac47a68b7baae96b2163",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"D1-T3"
+],
+"n": 1,
+"layer": "D"
+},
+{
+"repo": "ensdomains/governance-contracts",
+"path": "deploy/10_utility_contract.js",
+"sha": "5a6e46e8dec518bfba46ac47a68b7baae96b2163",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"D1-T3"
+],
+"n": 1,
+"layer": "D"
+},
+{
+"repo": "ensdomains/governance-contracts",
+"path": "deploy/20_distribute_tokens.js",
+"sha": "5a6e46e8dec518bfba46ac47a68b7baae96b2163",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"D1-T3"
+],
+"n": 1,
+"layer": "D"
+},
+{
+"repo": "ensdomains/governance-contracts",
+"path": "deploy/30_set_merkle_root.js",
+"sha": "5a6e46e8dec518bfba46ac47a68b7baae96b2163",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"D1-T3"
+],
+"n": 1,
+"layer": "D"
+},
+{
+"repo": "ensdomains/governance-contracts",
+"path": "deploy/40_transfer_ownership.js",
+"sha": "5a6e46e8dec518bfba46ac47a68b7baae96b2163",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"D1-T3"
+],
+"n": 1,
+"layer": "D"
+},
+{
+"repo": "ensdomains/governance-contracts",
+"path": "deploy/50_ep2_airdrop.js",
+"sha": "5a6e46e8dec518bfba46ac47a68b7baae96b2163",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"D1-T3"
+],
+"n": 1,
+"layer": "D"
+},
+{
+"repo": "ensdomains/governance-contracts",
+"path": "hardhat.config.js",
+"sha": "5a6e46e8dec518bfba46ac47a68b7baae96b2163",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"D1-T3"
+],
+"n": 1,
+"layer": "D"
+},
+{
+"repo": "ensdomains/multi-delegate",
+"path": "apps/web/src/screens/Manage.tsx",
+"sha": "9e273e9d35f3d8ba57567b516a53aa2d45c74d19",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"D1-T8"
+],
+"n": 3,
+"layer": "D"
+},
+{
+"repo": "ensdomains/offchain-resolver",
+"path": "packages/gateway-worker/src/server.ts",
+"sha": "099b7e9827899efcf064e71b7125f7b4fc2e342f",
+"act": "app-release",
+"g": [
+"r",
+"service operator",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"C1-T1"
+],
+"n": 1,
+"layer": "C"
+},
+{
+"repo": "ensdomains/offchain-resolver",
+"path": "packages/gateway/src/server.ts",
+"sha": "099b7e9827899efcf064e71b7125f7b4fc2e342f",
+"act": "app-release",
+"g": [
+"r",
+"service operator",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"C1-T1"
+],
+"n": 1,
+"layer": "C"
+},
+{
+"repo": "ensdomains/primary-name-gateway",
+"path": "packages/contracts/src/L2ReverseResolver.sol",
+"sha": "5f175435af7a448d9ec8f0970bc150d5a8f54e8b",
+"act": "redeploy",
+"g": [
+"o",
+"Multi",
+"Ethereum, Base, Linea, Optimism and Scroll"
+],
+"td": false,
+"st": "planned",
+"cards": [
+"A5-T4"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/primary-name-gateway",
+"path": "packages/contracts/src/op/OPBatchInboxVerifier.sol",
+"sha": "5f175435af7a448d9ec8f0970bc150d5a8f54e8b",
+"act": "redeploy",
+"g": [
+"o",
+"Multi",
+"Ethereum, Base and Optimism"
+],
+"td": false,
+"st": null,
+"cards": [
+"A5-T1"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/primary-name-gateway",
+"path": "packages/contracts/src/op/OPBlob.sol",
+"sha": "5f175435af7a448d9ec8f0970bc150d5a8f54e8b",
+"act": "redeploy",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"A5-T4"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/primary-name-gateway",
+"path": "packages/registrar-indexer/src/inbox.ts",
+"sha": "5f175435af7a448d9ec8f0970bc150d5a8f54e8b",
+"act": "outside-only",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"A5-T4"
+],
+"n": 2,
+"layer": "A"
+},
+{
+"repo": "ensdomains/reverse-record-setter",
+"path": "packages/api/src/routes/reverse.ts",
+"sha": "8a14a939be0c54cdab6d9291c0bcfeea7f4749b5",
+"act": "app-release",
+"g": [
+"r",
+"service operator",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A5-T1"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/reverse-record-setter",
+"path": "packages/frontend/src/components/ReverseRecordForm.tsx",
+"sha": "8a14a939be0c54cdab6d9291c0bcfeea7f4749b5",
+"act": "user-wallet",
+"g": [
+"o",
+"Multi",
+"Arbitrum, Base, Linea, Optimism and Scroll"
+],
+"td": false,
+"st": null,
+"cards": [
+"A5-T1"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/root",
+"path": "contracts/Controllable.sol",
+"sha": "212f8d2635d97ca4c64222a6056e69a9b006ee39",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"F5-T2"
+],
+"n": 1,
+"layer": "F"
+},
+{
+"repo": "ensdomains/root",
+"path": "contracts/Ownable.sol",
+"sha": "212f8d2635d97ca4c64222a6056e69a9b006ee39",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"F5-T2"
+],
+"n": 1,
+"layer": "F"
+},
+{
+"repo": "ensdomains/tldclaims",
+"path": "contracts/TLDToken.sol",
+"sha": "bbad4cd4be7157084c965dfdcd9ab60785ca3c4e",
+"act": "operator-config",
+"g": [
+"r",
+"ENS multisig",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A6-T2",
+"A6-T8"
+],
+"n": 3,
+"layer": "A"
+},
+{
+"repo": "ensdomains/tldclaims",
+"path": "hardhat.config.js",
+"sha": "bbad4cd4be7157084c965dfdcd9ab60785ca3c4e",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A6-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/tldclaims",
+"path": "npm/@ensdomains/ens@0.6.0/contracts/ENSRegistry.sol",
+"sha": "bbad4cd4be7157084c965dfdcd9ab60785ca3c4e",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A6-T2",
+"A6-T8"
+],
+"n": 2,
+"layer": "A"
+},
+{
+"repo": "ensdomains/tldclaims",
+"path": "npm/@ensdomains/root@0.2.0/contracts/Controllable.sol",
+"sha": "bbad4cd4be7157084c965dfdcd9ab60785ca3c4e",
+"act": "operator-config",
+"g": [
+"r",
+"ENS DAO",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A6-T2"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/tldclaims",
+"path": "npm/@ensdomains/root@0.2.0/contracts/Ownable.sol",
+"sha": "bbad4cd4be7157084c965dfdcd9ab60785ca3c4e",
+"act": "operator-config",
+"g": [
+"r",
+"ENS multisig",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A6-T2"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/tldclaims",
+"path": "npm/@openzeppelin/contracts@4.0.0/token/ERC721/ERC721.sol",
+"sha": "bbad4cd4be7157084c965dfdcd9ab60785ca3c4e",
+"act": "user-wallet",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"A6-T2"
+],
+"n": 3,
+"layer": "A"
+},
+{
+"repo": "ensdomains/tldclaims",
+"path": "scripts/deploy.js",
+"sha": "bbad4cd4be7157084c965dfdcd9ab60785ca3c4e",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"A6-T3"
+],
+"n": 1,
+"layer": "A"
+},
+{
+"repo": "ensdomains/unruggable-gateways",
+"path": "contracts/AbstractVerifier.sol",
+"sha": "7426ac57509e2023a673956439eed29998d2e371",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"C2-T3"
+],
+"n": 1,
+"layer": "C"
+},
+{
+"repo": "ensdomains/unruggable-gateways",
+"path": "contracts/InteractiveVerifier.sol",
+"sha": "7426ac57509e2023a673956439eed29998d2e371",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": "published",
+"cards": [
+"C2-T5"
+],
+"n": 1,
+"layer": "C"
+},
+{
+"repo": "ensdomains/unruggable-gateways",
+"path": "contracts/linea/LineaVerifier.sol",
+"sha": "7426ac57509e2023a673956439eed29998d2e371",
+"act": "outside-only",
+"g": [
+"o",
+"Linea",
+"Linea"
+],
+"td": false,
+"st": null,
+"cards": [
+"C2-T6"
+],
+"n": 1,
+"layer": "C"
+},
+{
+"repo": "ensdomains/unruggable-gateways",
+"path": "contracts/linea/UnfinalizedLineaVerifier.sol",
+"sha": "7426ac57509e2023a673956439eed29998d2e371",
+"act": "outside-only",
+"g": [
+"o",
+"Multi",
+"Ethereum and Linea"
+],
+"td": false,
+"st": "published",
+"cards": [
+"C2-T6"
+],
+"n": 1,
+"layer": "C"
+},
+{
+"repo": "ensdomains/unruggable-gateways",
+"path": "contracts/op/OPFaultGameFinder.sol",
+"sha": "7426ac57509e2023a673956439eed29998d2e371",
+"act": "outside-only",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"C2-T3"
+],
+"n": 1,
+"layer": "C"
+},
+{
+"repo": "ensdomains/unruggable-gateways",
+"path": "contracts/scroll/ScrollVerifier.sol",
+"sha": "7426ac57509e2023a673956439eed29998d2e371",
+"act": "outside-only",
+"g": [
+"o",
+"Scroll",
+"Scroll"
+],
+"td": false,
+"st": null,
+"cards": [
+"C2-T5"
+],
+"n": 1,
+"layer": "C"
+},
+{
+"repo": "ensdomains/unruggable-gateways",
+"path": "contracts/trusted/LazyOwnable.sol",
+"sha": "7426ac57509e2023a673956439eed29998d2e371",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": "published",
+"cards": [
+"C2-T2"
+],
+"n": 1,
+"layer": "C"
+},
+{
+"repo": "ensdomains/unruggable-gateways",
+"path": "contracts/trusted/LazyTrustedVerifier.sol",
+"sha": "7426ac57509e2023a673956439eed29998d2e371",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": "published",
+"cards": [
+"C2-T1"
+],
+"n": 1,
+"layer": "C"
+},
+{
+"repo": "ensdomains/unruggable-gateways",
+"path": "contracts/zksync/ZKSyncVerifier.sol",
+"sha": "7426ac57509e2023a673956439eed29998d2e371",
+"act": "outside-only",
+"g": [
+"o",
+"ZKsync",
+"ZKsync"
+],
+"td": false,
+"st": "published",
+"cards": [
+"C2-T5"
+],
+"n": 1,
+"layer": "C"
+},
+{
+"repo": "ensdomains/unruggable-gateways",
+"path": "scripts/deploy.ts",
+"sha": "7426ac57509e2023a673956439eed29998d2e371",
+"act": "operator-config",
+"g": [
+"r",
+"Maintainers",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"C2-T3"
+],
+"n": 1,
+"layer": "C"
+},
+{
+"repo": "ensdomains/unruggable-gateways",
+"path": "src/TrustedRollup.ts",
+"sha": "7426ac57509e2023a673956439eed29998d2e371",
+"act": "app-release",
+"g": [
+"r",
+"service operator",
+null
+],
+"td": true,
+"st": null,
+"cards": [
+"C2-T5"
+],
+"n": 1,
+"layer": "C"
+},
+{
+"repo": "ensdomains/unruggable-gateways",
+"path": "src/linea/UnfinalizedLineaRollup.ts",
+"sha": "7426ac57509e2023a673956439eed29998d2e371",
+"act": "outside-only",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"C2-T4"
+],
+"n": 1,
+"layer": "C"
+},
+{
+"repo": "ensdomains/unruggable-gateways",
+"path": "src/scroll/EuclidRollup.ts",
+"sha": "7426ac57509e2023a673956439eed29998d2e371",
+"act": "app-release",
+"g": [
+"o",
+"Ethereum",
+"Ethereum"
+],
+"td": false,
+"st": null,
+"cards": [
+"C2-T4"
+],
+"n": 1,
+"layer": "C"
+},
+{
+"repo": "Public ENS websites",
+"path": "app.ens.domains",
+"sha": "live",
+"act": "outside-only",
+"g": [
+"o",
+"Browsers and CAs",
+"browsers and certificate authorities"
+],
+"td": false,
+"st": null,
+"cards": [
+"F4-T7"
+],
+"n": 1,
+"layer": "F"
+},
+{
+"repo": "Public ENS websites",
+"path": "blog.ens.domains",
+"sha": "live",
+"act": "outside-only",
+"g": [
+"o",
+"Browsers and CAs",
+"browsers and certificate authorities"
+],
+"td": false,
+"st": null,
+"cards": [
+"F4-T7"
+],
+"n": 1,
+"layer": "F"
+},
+{
+"repo": "Public ENS websites",
+"path": "ccip-v2.ens.xyz",
+"sha": "live",
+"act": "outside-only",
+"g": [
+"o",
+"Browsers and CAs",
+"browsers and certificate authorities"
+],
+"td": false,
+"st": null,
+"cards": [
+"F4-T7"
+],
+"n": 1,
+"layer": "F"
+},
+{
+"repo": "Public ENS websites",
+"path": "ccip-v3.ens.xyz",
+"sha": "live",
+"act": "outside-only",
+"g": [
+"o",
+"Browsers and CAs",
+"browsers and certificate authorities"
+],
+"td": false,
+"st": null,
+"cards": [
+"F4-T7"
+],
+"n": 1,
+"layer": "F"
+},
+{
+"repo": "Public ENS websites",
+"path": "discuss.ens.domains",
+"sha": "live",
+"act": "outside-only",
+"g": [
+"o",
+"Browsers and CAs",
+"browsers and certificate authorities"
+],
+"td": false,
+"st": null,
+"cards": [
+"F4-T7"
+],
+"n": 1,
+"layer": "F"
+},
+{
+"repo": "Public ENS websites",
+"path": "dnssec-oracle.ens.domains",
+"sha": "live",
+"act": "outside-only",
+"g": [
+"o",
+"Browsers and CAs",
+"browsers and certificate authorities"
+],
+"td": false,
+"st": null,
+"cards": [
+"F4-T7"
+],
+"n": 1,
+"layer": "F"
+},
+{
+"repo": "Public ENS websites",
+"path": "docs.ens.domains",
+"sha": "live",
+"act": "outside-only",
+"g": [
+"o",
+"Browsers and CAs",
+"browsers and certificate authorities"
+],
+"td": false,
+"st": null,
+"cards": [
+"F4-T7"
+],
+"n": 1,
+"layer": "F"
+},
+{
+"repo": "Public ENS websites",
+"path": "ens.domains",
+"sha": "live",
+"act": "outside-only",
+"g": [
+"o",
+"Browsers and CAs",
+"browsers and certificate authorities"
+],
+"td": false,
+"st": null,
+"cards": [
+"F4-T7"
+],
+"n": 1,
+"layer": "F"
+},
+{
+"repo": "Public ENS websites",
+"path": "go.ens.xyz",
+"sha": "live",
+"act": "outside-only",
+"g": [
+"o",
+"Browsers and CAs",
+"browsers and certificate authorities"
+],
+"td": false,
+"st": null,
+"cards": [
+"F4-T7"
+],
+"n": 1,
+"layer": "F"
+},
+{
+"repo": "Public ENS websites",
+"path": "metadata.ens.domains",
+"sha": "live",
+"act": "outside-only",
+"g": [
+"o",
+"Browsers and CAs",
+"browsers and certificate authorities"
+],
+"td": false,
+"st": null,
+"cards": [
+"F4-T7"
+],
+"n": 1,
+"layer": "F"
+}
+]
+}

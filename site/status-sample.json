@@ -1,0 +1,1227 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-15T12:00:00Z",
+ "sample": true,
+ "counts": {
+  "not_started": 260,
+  "in_progress": 2,
+  "merged": 2,
+  "deployed": 2,
+  "retired": 3,
+  "not_yet_deployed": 4,
+  "published_only": 7
+ },
+ "rows": {
+  "ensdomains/apps-monorepo/.github/workflows/release-portal.yml": {
+   "status": "in_progress",
+   "evidence": {
+    "prs": [
+     {
+      "url": "https://github.com/example/example/pull/1",
+      "state": "open",
+      "counted_by": "reviewed"
+     }
+    ]
+   }
+  },
+  "ensdomains/apps-monorepo/apps/manager/src/features/migration/commemorative-nft/contract.ts": {
+   "status": "merged",
+   "evidence": {
+    "prs": [
+     {
+      "url": "https://github.com/example/example/pull/4",
+      "state": "merged",
+      "counted_by": "merged"
+     }
+    ]
+   },
+   "trigger": {
+    "state": "fired",
+    "source": "owner",
+    "link": null
+   }
+  },
+  "ensdomains/apps-monorepo/apps/manager/src/features/migration/components/revokeMigrationApproval.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/apps-monorepo/apps/manager/src/features/migration/service/graceRenewal.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/apps-monorepo/apps/manager/src/features/notifications/data/queries/auth.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/apps-monorepo/apps/manager/src/features/profile/service/profileImageUpload.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/apps-monorepo/apps/manager/src/features/register-v2/service/l2FundingSource.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/apps-monorepo/apps/manager/src/features/wallet/service/leftoverFunds.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/apps-monorepo/apps/manager/src/lib/smart-account/issueRhinestoneAccessToken.ts": {
+   "status": "in_progress",
+   "evidence": {
+    "prs": [
+     {
+      "url": "https://github.com/example/example/pull/2",
+      "state": "open",
+      "counted_by": "opened"
+     }
+    ]
+   }
+  },
+  "ensdomains/apps-monorepo/apps/portal/src/features/dns-import/queries/getDnsImportData.ts": {
+   "status": "merged",
+   "evidence": {
+    "prs": [
+     {
+      "url": "https://github.com/example/example/pull/3",
+      "state": "merged",
+      "counted_by": "merged"
+     }
+    ]
+   }
+  },
+  "ensdomains/apps-monorepo/apps/portal/src/features/dnssec-debug/constants.ts": {
+   "status": "deployed",
+   "evidence": {
+    "prs": [
+     {
+      "url": "https://github.com/example/example/pull/6",
+      "state": "merged",
+      "counted_by": "merged"
+     }
+    ],
+    "deployed": {
+     "by": "owner_mark",
+     "sentence": "Sample: the owner marked the release as live.",
+     "checked_at": "2026-12-15T12:00:00Z"
+    }
+   }
+  },
+  "ensdomains/apps-monorepo/apps/portal/src/features/dnssec-debug/utils/crypto.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/apps-monorepo/apps/portal/src/features/reverse-resolution/hooks/useSetL2ReverseName.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/apps-monorepo/packages/smart-account/src/providers/rhinestone/l2-bridge.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/apps-monorepo/packages/smart-account/src/providers/rhinestone/revoke-sessions.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/apps-monorepo/packages/smart-account/src/providers/rhinestone/session.ts": {
+   "status": "deployed",
+   "evidence": {
+    "prs": [
+     {
+      "url": "https://github.com/example/example/pull/5",
+      "state": "merged",
+      "counted_by": "merged"
+     }
+    ],
+    "deployed": {
+     "by": "chain_check",
+     "sentence": "Sample: the contract returns a verifier for the new algorithm.",
+     "checked_at": "2026-12-15T12:00:00Z"
+    }
+   }
+  },
+  "ensdomains/apps-monorepo/packages/transaction-manager/src/actors/eoa-batch-transport.actor.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/apps-monorepo/packages/transaction-manager/src/actors/eoa-transport.actor.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/apps-monorepo/packages/transaction-manager/src/actors/warp-transport.actor.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/apps-monorepo/packages/transaction-manager/src/helpers/hca-funding-approval.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/apps-monorepo/packages/transaction-manager/src/helpers/hca-usdc-permit.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/apps-monorepo/packages/transaction-manager/src/machines/registration/registration.hca.actors.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/apps-monorepo/packages/transaction-manager/src/machines/registration/withheld-867d42cb8c00.actors.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/apps-monorepo/workers/api-worker/src/app/routes/webhook/sendgrid.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/apps-monorepo/workers/api-worker/src/services/auth/helpers.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/apps-monorepo/workers/api-worker/src/services/auth/index.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/apps-monorepo/workers/api-worker/src/services/delivery/push.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/apps-monorepo/workers/api-worker/src/services/telegram/oidc.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/lib/ens-contracts/contracts/ccipRead/GatewayProvider.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/lib/ens-contracts/contracts/resolvers/profiles/DNSResolver.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/lib/ens-contracts/contracts/resolvers/profiles/PubkeyResolver.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/lib/nexus/contracts/Nexus.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/lib/nexus/contracts/base/BaseAccount.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/lib/nexus/contracts/lib/LibPREP.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/lib/solady/src/utils/ECDSA.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/script/migrate.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/script/migration.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/script/migrations/ownerTx.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/script/migrations/prepareMigration.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/script/migrations/rpc.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/script/preMigration.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/script/prepareMigration.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/src/access-control/EnhancedAccessControl.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/src/dns/DNSTLDResolver.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/src/dns/DNSTXTResolver.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/src/dns/TemporaryDNSRegistrar.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/src/erc1155/ERC1155Singleton.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/src/hca/HCAFundingSessionValidator.sol": {
+   "status": "not_yet_deployed",
+   "evidence": {
+    "audit": true
+   }
+  },
+  "ensdomains/contracts-v2/contracts/src/hca/HCAOwnerAndSessionValidator.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/src/hca/StandaloneHCAFactory.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/src/hca/StandaloneSingleOwnerHCA.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/src/hca/libraries/HCASignatureLib.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/src/hca/libraries/HCASmartSessionLib.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/src/migration/MigrationHelper.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/src/migration/UnlockedMigrationController.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/src/registrar/AbstractETHRegistrar.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/src/registrar/ETHRenewerV1.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/src/registrar/StandardRentPriceOracle.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/src/registry/BoxedURIRenderer.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/src/registry/PermissionedRegistry.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/src/registry/StaticURIRenderer.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/src/registry/UserRegistry.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/src/registry/WrapperRegistry.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/src/resolver/PermissionedResolver.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/src/resolver/PublicResolverV2.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/src/reverse-registrar/DefaultReverseRegistrarAdapter.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/src/reverse-registrar/L2ReverseRegistrar.sol": {
+   "status": "not_yet_deployed",
+   "evidence": {
+    "audit": true
+   }
+  },
+  "ensdomains/contracts-v2/contracts/src/reverse-registrar/L2ReverseRegistrarWithMigration.sol": {
+   "status": "not_yet_deployed",
+   "evidence": {
+    "audit": true
+   }
+  },
+  "ensdomains/contracts-v2/contracts/src/reverse-registrar/ReverseRegistrarAdapter.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/src/reverse-registrar/libraries/AccountNamerLib.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/src/universalResolver/UpgradableUniversalResolverProxy.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/src/utils/ContractNamer.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/contracts/src/utils/PermissionedAddressSet.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/sub/ensdomains/ens-contracts@f0151aa/contracts/dnssec-oracle/DNSSEC.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/contracts-v2/sub/ensdomains/ens-contracts@f0151aa/contracts/root/Controllable.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/dnsprovejs/.github/workflows/publish.yml": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/dnsprovejs/src/prove.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/durin/gateway/src/handlers/getCcipRead.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/durin/src/L1Resolver.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/durin/src/L2Registry.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/durin/src/L2Resolver.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens/contracts/ENSRegistry.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens/contracts/FIFSRegistrar.sol": {
+   "status": "published_only",
+   "evidence": {
+    "audit": true
+   }
+  },
+  "ensdomains/ens/contracts/ReverseRegistrar.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-app-v3/src/components/@molecules/ProfileEditor/Avatar/AvatarUpload.tsx": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-app-v3/src/components/@molecules/ProfileEditor/Header/HeaderUpload.tsx": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-app-v3/src/components/pages/profile/[name]/registration/steps/Transactions.tsx": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-app-v3/src/utils/dns/rootKeyRollover/index.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-avatar-worker/src/utils/eth.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/ccipRead/GatewayProvider.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/dnsregistrar/DNSRegistrar.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/dnsregistrar/OffchainDNSResolver.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/dnsregistrar/SimplePublicSuffixList.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/dnssec-oracle/DNSSEC.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/dnssec-oracle/DNSSECImpl.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/dnssec-oracle/Owned.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/dnssec-oracle/algorithms/EllipticCurve.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/dnssec-oracle/algorithms/P256SHA256Algorithm.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/dnssec-oracle/algorithms/RSASHA1Algorithm.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/dnssec-oracle/algorithms/RSASHA256Algorithm.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/ethregistrar/BaseRegistrarImplementation.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/ethregistrar/RegistrarSecurityController.sol": {
+   "status": "retired",
+   "evidence": {
+    "audit": true
+   }
+  },
+  "ensdomains/ens-contracts/contracts/legacy/PublicResolver_mainnet_9412610.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/registry/ENSRegistry.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/registry/FIFSRegistrar.sol": {
+   "status": "published_only",
+   "evidence": {
+    "audit": true
+   }
+  },
+  "ensdomains/ens-contracts/contracts/resolvers/OwnedResolver.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/resolvers/PublicResolver.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/resolvers/ResolverBase.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/resolvers/profiles/ABIResolver.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/resolvers/profiles/AddrResolver.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/resolvers/profiles/ContentHashResolver.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/resolvers/profiles/DNSResolver.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/resolvers/profiles/DataResolver.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/resolvers/profiles/InterfaceResolver.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/resolvers/profiles/NameResolver.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/resolvers/profiles/PubkeyResolver.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/resolvers/profiles/TextResolver.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/reverseRegistrar/DefaultReverseRegistrar.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/reverseRegistrar/L2ReverseRegistrar.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/reverseRegistrar/L2ReverseRegistrarWithMigration.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/reverseRegistrar/ReverseRegistrar.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/reverseRegistrar/SignatureUtils.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/reverseResolver/ChainReverseResolver.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/root/Controllable.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/root/Ownable.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/root/Root.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/root/RootSecurityController.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/utils/ERC20Recoverable.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/utils/MigrationHelper.sol": {
+   "status": "retired",
+   "evidence": {
+    "audit": true
+   }
+  },
+  "ensdomains/ens-contracts/contracts/utils/UniversalSigValidator.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/wrapper/Controllable.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/wrapper/ERC1155Fuse.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/contracts/wrapper/NameWrapper.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/dnsregistrar/00_deploy_offchain_dns_resolver.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/dnsregistrar/05_deploy_public_suffix_list.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/dnsregistrar/10_deploy_dnsregistrar.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/dnsregistrar/20_set_tlds.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/dnssec-oracle/00_deploy_algorithms.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/dnssec-oracle/00_deploy_digests.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/dnssec-oracle/10_deploy_oracle.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/ethregistrar/00_deploy_base_registrar_implementation.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/ethregistrar/00_deploy_registrar_security_controller.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/ethregistrar/00_setup_base_registrar.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/ethregistrar/01_deploy_exponential_premium_price_oracle.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/ethregistrar/02_deploy_legacy_eth_registrar_controller.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/ethregistrar/03_deploy_wrapped_eth_registrar_controller.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/ethregistrar/04_deploy_eth_registrar_controller.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/ethregistrar/05_deploy_static_bulk_renewal.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/l2/00_deploy_l2_reverse_registrar.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/registry/00_deploy_registry.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/resolvers/00_deploy_eth_owned_resolver.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/resolvers/00_deploy_extended_dns_resolver.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/resolvers/00_deploy_legacy_public_resolver.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/resolvers/00_deploy_public_resolver.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/reverseregistrar/00_deploy_reverse_registrar.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/reverseregistrar/01_deploy_default_reverse_registrar.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/reverseregistrar/02_deploy_chain_reverse_resolver/00_arbitrum.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/reverseregistrar/02_deploy_chain_reverse_resolver/00_base.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/reverseregistrar/02_deploy_chain_reverse_resolver/00_linea.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/reverseregistrar/02_deploy_chain_reverse_resolver/00_optimism.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/reverseregistrar/02_deploy_chain_reverse_resolver/00_scroll.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/root/00_deploy_root.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/root/00_setup_root.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/root/01_deploy_root_security_controller.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/utils/00_deploy_batch_gateway_provider.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/utils/01_deploy_universal_resolver.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/utils/10_deploy_migration_helper.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/utils/shared/00_deploy_multicall.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/utils/shared/00_deploy_universal_sig_validator.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/wrapper/00_deploy_static_metadata_service.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/deploy/wrapper/01_deploy_name_wrapper.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/npm/@openzeppelin/contracts@4.1.0/access/Ownable.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/npm/@openzeppelin/contracts@4.8.3/access/Ownable.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/npm/@openzeppelin/contracts@4.9.3/access/Ownable.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/npm/@openzeppelin/contracts@5.1.0/access/Ownable.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-contracts/tasks/create_l2_safe.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ens-metadata-service/src/service/rasterize.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/.github/workflows/deploy-docs.yml": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/.github/workflows/publish.yml": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/package.json": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/dns/getDnsImportData.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/dns/getDnsOwner.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/dns/importDnsName.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/wallet/registrar/commitName.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/wallet/registrar/registerName.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/wallet/registrar/renewName.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/wallet/resolver/setAbiRecord.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/wallet/resolver/setAddressRecord.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/wallet/resolver/setContentHashRecord.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/wallet/resolver/setTextRecord.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v1/nameWrapper/setChildFuses.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v1/nameWrapper/setFuses.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v1/nameWrapper/unwrapName.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v1/nameWrapper/wrapName.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v1/registry/createSubname.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v1/registry/deleteSubname.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v1/registry/setResolver.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v1/registry/transferName.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v1/resolver/clearRecords.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v1/resolver/setRecords.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v1/reverseRegistrar/setPrimaryName.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v2/accessControl/revokeRoles.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v2/registry/createSubname.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v2/registry/deleteSubname.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v2/registry/deleteSubnames.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v2/registry/setParent.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v2/registry/setResolver.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v2/registry/setSubregistry.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v2/resolver/grantResolverRoles.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v2/resolver/linkToNode.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v2/resolver/linkToRecord.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v2/resolver/revokeResolverRoles.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v2/resolver/setRecords.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v2/verifiableFactory/deploySubregistry.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v2/verifiableFactory/deployVerifiableProxy.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/ensjs/packages/react/src/query/writeEnsRecords.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/go-ens/call.go": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/go-ens/contracts/v1/resolver/contract.go": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/go-ens/contracts/v2/publicresolver/contract.go": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/go-ens/util/signer.go": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/go-ens/v1/name.go": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/governance-contracts/contracts/ENSGovernor.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/governance-contracts/contracts/ENSToken.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/governance-contracts/contracts/ERC20MultiDelegate.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/governance-contracts/contracts/MerkleAirdrop.sol": {
+   "status": "retired",
+   "evidence": {
+    "audit": true
+   }
+  },
+  "ensdomains/governance-contracts/contracts/TimelockController.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/governance-contracts/contracts/TokenLock.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/governance-contracts/contracts/TokenStream.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/governance-contracts/deploy/00_timelock.js": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/governance-contracts/deploy/00_token.js": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/governance-contracts/deploy/10_governor.js": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/governance-contracts/deploy/10_multi_delegate.js": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/governance-contracts/deploy/10_tokenlock.js": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/governance-contracts/deploy/10_utility_contract.js": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/governance-contracts/deploy/20_distribute_tokens.js": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/governance-contracts/deploy/30_set_merkle_root.js": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/governance-contracts/deploy/40_transfer_ownership.js": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/governance-contracts/deploy/50_ep2_airdrop.js": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/governance-contracts/hardhat.config.js": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/multi-delegate/apps/web/src/screens/Manage.tsx": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/offchain-resolver/packages/gateway-worker/src/server.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/offchain-resolver/packages/gateway/src/server.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/primary-name-gateway/packages/contracts/src/L2ReverseResolver.sol": {
+   "status": "not_yet_deployed",
+   "evidence": {
+    "audit": true
+   }
+  },
+  "ensdomains/primary-name-gateway/packages/contracts/src/op/OPBatchInboxVerifier.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/primary-name-gateway/packages/contracts/src/op/OPBlob.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/primary-name-gateway/packages/registrar-indexer/src/inbox.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/reverse-record-setter/packages/api/src/routes/reverse.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/reverse-record-setter/packages/frontend/src/components/ReverseRecordForm.tsx": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/root/contracts/Controllable.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/root/contracts/Ownable.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/tldclaims/contracts/TLDToken.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/tldclaims/hardhat.config.js": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/tldclaims/npm/@ensdomains/ens@0.6.0/contracts/ENSRegistry.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/tldclaims/npm/@ensdomains/root@0.2.0/contracts/Controllable.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/tldclaims/npm/@ensdomains/root@0.2.0/contracts/Ownable.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/tldclaims/npm/@openzeppelin/contracts@4.0.0/token/ERC721/ERC721.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/tldclaims/scripts/deploy.js": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/unruggable-gateways/contracts/AbstractVerifier.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/unruggable-gateways/contracts/InteractiveVerifier.sol": {
+   "status": "published_only",
+   "evidence": {
+    "audit": true
+   }
+  },
+  "ensdomains/unruggable-gateways/contracts/linea/LineaVerifier.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/unruggable-gateways/contracts/linea/UnfinalizedLineaVerifier.sol": {
+   "status": "published_only",
+   "evidence": {
+    "audit": true
+   }
+  },
+  "ensdomains/unruggable-gateways/contracts/op/OPFaultGameFinder.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/unruggable-gateways/contracts/scroll/ScrollVerifier.sol": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/unruggable-gateways/contracts/trusted/LazyOwnable.sol": {
+   "status": "published_only",
+   "evidence": {
+    "audit": true
+   }
+  },
+  "ensdomains/unruggable-gateways/contracts/trusted/LazyTrustedVerifier.sol": {
+   "status": "published_only",
+   "evidence": {
+    "audit": true
+   }
+  },
+  "ensdomains/unruggable-gateways/contracts/zksync/ZKSyncVerifier.sol": {
+   "status": "published_only",
+   "evidence": {
+    "audit": true
+   }
+  },
+  "ensdomains/unruggable-gateways/scripts/deploy.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/unruggable-gateways/src/TrustedRollup.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/unruggable-gateways/src/linea/UnfinalizedLineaRollup.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ensdomains/unruggable-gateways/src/scroll/EuclidRollup.ts": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "app.ens.domains": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "blog.ens.domains": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ccip-v2.ens.xyz": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ccip-v3.ens.xyz": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "discuss.ens.domains": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "dnssec-oracle.ens.domains": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "docs.ens.domains": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "ens.domains": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "go.ens.xyz": {
+   "status": "not_started",
+   "evidence": {}
+  },
+  "metadata.ens.domains": {
+   "status": "not_started",
+   "evidence": {}
+  }
+ }
+}

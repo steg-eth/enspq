@@ -1,0 +1,5 @@
+{
+ "schema": 1,
+ "note": "Edited by hand by the owner (PRD 7). One entry links one pull request to one row. counts_by names the maintainer action that makes it count: opened, reviewed, approved or merged. The Worker checks that action from the GitHub API; a link whose action it cannot see does not count.",
+ "links": []
+}

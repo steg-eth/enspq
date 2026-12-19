@@ -1,0 +1,45 @@
+# enspq.eth ledger status Worker. Deploy, the KV namespace, the custom domain and the secrets are owner gates.
+name = "enspq-ledger-status"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = false
+
+# Custom domain, owner ruling decision 123a. Takes effect only at deploy.
+routes = [{ pattern = "pq-ledger.estmcmxci.co", custom_domain = true }]
+
+# Call budget per run (plain numbers, not secrets). Cloudflare limits the outside calls of one run.
+# The trigger sources are read in turn, TRIGGERS_PER_RUN per run; the code-block search uses at most DISCOVERY_CALLS.
+[vars]
+SUBREQUEST_BUDGET = "48"
+TRIGGERS_PER_RUN = "8"
+DISCOVERY_CALLS = "30"
+
+[triggers]
+crons = ["*/10 * * * *"]
+
+# Namespace "enspq-ledger-status", created 2026-12-15 through the Cloudflare API (owner approved). The id is a namespace id, not a secret.
+[[kv_namespaces]]
+binding = "STATUS_KV"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
+
+# Rate limit of the MCP endpoint (owner ruling 2026-12-19). Cloudflare counts per location, approximately. Takes effect only at deploy.
+# The first limit is per client address, the second is for all clients together. Each namespace_id is a number that you choose;
+# it must be unique in the Cloudflare account (change it here if another binding already uses it).
+[[ratelimits]]
+name = "MCP_PER_CLIENT"
+namespace_id = "487701"
+  [ratelimits.simple]
+  limit = 60
+  period = 60
+
+[[ratelimits]]
+name = "MCP_ALL"
+namespace_id = "487702"
+  [ratelimits.simple]
+  limit = 600
+  period = 60
+
+# Secrets (names only; set with `wrangler secret put NAME`, never in a file):
+#   GITHUB_TOKEN  fine-grained, read-only (public repositories, pull requests: read)
+#   RPC_URL       Ethereum mainnet JSON-RPC endpoint, used for eth_call only
+#   one secret per approved chain check, named by target_secret in ../data/chain-checks.json

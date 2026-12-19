@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "website_text": {
+    "TXT": {
+      "t": "9 of 12 sites already use quantum-safe connection setup",
+      "code": "Of 12 public ENS websites, 9 set up their encrypted connection with a hybrid quantum-safe method (X25519 plus ML-KEM-768), 1 used a classical method only (ECDH on P-384), and 2 could not be assessed because DNS returned no usable address. All 10 responding sites used classical certificates (ECDSA or RSA).",
+      "q": "A classical connection setup could be recorded today and decrypted once a quantum computer exists. Classical certificates could be forged once one exists.",
+      "brk": "Someone could decrypt recorded traffic from the one classical site and impersonate any of the 10 assessed sites.",
+      "now": "No reported break. The NSA tells U.S. national security systems to move connections to TLS 1.3 with quantum-safe settings.",
+      "do": "Read recorded traffic to the classical site, or pose as an ENS website.",
+      "lim": "The hybrid sites are protected against record-now, decrypt-later. Impersonation needs a quantum computer to exist at the time."
+    },
+    "ABOUT": "The encrypted connections of ENS's public sites. 9 use a hybrid quantum-safe setup (X25519 plus ML-KEM-768), 1 is classical only and 2 could not be assessed because DNS returned no usable address. A connection to the classical site could be recorded now and decrypted once a quantum computer exists. All 10 responding sites used classical certificates."
+  },
+  "hca": {
+    "source_card": "B5-T3",
+    "target_card": "B5-T2",
+    "finding": {
+      "id": "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/hca/HCAFundingSessionValidator.sol:239:other",
+      "needs_new_crypto": "no",
+      "href": "https://github.com/ensdomains/contracts-v2/blob/68471ab593858708ba8af390914816972316dea7/contracts/src/hca/HCAFundingSessionValidator.sol#L239",
+      "label": "HCAFundingSessionValidator.sol, line 239",
+      "text": "The funding validator checks whether the caller is Permit2 or IntentExecutor. This address check requires no new cryptography."
+    }
+  }
+}

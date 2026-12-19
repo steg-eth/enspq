@@ -1,0 +1,272 @@
+{
+ "schema": 1,
+ "note": "Added to the LINKFIX map of the frozen Atlas page when the site is built (owner, 2026-12-19). The Atlas file is not edited. 32 old URLs answer 404 (vendored npm and submodule paths, one withheld file name) and 5 answer 404 because their square brackets are not percent-encoded; each new URL answered 200 when it was tested. The go.ens.xyz row has no new URL (it shows the name without a link).",
+ "fixes": [
+  {
+   "row": "ensdomains/apps-monorepo/packages/transaction-manager/src/machines/registration/withheld-867d42cb8c00.actors.ts",
+   "old_url": "https://github.com/ensdomains/apps-monorepo/blob/74fc733646c839046bd753dc1d0064f11a4bd4e6/packages/transaction-manager/src/machines/registration/withheld-867d42cb8c00.actors.ts",
+   "new_url": "https://github.com/ensdomains/apps-monorepo/tree/74fc733646c839046bd753dc1d0064f11a4bd4e6/packages/transaction-manager/src/machines/registration",
+   "why": "the file name is withheld in the audit data, so the link goes to the folder at the same commit; the name stays withheld",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/contracts-v2/sub/OpenZeppelin/openzeppelin-contracts@54b3f14/contracts/access/Ownable.sol",
+   "old_url": "https://github.com/ensdomains/contracts-v2/blob/68471ab593858708ba8af390914816972316dea7/sub/OpenZeppelin/openzeppelin-contracts@54b3f14/contracts/access/Ownable.sol",
+   "new_url": "https://github.com/OpenZeppelin/openzeppelin-contracts/blob/54b3f14346da01ba0d159114b399197fea8b7cda/contracts/access/Ownable.sol",
+   "why": "git submodule of the repository; GitHub has no page inside a submodule, so the link goes to the upstream repository at the pinned commit",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/contracts-v2/sub/OpenZeppelin/openzeppelin-contracts@54b3f14/contracts/utils/introspection/ERC165Checker.sol",
+   "old_url": "https://github.com/ensdomains/contracts-v2/blob/68471ab593858708ba8af390914816972316dea7/sub/OpenZeppelin/openzeppelin-contracts@54b3f14/contracts/utils/introspection/ERC165Checker.sol",
+   "new_url": "https://github.com/OpenZeppelin/openzeppelin-contracts/blob/54b3f14346da01ba0d159114b399197fea8b7cda/contracts/utils/introspection/ERC165Checker.sol",
+   "why": "git submodule of the repository; GitHub has no page inside a submodule, so the link goes to the upstream repository at the pinned commit",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/contracts-v2/sub/ensdomains/ens-contracts@f0151aa/contracts/ccipRead/CCIPBatcher.sol",
+   "old_url": "https://github.com/ensdomains/contracts-v2/blob/68471ab593858708ba8af390914816972316dea7/sub/ensdomains/ens-contracts@f0151aa/contracts/ccipRead/CCIPBatcher.sol",
+   "new_url": "https://github.com/ensdomains/ens-contracts/blob/f0151aaf8a53b5b8f725a584fc194997c8226fbd/contracts/ccipRead/CCIPBatcher.sol",
+   "why": "git submodule of the repository; GitHub has no page inside a submodule, so the link goes to the upstream repository at the pinned commit",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/contracts-v2/sub/ensdomains/ens-contracts@f0151aa/contracts/ccipRead/CCIPReader.sol",
+   "old_url": "https://github.com/ensdomains/contracts-v2/blob/68471ab593858708ba8af390914816972316dea7/sub/ensdomains/ens-contracts@f0151aa/contracts/ccipRead/CCIPReader.sol",
+   "new_url": "https://github.com/ensdomains/ens-contracts/blob/f0151aaf8a53b5b8f725a584fc194997c8226fbd/contracts/ccipRead/CCIPReader.sol",
+   "why": "git submodule of the repository; GitHub has no page inside a submodule, so the link goes to the upstream repository at the pinned commit",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/contracts-v2/sub/ensdomains/ens-contracts@f0151aa/contracts/dnssec-oracle/DNSSEC.sol",
+   "old_url": "https://github.com/ensdomains/contracts-v2/blob/68471ab593858708ba8af390914816972316dea7/sub/ensdomains/ens-contracts@f0151aa/contracts/dnssec-oracle/DNSSEC.sol",
+   "new_url": "https://github.com/ensdomains/ens-contracts/blob/f0151aaf8a53b5b8f725a584fc194997c8226fbd/contracts/dnssec-oracle/DNSSEC.sol",
+   "why": "git submodule of the repository; GitHub has no page inside a submodule, so the link goes to the upstream repository at the pinned commit",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/contracts-v2/sub/ensdomains/ens-contracts@f0151aa/contracts/dnssec-oracle/RRUtils.sol",
+   "old_url": "https://github.com/ensdomains/contracts-v2/blob/68471ab593858708ba8af390914816972316dea7/sub/ensdomains/ens-contracts@f0151aa/contracts/dnssec-oracle/RRUtils.sol",
+   "new_url": "https://github.com/ensdomains/ens-contracts/blob/f0151aaf8a53b5b8f725a584fc194997c8226fbd/contracts/dnssec-oracle/RRUtils.sol",
+   "why": "git submodule of the repository; GitHub has no page inside a submodule, so the link goes to the upstream repository at the pinned commit",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/contracts-v2/sub/ensdomains/ens-contracts@f0151aa/contracts/resolvers/ResolverFeatures.sol",
+   "old_url": "https://github.com/ensdomains/contracts-v2/blob/68471ab593858708ba8af390914816972316dea7/sub/ensdomains/ens-contracts@f0151aa/contracts/resolvers/ResolverFeatures.sol",
+   "new_url": "https://github.com/ensdomains/ens-contracts/blob/f0151aaf8a53b5b8f725a584fc194997c8226fbd/contracts/resolvers/ResolverFeatures.sol",
+   "why": "git submodule of the repository; GitHub has no page inside a submodule, so the link goes to the upstream repository at the pinned commit",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/contracts-v2/sub/ensdomains/ens-contracts@f0151aa/contracts/root/Controllable.sol",
+   "old_url": "https://github.com/ensdomains/contracts-v2/blob/68471ab593858708ba8af390914816972316dea7/sub/ensdomains/ens-contracts@f0151aa/contracts/root/Controllable.sol",
+   "new_url": "https://github.com/ensdomains/ens-contracts/blob/f0151aaf8a53b5b8f725a584fc194997c8226fbd/contracts/root/Controllable.sol",
+   "why": "git submodule of the repository; GitHub has no page inside a submodule, so the link goes to the upstream repository at the pinned commit",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/contracts-v2/sub/ensdomains/ens-contracts@f0151aa/contracts/universalResolver/RegistryUtils.sol",
+   "old_url": "https://github.com/ensdomains/contracts-v2/blob/68471ab593858708ba8af390914816972316dea7/sub/ensdomains/ens-contracts@f0151aa/contracts/universalResolver/RegistryUtils.sol",
+   "new_url": "https://github.com/ensdomains/ens-contracts/blob/f0151aaf8a53b5b8f725a584fc194997c8226fbd/contracts/universalResolver/RegistryUtils.sol",
+   "why": "git submodule of the repository; GitHub has no page inside a submodule, so the link goes to the upstream repository at the pinned commit",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/contracts-v2/sub/ensdomains/ens-contracts@f0151aa/contracts/universalResolver/ResolverCaller.sol",
+   "old_url": "https://github.com/ensdomains/contracts-v2/blob/68471ab593858708ba8af390914816972316dea7/sub/ensdomains/ens-contracts@f0151aa/contracts/universalResolver/ResolverCaller.sol",
+   "new_url": "https://github.com/ensdomains/ens-contracts/blob/f0151aaf8a53b5b8f725a584fc194997c8226fbd/contracts/universalResolver/ResolverCaller.sol",
+   "why": "git submodule of the repository; GitHub has no page inside a submodule, so the link goes to the upstream repository at the pinned commit",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/contracts-v2/sub/ensdomains/ens-contracts@f0151aa/contracts/utils/BytesUtils.sol",
+   "old_url": "https://github.com/ensdomains/contracts-v2/blob/68471ab593858708ba8af390914816972316dea7/sub/ensdomains/ens-contracts@f0151aa/contracts/utils/BytesUtils.sol",
+   "new_url": "https://github.com/ensdomains/ens-contracts/blob/f0151aaf8a53b5b8f725a584fc194997c8226fbd/contracts/utils/BytesUtils.sol",
+   "why": "git submodule of the repository; GitHub has no page inside a submodule, so the link goes to the upstream repository at the pinned commit",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/contracts-v2/sub/ensdomains/ens-contracts@f0151aa/contracts/utils/ERC7996Checker.sol",
+   "old_url": "https://github.com/ensdomains/contracts-v2/blob/68471ab593858708ba8af390914816972316dea7/sub/ensdomains/ens-contracts@f0151aa/contracts/utils/ERC7996Checker.sol",
+   "new_url": "https://github.com/ensdomains/ens-contracts/blob/f0151aaf8a53b5b8f725a584fc194997c8226fbd/contracts/utils/ERC7996Checker.sol",
+   "why": "git submodule of the repository; GitHub has no page inside a submodule, so the link goes to the upstream repository at the pinned commit",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/contracts-v2/sub/ensdomains/ens-contracts@f0151aa/contracts/utils/NameCoder.sol",
+   "old_url": "https://github.com/ensdomains/contracts-v2/blob/68471ab593858708ba8af390914816972316dea7/sub/ensdomains/ens-contracts@f0151aa/contracts/utils/NameCoder.sol",
+   "new_url": "https://github.com/ensdomains/ens-contracts/blob/f0151aaf8a53b5b8f725a584fc194997c8226fbd/contracts/utils/NameCoder.sol",
+   "why": "git submodule of the repository; GitHub has no page inside a submodule, so the link goes to the upstream repository at the pinned commit",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/contracts-v2/sub/openzeppelin/openzeppelin-contracts@e4f7021/contracts/access/Ownable.sol",
+   "old_url": "https://github.com/ensdomains/contracts-v2/blob/68471ab593858708ba8af390914816972316dea7/sub/openzeppelin/openzeppelin-contracts@e4f7021/contracts/access/Ownable.sol",
+   "new_url": "https://github.com/openzeppelin/openzeppelin-contracts/blob/e4f70216d759d8e6a64144a9e1f7bbeed78e7079/contracts/access/Ownable.sol",
+   "why": "git submodule of the repository; GitHub has no page inside a submodule, so the link goes to the upstream repository at the pinned commit",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/contracts-v2/sub/openzeppelin/openzeppelin-contracts@e4f7021/contracts/utils/introspection/ERC165.sol",
+   "old_url": "https://github.com/ensdomains/contracts-v2/blob/68471ab593858708ba8af390914816972316dea7/sub/openzeppelin/openzeppelin-contracts@e4f7021/contracts/utils/introspection/ERC165.sol",
+   "new_url": "https://github.com/openzeppelin/openzeppelin-contracts/blob/e4f70216d759d8e6a64144a9e1f7bbeed78e7079/contracts/utils/introspection/ERC165.sol",
+   "why": "git submodule of the repository; GitHub has no page inside a submodule, so the link goes to the upstream repository at the pinned commit",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/contracts-v2/sub/openzeppelin/openzeppelin-contracts@e4f7021/contracts/utils/introspection/ERC165Checker.sol",
+   "old_url": "https://github.com/ensdomains/contracts-v2/blob/68471ab593858708ba8af390914816972316dea7/sub/openzeppelin/openzeppelin-contracts@e4f7021/contracts/utils/introspection/ERC165Checker.sol",
+   "new_url": "https://github.com/openzeppelin/openzeppelin-contracts/blob/e4f70216d759d8e6a64144a9e1f7bbeed78e7079/contracts/utils/introspection/ERC165Checker.sol",
+   "why": "git submodule of the repository; GitHub has no page inside a submodule, so the link goes to the upstream repository at the pinned commit",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/ens-contracts/npm/@openzeppelin/contracts@4.1.0/access/Ownable.sol",
+   "old_url": "https://github.com/ensdomains/ens-contracts/blob/126b7566a40906393cc1a04385e1f41db80abf98/npm/@openzeppelin/contracts@4.1.0/access/Ownable.sol",
+   "new_url": "https://cdn.jsdelivr.net/npm/@openzeppelin/contracts@4.1.0/access/Ownable.sol",
+   "why": "a file of an npm package the repository depends on (path npm/...); GitHub has no page for it, so the link goes to the same npm file",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/ens-contracts/npm/@openzeppelin/contracts@4.8.3/access/Ownable.sol",
+   "old_url": "https://github.com/ensdomains/ens-contracts/blob/6cb14bb154e359786f0f1efac150e015c65a2a18/npm/@openzeppelin/contracts@4.8.3/access/Ownable.sol",
+   "new_url": "https://cdn.jsdelivr.net/npm/@openzeppelin/contracts@4.8.3/access/Ownable.sol",
+   "why": "a file of an npm package the repository depends on (path npm/...); GitHub has no page for it, so the link goes to the same npm file",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/ens-contracts/npm/@openzeppelin/contracts@4.9.6/utils/introspection/ERC165.sol",
+   "old_url": "https://github.com/ensdomains/ens-contracts/blob/6cb14bb154e359786f0f1efac150e015c65a2a18/npm/@openzeppelin/contracts@4.9.6/utils/introspection/ERC165.sol",
+   "new_url": "https://cdn.jsdelivr.net/npm/@openzeppelin/contracts@4.9.6/utils/introspection/ERC165.sol",
+   "why": "a file of an npm package the repository depends on (path npm/...); GitHub has no page for it, so the link goes to the same npm file",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/ens-contracts/npm/@openzeppelin/contracts@4.9.6/utils/Strings.sol",
+   "old_url": "https://github.com/ensdomains/ens-contracts/blob/927edf31ca9c85e65d9c354dd42e97d78f491438/npm/@openzeppelin/contracts@4.9.6/utils/Strings.sol",
+   "new_url": "https://cdn.jsdelivr.net/npm/@openzeppelin/contracts@4.9.6/utils/Strings.sol",
+   "why": "a file of an npm package the repository depends on (path npm/...); GitHub has no page for it, so the link goes to the same npm file",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/ens-contracts/npm/@ensdomains/solsha1@0.0.3/contracts/SHA1.sol",
+   "old_url": "https://github.com/ensdomains/ens-contracts/blob/e2287fceb943ba06f4cace5c53bb01fa5c7521f1/npm/@ensdomains/solsha1@0.0.3/contracts/SHA1.sol",
+   "new_url": "https://cdn.jsdelivr.net/npm/@ensdomains/solsha1@0.0.3/contracts/SHA1.sol",
+   "why": "a file of an npm package the repository depends on (path npm/...); GitHub has no page for it, so the link goes to the same npm file",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/ens-contracts/npm/@openzeppelin/contracts@4.9.3/access/Ownable.sol",
+   "old_url": "https://github.com/ensdomains/ens-contracts/blob/e2287fceb943ba06f4cace5c53bb01fa5c7521f1/npm/@openzeppelin/contracts@4.9.3/access/Ownable.sol",
+   "new_url": "https://cdn.jsdelivr.net/npm/@openzeppelin/contracts@4.9.3/access/Ownable.sol",
+   "why": "a file of an npm package the repository depends on (path npm/...); GitHub has no page for it, so the link goes to the same npm file",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/ens-contracts/npm/@openzeppelin/contracts@4.9.3/utils/introspection/ERC165.sol",
+   "old_url": "https://github.com/ensdomains/ens-contracts/blob/e2287fceb943ba06f4cace5c53bb01fa5c7521f1/npm/@openzeppelin/contracts@4.9.3/utils/introspection/ERC165.sol",
+   "new_url": "https://cdn.jsdelivr.net/npm/@openzeppelin/contracts@4.9.3/utils/introspection/ERC165.sol",
+   "why": "a file of an npm package the repository depends on (path npm/...); GitHub has no page for it, so the link goes to the same npm file",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/ens-contracts/npm/@openzeppelin/contracts@4.9.3/utils/introspection/ERC165Checker.sol",
+   "old_url": "https://github.com/ensdomains/ens-contracts/blob/e2287fceb943ba06f4cace5c53bb01fa5c7521f1/npm/@openzeppelin/contracts@4.9.3/utils/introspection/ERC165Checker.sol",
+   "new_url": "https://cdn.jsdelivr.net/npm/@openzeppelin/contracts@4.9.3/utils/introspection/ERC165Checker.sol",
+   "why": "a file of an npm package the repository depends on (path npm/...); GitHub has no page for it, so the link goes to the same npm file",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/ens-contracts/npm/@openzeppelin/contracts@5.1.0/access/Ownable.sol",
+   "old_url": "https://github.com/ensdomains/ens-contracts/blob/e2287fceb943ba06f4cace5c53bb01fa5c7521f1/npm/@openzeppelin/contracts@5.1.0/access/Ownable.sol",
+   "new_url": "https://cdn.jsdelivr.net/npm/@openzeppelin/contracts@5.1.0/access/Ownable.sol",
+   "why": "a file of an npm package the repository depends on (path npm/...); GitHub has no page for it, so the link goes to the same npm file",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/tldclaims/npm/@ensdomains/ens@0.6.0/contracts/ENSRegistry.sol",
+   "old_url": "https://github.com/ensdomains/tldclaims/blob/bbad4cd4be7157084c965dfdcd9ab60785ca3c4e/npm/@ensdomains/ens@0.6.0/contracts/ENSRegistry.sol",
+   "new_url": "https://cdn.jsdelivr.net/npm/@ensdomains/ens@0.6.0/contracts/ENSRegistry.sol",
+   "why": "a file of an npm package the repository depends on (path npm/...); GitHub has no page for it, so the link goes to the same npm file",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/tldclaims/npm/@ensdomains/root@0.2.0/contracts/Controllable.sol",
+   "old_url": "https://github.com/ensdomains/tldclaims/blob/bbad4cd4be7157084c965dfdcd9ab60785ca3c4e/npm/@ensdomains/root@0.2.0/contracts/Controllable.sol",
+   "new_url": "https://cdn.jsdelivr.net/npm/@ensdomains/root@0.2.0/contracts/Controllable.sol",
+   "why": "a file of an npm package the repository depends on (path npm/...); GitHub has no page for it, so the link goes to the same npm file",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/tldclaims/npm/@ensdomains/root@0.2.0/contracts/Ownable.sol",
+   "old_url": "https://github.com/ensdomains/tldclaims/blob/bbad4cd4be7157084c965dfdcd9ab60785ca3c4e/npm/@ensdomains/root@0.2.0/contracts/Ownable.sol",
+   "new_url": "https://cdn.jsdelivr.net/npm/@ensdomains/root@0.2.0/contracts/Ownable.sol",
+   "why": "a file of an npm package the repository depends on (path npm/...); GitHub has no page for it, so the link goes to the same npm file",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/tldclaims/npm/@ensdomains/root@0.2.0/contracts/Root.sol",
+   "old_url": "https://github.com/ensdomains/tldclaims/blob/bbad4cd4be7157084c965dfdcd9ab60785ca3c4e/npm/@ensdomains/root@0.2.0/contracts/Root.sol",
+   "new_url": "https://cdn.jsdelivr.net/npm/@ensdomains/root@0.2.0/contracts/Root.sol",
+   "why": "a file of an npm package the repository depends on (path npm/...); GitHub has no page for it, so the link goes to the same npm file",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/tldclaims/npm/@openzeppelin/contracts@4.0.0/token/ERC721/ERC721.sol",
+   "old_url": "https://github.com/ensdomains/tldclaims/blob/bbad4cd4be7157084c965dfdcd9ab60785ca3c4e/npm/@openzeppelin/contracts@4.0.0/token/ERC721/ERC721.sol",
+   "new_url": "https://cdn.jsdelivr.net/npm/@openzeppelin/contracts@4.0.0/token/ERC721/ERC721.sol",
+   "why": "a file of an npm package the repository depends on (path npm/...); GitHub has no page for it, so the link goes to the same npm file",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/tldclaims/npm/@openzeppelin/contracts@4.0.0/utils/introspection/ERC165.sol",
+   "old_url": "https://github.com/ensdomains/tldclaims/blob/bbad4cd4be7157084c965dfdcd9ab60785ca3c4e/npm/@openzeppelin/contracts@4.0.0/utils/introspection/ERC165.sol",
+   "new_url": "https://cdn.jsdelivr.net/npm/@openzeppelin/contracts@4.0.0/utils/introspection/ERC165.sol",
+   "why": "a file of an npm package the repository depends on (path npm/...); GitHub has no page for it, so the link goes to the same npm file",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/ens-app-v3/src/hooks/pages/profile/[name]/profile/useProfileActions/useProfileActions.ts",
+   "old_url": "https://github.com/ensdomains/ens-app-v3/blob/2a91ebca7d7d3437cd2c42a79748095e42d5ab5a/src/hooks/pages/profile/[name]/profile/useProfileActions/useProfileActions.ts",
+   "new_url": "https://github.com/ensdomains/ens-app-v3/blob/2a91ebca7d7d3437cd2c42a79748095e42d5ab5a/src/hooks/pages/profile/%5Bname%5D/profile/useProfileActions/useProfileActions.ts",
+   "why": "the path holds square brackets (a [name] route folder); GitHub answers 404 when the brackets are not percent-encoded",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/ens-app-v3/src/components/pages/import/[name]/utils.ts",
+   "old_url": "https://github.com/ensdomains/ens-app-v3/blob/2a91ebca7d7d3437cd2c42a79748095e42d5ab5a/src/components/pages/import/[name]/utils.ts",
+   "new_url": "https://github.com/ensdomains/ens-app-v3/blob/2a91ebca7d7d3437cd2c42a79748095e42d5ab5a/src/components/pages/import/%5Bname%5D/utils.ts",
+   "why": "the path holds square brackets (a [name] route folder); GitHub answers 404 when the brackets are not percent-encoded",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/ens-app-v3/src/components/pages/profile/[name]/registration/steps/Profile/profileRecordUtils.ts",
+   "old_url": "https://github.com/ensdomains/ens-app-v3/blob/2a91ebca7d7d3437cd2c42a79748095e42d5ab5a/src/components/pages/profile/[name]/registration/steps/Profile/profileRecordUtils.ts",
+   "new_url": "https://github.com/ensdomains/ens-app-v3/blob/2a91ebca7d7d3437cd2c42a79748095e42d5ab5a/src/components/pages/profile/%5Bname%5D/registration/steps/Profile/profileRecordUtils.ts",
+   "why": "the path holds square brackets (a [name] route folder); GitHub answers 404 when the brackets are not percent-encoded",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/ens-app-v3/src/components/pages/profile/[name]/registration/steps/Transactions.tsx",
+   "old_url": "https://github.com/ensdomains/ens-app-v3/blob/2a91ebca7d7d3437cd2c42a79748095e42d5ab5a/src/components/pages/profile/[name]/registration/steps/Transactions.tsx",
+   "new_url": "https://github.com/ensdomains/ens-app-v3/blob/2a91ebca7d7d3437cd2c42a79748095e42d5ab5a/src/components/pages/profile/%5Bname%5D/registration/steps/Transactions.tsx",
+   "why": "the path holds square brackets (a [name] route folder); GitHub answers 404 when the brackets are not percent-encoded",
+   "new_url_status": "200"
+  },
+  {
+   "row": "ensdomains/ens-app-v3/src/components/pages/profile/[name]/tabs/MoreTab/Token/Token.tsx",
+   "old_url": "https://github.com/ensdomains/ens-app-v3/blob/2a91ebca7d7d3437cd2c42a79748095e42d5ab5a/src/components/pages/profile/[name]/tabs/MoreTab/Token/Token.tsx",
+   "new_url": "https://github.com/ensdomains/ens-app-v3/blob/2a91ebca7d7d3437cd2c42a79748095e42d5ab5a/src/components/pages/profile/%5Bname%5D/tabs/MoreTab/Token/Token.tsx",
+   "why": "the path holds square brackets (a [name] route folder); GitHub answers 404 when the brackets are not percent-encoded",
+   "new_url_status": "200"
+  },
+  {
+   "row": "Public ENS websites/go.ens.xyz",
+   "old_url": "https://go.ens.xyz/",
+   "new_url": null,
+   "why": "the host answers 404 at the root, so the row shows the host name without a link (same as the Ledger); handled in the page template, not in the LINKFIX map",
+   "new_url_status": "404 at the host root"
+  }
+ ]
+}

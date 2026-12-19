@@ -1,0 +1,274 @@
+[
+ {
+  "card_key": "A5-T6",
+  "field": "failure_mode",
+  "old_text_on_the_page": "Someone could work out the batch poster's private key, or make false blob data pass the KZG check.",
+  "new_text": "Nothing in the fixed sources themselves. The signature check and the KZG check that rely on them are counted on the cards \"SignatureUtils and L2ReverseRegistrar\" and \"OPBlob.sol and kzg.ts\".",
+  "writer_words": 29,
+  "real_words": 29
+ },
+ {
+  "card_key": "A5-T6",
+  "field": "attack_surface",
+  "old_text_on_the_page": "Feed false L2 data to ENS through the batch poster's role, and so false primary names.",
+  "new_text": "None in the fixed sources. A false batch signed for the batch poster would give ENS false L2 data, and so false primary names; see \"SignatureUtils and L2ReverseRegistrar\".",
+  "writer_words": 28,
+  "real_words": 28
+ },
+ {
+  "card_key": "A5-T6",
+  "field": "boundaries",
+  "old_text_on_the_page": "This depends on the OP chain's own design, which ENS does not control. The contract trusts the batch poster: it accepts the parent block that the batch poster says it built on.",
+  "new_text": "The contract trusts the batch poster: it accepts the parent block that the batch poster says it built on. The dispute-game checker can be set to accept a game that is not yet final.",
+  "writer_words": 34,
+  "real_words": 34
+ },
+ {
+  "card_key": "A5-T0",
+  "field": "failure_mode",
+  "old_text_on_the_page": "Someone could work out the owner's private key, if the owner is an exposed wallet.",
+  "new_text": "Nothing in the lookup itself. The owner's power to replace the checker is counted on the card \"SignatureUtils and L2ReverseRegistrar\".",
+  "writer_words": 20,
+  "real_words": 20
+ },
+ {
+  "card_key": "A5-T0",
+  "field": "quantum_exposure",
+  "old_text_on_the_page": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+  "new_text": "The lookup checks no signature and holds no key. Its owner check compares an address; see \"SignatureUtils and L2ReverseRegistrar\".",
+  "writer_words": 19,
+  "real_words": 19
+ },
+ {
+  "card_key": "A5-T0",
+  "field": "attack_surface",
+  "old_text_on_the_page": "Replace the checker with one that accepts any answer, so ENS shows false primary names for L2 addresses.",
+  "new_text": "None in the lookup itself. Whoever controls the owner account could replace the checker with one that accepts any answer, so ENS shows false primary names for L2 addresses.",
+  "writer_words": 29,
+  "real_words": 29
+ },
+ {
+  "card_key": "A5-T0",
+  "field": "boundaries",
+  "old_text_on_the_page": "A wallet's public key becomes public once the wallet sends a transaction or a signed message (such as an off-chain vote or a token approval). Until then, only its address is public. The address is a hash of the key, and a quantum computer cannot work back from the hash to the key. If the controller is a contract, such as a multisig or the DAO timelock, the risk moves to the keys of the people who sign for it and to any delay it enforces. The findings do not say which controllers are wallets and which are contracts. The change is counted on the card \"SignatureUtils and L2ReverseRegistrar\", where the owner sets the checker.",
+  "new_text": "A wallet's public key becomes public once the wallet sends a transaction or a signed message (such as an off-chain vote or a token approval). Until then, only its address is public. The address is a hash of the key, and a quantum computer cannot work back from the hash to the key. If the controller is a contract, such as a multisig or the DAO timelock, the risk moves to the keys of the people who sign for it and to any delay it enforces. The code does not say which controllers are wallets and which are contracts. The owner sets the checker in this contract; the change is counted on the card \"SignatureUtils and L2ReverseRegistrar\".",
+  "writer_words": 117,
+  "real_words": 117
+ },
+ {
+  "card_key": "A7-T6",
+  "field": "one_liner",
+  "old_text_on_the_page": "The script that creates the L2 multisig. It sets 1 of 4 signers in test and 2 of 3 in main, each signing with secp256k1.",
+  "new_text": "The script that creates the L2 multisig. It sets 1 of 4 signers in test and 2 of 3 in main, as a list of addresses.",
+  "writer_words": 26,
+  "real_words": 26
+ },
+ {
+  "card_key": "A7-T6",
+  "field": "failure_mode",
+  "old_text_on_the_page": "Someone could work out signers' private keys. In the main setup, 2 of 3 would be enough to act.",
+  "new_text": "Nothing in the signer list itself: it holds addresses, not keys. The script's own deployer key is counted on the card \"Shared deploy and task scripts\".",
+  "writer_words": 26,
+  "real_words": 26
+ },
+ {
+  "card_key": "A7-T6",
+  "field": "quantum_exposure",
+  "old_text_on_the_page": "Each signer signs with secp256k1. A large enough quantum computer could work out a wallet's private key from its public key.",
+  "new_text": "The signer list is not exposed itself: it holds addresses. Where a signer is a wallet, a large enough quantum computer could work out its private key from its public key.",
+  "writer_words": 31,
+  "real_words": 31
+ },
+ {
+  "card_key": "A7-T6",
+  "field": "attack_surface",
+  "old_text_on_the_page": "Approve any action the multisig can take.",
+  "new_text": "None in the script. With enough signers' keys, approve any action the multisig can take.",
+  "writer_words": 15,
+  "real_words": 15
+ },
+ {
+  "card_key": "A7-T6",
+  "field": "boundaries",
+  "old_text_on_the_page": "Signers' public keys only appear on the blockchain after they sign. The findings do not say what the multisig controls. The script only sets the signer list. The signers move to post-quantum wallets in the multisig, not in this script.",
+  "new_text": "Signers' public keys only appear on the blockchain after they sign. The code does not say what the multisig controls. The script sets the signer list and the threshold, and sends one transaction with a deployer key. The signers move to post-quantum wallets in the multisig, not in this script.",
+  "writer_words": 50,
+  "real_words": 50
+ },
+ {
+  "card_key": "B5-T6",
+  "field": "one_liner",
+  "old_text_on_the_page": "The factory that fixes each account's owner when it is created. That owner is a wallet, controlled by a secp256k1 key.",
+  "new_text": "The factory that fixes each account's owner when it is created. The owner is an address; where it is a wallet, a secp256k1 key controls it.",
+  "writer_words": 26,
+  "real_words": 26
+ },
+ {
+  "card_key": "B5-T6",
+  "field": "function",
+  "old_text_on_the_page": "Each standalone HCA account records one owner address when it is created and checks signatures against it. The default checking module cannot be changed.",
+  "new_text": "The factory records one owner address for each standalone HCA account when it is created. The account compares the caller with that owner and hands signatures to its default checking module. Module changes are disabled.",
+  "writer_words": 35,
+  "real_words": 35
+ },
+ {
+  "card_key": "B5-T6",
+  "field": "failure_mode",
+  "old_text_on_the_page": "Someone could work out the owner's private key and sign as the owner.",
+  "new_text": "Nothing in the owner record itself. The owner check and the signature check are counted on the cards \"StandaloneSingleOwnerHCA and ModuleManager\" and \"HCAOwnerAndSessionValidator and HCASignatureLib\".",
+  "writer_words": 25,
+  "real_words": 25
+ },
+ {
+  "card_key": "B5-T6",
+  "field": "quantum_exposure",
+  "old_text_on_the_page": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+  "new_text": "The owner record is not exposed itself: it stores an address. Where the owner is a wallet, a large enough quantum computer could work out its private key from its public key.",
+  "writer_words": 32,
+  "real_words": 32
+ },
+ {
+  "card_key": "B5-T6",
+  "field": "attack_surface",
+  "old_text_on_the_page": "Take full control of the account, its names and its funds.",
+  "new_text": "None in the record. With the owner's key, take full control of the account, its names and its funds.",
+  "writer_words": 19,
+  "real_words": 19
+ },
+ {
+  "card_key": "B5-T6",
+  "field": "boundaries",
+  "old_text_on_the_page": "An owner's public key only appears after the owner signs. The findings do not say whether the owner can be replaced in other ways. The change is counted on the card \"HCAOwnerAndSessionValidator and HCASignatureLib\", where the owner's signature is checked.",
+  "new_text": "An owner's public key only appears after the owner signs. The factory has no function that replaces a recorded owner. The change is counted on the cards \"StandaloneSingleOwnerHCA and ModuleManager\", where the account compares the caller with the owner, and \"HCAOwnerAndSessionValidator and HCASignatureLib\", where the owner's signature is checked.",
+  "writer_words": 49,
+  "real_words": 49
+ },
+ {
+  "card_key": "B5-T0",
+  "field": "failure_mode",
+  "old_text_on_the_page": "Someone could work out the private key of any account whose public key is visible, and act as that account.",
+  "new_text": "Nothing in this hand-off itself. The signature check is counted on the card \"HCAOwnerAndSessionValidator and HCASignatureLib\".",
+  "writer_words": 16,
+  "real_words": 16
+ },
+ {
+  "card_key": "B5-T0",
+  "field": "quantum_exposure",
+  "old_text_on_the_page": "Nexus itself checks no signature. It hands each action to the validator module. In the setup ENS uses, that module checks secp256k1 signatures; see \"HCAOwnerAndSessionValidator and HCASignatureLib\". A large enough quantum computer could work out a wallet's private key from its public key.",
+  "new_text": "This check verifies no signature itself. It hands each action to the validator module. In the setup ENS uses, that module checks secp256k1 signatures; see \"HCAOwnerAndSessionValidator and HCASignatureLib\". A large enough quantum computer could work out a wallet's private key from its public key.",
+  "writer_words": 44,
+  "real_words": 44
+ },
+ {
+  "card_key": "B5-T0",
+  "field": "attack_surface",
+  "old_text_on_the_page": "Act as the account through its validator.",
+  "new_text": "None in the hand-off itself. Whoever passes the validator's check acts as the account.",
+  "writer_words": 14,
+  "real_words": 14
+ },
+ {
+  "card_key": "B5-T0",
+  "field": "boundaries",
+  "old_text_on_the_page": "The module design allows a different signature type later; the code does not set one. ENS can ship a post-quantum validator now. Each existing account moves to it only when its owner switches.",
+  "new_text": "Nexus lets an account install another validator module, and the code sets no other signature type. The ENS account disables module changes: its validator changes only when its owner upgrades the account to an approved implementation.",
+  "writer_words": 36,
+  "real_words": 36
+ },
+ {
+  "card_key": "B6-T1",
+  "field": "claim_title",
+  "old_text_on_the_page": "Migration helpers sign handoff transactions",
+  "new_text": "Migration helpers match the configured key to accounts",
+  "writer_words": 8,
+  "real_words": 8
+ },
+ {
+  "card_key": "B6-T1",
+  "field": "one_liner",
+  "old_text_on_the_page": "The helpers that sign owner and handover transactions during migration. They sign with secp256k1 keys.",
+  "new_text": "The helper that matches the configured migration key to the deployer, owner and manager accounts. It signs nothing itself.",
+  "writer_words": 19,
+  "real_words": 19
+ },
+ {
+  "card_key": "B6-T1",
+  "field": "function",
+  "old_text_on_the_page": "Migration helpers sign owner and handover transactions with secp256k1. A local test stand-in for the P-256 check verifies nothing.",
+  "new_text": "The migration helper reads the configured private key, derives its address, and hands the key on only for an account with that address. Other migration scripts sign with it.",
+  "writer_words": 29,
+  "real_words": 29
+ },
+ {
+  "card_key": "C1-T6",
+  "field": "one_liner",
+  "old_text_on_the_page": "The code that fixes the accepted gateway signers at deployment. Those signers are secp256k1 keys.",
+  "new_text": "The code that stores the accepted gateway signers when a resolver is deployed. It stores them as addresses.",
+  "writer_words": 18,
+  "real_words": 18
+ },
+ {
+  "card_key": "C1-T6",
+  "field": "failure_mode",
+  "old_text_on_the_page": "Someone could work out a listed signer's key; a forged answer from that signer would be accepted.",
+  "new_text": "Nothing in the stored list itself. The signature check is counted on the card \"OffchainResolver, SignatureVerifier and gateway server.ts\".",
+  "writer_words": 19,
+  "real_words": 19
+ },
+ {
+  "card_key": "C1-T6",
+  "field": "attack_surface",
+  "old_text_on_the_page": "Make ENS return false records for every name using that resolver.",
+  "new_text": "None in the list itself. With a listed signer's key, make ENS return false records for every name that uses that resolver.",
+  "writer_words": 22,
+  "real_words": 22
+ },
+ {
+  "card_key": "E1-T0",
+  "field": "failure_mode",
+  "old_text_on_the_page": "Someone could forge Ed25519 or Ed448 results in the debugging tool, or break the P-256 key exchange behind recorded push messages.",
+  "new_text": "Nothing practical in this part. The debugging tool's signature check and the push key exchange are counted on the card \"registration.machine.ts, crypto.ts and registration.hca.actors.ts\".",
+  "writer_words": 24,
+  "real_words": 24
+ },
+ {
+  "card_key": "E1-T0",
+  "field": "quantum_exposure",
+  "old_text_on_the_page": "This code is not exposed itself. The Ed25519 and Ed448 code only names the key type. AES-GCM is symmetric encryption and is only weakened slightly. The registration secrets are random values. The code relies on two exposed parts: the debugging tool's signature check, and the P-256 key exchange for push messages; see \"registration.machine.ts, crypto.ts and registration.hca.actors.ts\". That check accepts Ed25519 and Ed448, which are elliptic-curve signatures a quantum computer could break.",
+  "new_text": "This part is not exposed itself. Its Ed25519 and Ed448 lines choose the key type for the check. AES-GCM is symmetric encryption and is only weakened slightly. The registration secrets are random values. The same files hold two exposed parts: the debugging tool's signature check, and the P-256 key exchange for push messages; see \"registration.machine.ts, crypto.ts and registration.hca.actors.ts\". That check accepts Ed25519 and Ed448, which are elliptic-curve signatures a quantum computer could break.",
+  "writer_words": 73,
+  "real_words": 73
+ },
+ {
+  "card_key": "E1-T0",
+  "field": "attack_surface",
+  "old_text_on_the_page": "Show false results in the debugging tool, or read recorded push notifications.",
+  "new_text": "None in this part. Through the two exposed parts: show false results in the debugging tool, or read recorded push notifications.",
+  "writer_words": 21,
+  "real_words": 21
+ },
+ {
+  "card_key": "E1-T9",
+  "field": "failure_mode",
+  "old_text_on_the_page": "Keys published in this record could be broken: someone could work out the private key behind each one.",
+  "new_text": "Nothing in this app code. A key published in the record could be broken; that is counted on the card \"PubkeyResolver profile (EIP-619)\".",
+  "writer_words": 23,
+  "real_words": 23
+ },
+ {
+  "card_key": "E1-T9",
+  "field": "quantum_exposure",
+  "old_text_on_the_page": "The record is defined as one secp256k1 public key in two 32-byte values, with no field for a key type.",
+  "new_text": "This app code is not exposed itself: it only reads the record. The record is defined as one secp256k1 public key in two 32-byte values, with no field for a key type.",
+  "writer_words": 32,
+  "real_words": 32
+ },
+ {
+  "card_key": "E1-T9",
+  "field": "attack_surface",
+  "old_text_on_the_page": "Work out the private key behind a published key and act as its holder wherever that key is used outside ENS.",
+  "new_text": "None in this app code. From a published key, work out the private key and act as its holder wherever that key is used outside ENS.",
+  "writer_words": 26,
+  "real_words": 26
+ }
+]

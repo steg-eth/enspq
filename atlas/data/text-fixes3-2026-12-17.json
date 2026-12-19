@@ -1,0 +1,122 @@
+[
+ {
+  "card_key": "A3-T3",
+  "field": "claim_title",
+  "old_text_on_the_page": "The accounts that deployed the contracts",
+  "new_text": "The accounts that deploy the contracts"
+ },
+ {
+  "card_key": "A3-T3",
+  "field": "function",
+  "old_text_on_the_page": "Deploy scripts installed the Name Wrapper and its image service.",
+  "new_text": "Deploy scripts deploy the Name Wrapper and its metadata service, and transfer ownership of the Name Wrapper to the owner account."
+ },
+ {
+  "card_key": "A3-T3",
+  "field": "failure_mode",
+  "old_text_on_the_page": "Someone could work out a deployer account's private key and act as that account.",
+  "new_text": "Someone could work out the private key of a deployer account, or of an owner account that is a wallet, and act as that account."
+ },
+ {
+  "card_key": "A3-T3",
+  "field": "attack_surface",
+  "old_text_on_the_page": "Only what a deployer account still controls.",
+  "new_text": "What a deployer or owner account still controls. The owner of the Name Wrapper can change its metadata service, its upgrade contract and its controllers."
+ },
+ {
+  "card_key": "A3-T3",
+  "field": "boundaries",
+  "old_text_on_the_page": "The findings do not say whether any deployer account still holds a role. A check of the contracts on the blockchain would answer it.",
+  "new_text": "The code does not show which account holds a role today, or whether the mainnet owner is a wallet or a contract. A check of the contracts on the blockchain would answer both."
+ },
+ {
+  "card_key": "A6-T3",
+  "field": "claim_title",
+  "old_text_on_the_page": "The accounts that deployed the contracts",
+  "new_text": "The accounts that deploy the contracts"
+ },
+ {
+  "card_key": "A6-T3",
+  "field": "function",
+  "old_text_on_the_page": "Deploy scripts installed the DNSSEC contract, its signature and hash modules, the DNS registrar, the suffix list and the offchain DNS resolver, and set the allowed top-level names.",
+  "new_text": "Deploy scripts deploy the DNSSEC contract, its signature and hash modules, the DNS registrar, the suffix list and the offchain DNS resolver, and enable the allowed top-level names. One script in another repository deploys the TLD token."
+ },
+ {
+  "card_key": "A6-T3",
+  "field": "failure_mode",
+  "old_text_on_the_page": "Someone could work out a deployer account's private key and act as that account.",
+  "new_text": "Someone could work out the private key of a deployer account, or of an owner account that is a wallet, and act as that account."
+ },
+ {
+  "card_key": "A6-T3",
+  "field": "attack_surface",
+  "old_text_on_the_page": "Only what a deployer account still controls.",
+  "new_text": "What a deployer or owner account still controls. The owner of the DNSSEC contract can change its signature and hash modules."
+ },
+ {
+  "card_key": "A6-T3",
+  "field": "boundaries",
+  "old_text_on_the_page": "The findings do not say whether any deployer account still holds a role. A check of the contracts on the blockchain would answer it. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance).",
+  "new_text": "The code does not show which account holds a role today, or whether the mainnet owner is a wallet or a contract. A check of the contracts on the blockchain would answer both. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance)."
+ },
+ {
+  "card_key": "B7-T1",
+  "field": "claim_title",
+  "old_text_on_the_page": "Copied signature code uses today's signatures",
+  "new_text": "Library signature code uses today's signatures"
+ },
+ {
+  "card_key": "B7-T1",
+  "field": "one_liner",
+  "old_text_on_the_page": "Copied libraries that recover signers and sign typed data. They use secp256k1 signatures.",
+  "new_text": "Libraries from other projects that recover signers and hash typed data. They use secp256k1 signatures."
+ },
+ {
+  "card_key": "B7-T1",
+  "field": "function",
+  "old_text_on_the_page": "Copies of Solady and OpenZeppelin inside ENSv2 supply secp256k1 signature recovery and typed-data hashing (EIP-712).",
+  "new_text": "Solady and OpenZeppelin libraries inside ENSv2 supply secp256k1 signature recovery and typed-data hashing (EIP-712)."
+ },
+ {
+  "card_key": "C2-T6",
+  "field": "classical_exposure",
+  "old_text_on_the_page": "See the BN254 card: two of these chains (Linea and Scroll) check their proofs with BN254.",
+  "new_text": "See the BN254 card: Linea checks its proofs with BN254."
+ },
+ {
+  "card_key": "C2-T6",
+  "field": "boundaries",
+  "old_text_on_the_page": "ENS does not control these rollups. Their own safeguards (delays, challenge periods) apply, except where a checker accepts roots that are not yet final.",
+  "new_text": "The checkers only read the rollup contracts. One Linea checker accepts state roots that are not yet final."
+ },
+ {
+  "card_key": "E1-T3",
+  "field": "failure_mode",
+  "old_text_on_the_page": "Nothing.",
+  "new_text": "Nothing practical."
+ },
+ {
+  "card_key": "E1-T3",
+  "field": "boundaries",
+  "old_text_on_the_page": "The check uses no key pair or signature, so a quantum computer has nothing to attack.",
+  "new_text": "The check uses no key pair or signature of its own. It hashes with Keccak-256 and compares addresses that it reads from the chain."
+ },
+ {
+  "card_key": "E1-T9",
+  "field": "function",
+  "old_text_on_the_page": "The apps read the public-key record when they move a name to a new resolver. They do not copy it: a move to the V2 PermissionedResolver drops it, and a resolver replacement is blocked when the source has one.",
+  "new_text": "The app reads the public-key record when it moves a name to a new resolver. It does not copy it: a move to the V2 PermissionedResolver drops it, and a resolver replacement is blocked when the source has one."
+ },
+ {
+  "card_key": "E1-T9",
+  "field": "quantum_exposure",
+  "old_text_on_the_page": "The record has room for one secp256k1 public key only, so a quantum-safe key cannot be published in it.",
+  "new_text": "The record is defined as one secp256k1 public key in two 32-byte values, with no field for a key type."
+ },
+ {
+  "card_key": "E1-T9",
+  "field": "boundaries",
+  "old_text_on_the_page": "The record only publishes a key. ENS itself checks nothing with it. The change is counted on the card \"PubkeyResolver profile (EIP-619)\", where the record is defined.",
+  "new_text": "The record only publishes a key. The resolver stores and returns it, and this app code only reads it. The change is counted on the card \"PubkeyResolver profile (EIP-619)\", where the record is defined."
+ }
+]

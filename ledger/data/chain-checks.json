@@ -1,0 +1,5 @@
+{
+ "schema": 1,
+ "note": "One read-only eth_call per row (decisions 99, 101c). Written when the row's pull request merges; the owner approves each call (approved_on). The target address is a Worker secret named by target_secret; no address goes in this file. selector: the 4-byte function selector. args: uint or bool only. expect: {\"nonzero\": true} or {\"equals\": \"<integer>\"}. sentence: what the check reads, shown as the deployed evidence (decision 123b).",
+ "checks": []
+}

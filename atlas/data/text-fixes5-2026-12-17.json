@@ -1,0 +1,26 @@
+[
+ {
+  "card_key": "B6-T1",
+  "field": "failure_mode",
+  "old_text_on_the_page": "Someone could work out a deployer account's private key and act as that account.",
+  "new_text": "Nothing in the helper itself. The signing with the configured key is counted on the card \"migration.ts and migrate.ts\"."
+ },
+ {
+  "card_key": "B6-T1",
+  "field": "quantum_exposure",
+  "old_text_on_the_page": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+  "new_text": "The helper signs nothing itself. It reads a configured secp256k1 private key and hands it to the scripts that sign; see \"migration.ts and migrate.ts\"."
+ },
+ {
+  "card_key": "B6-T1",
+  "field": "attack_surface",
+  "old_text_on_the_page": "Only what a deployer account still controls.",
+  "new_text": "None in the helper itself. With the configured key, act as the deployer, owner or manager account."
+ },
+ {
+  "card_key": "B6-T1",
+  "field": "boundaries",
+  "old_text_on_the_page": "The findings do not say whether any deployer account still holds a role. A check of the contracts on the blockchain would answer it.",
+  "new_text": "The code does not show whether any of these accounts still holds a role. A check of the contracts on the blockchain would answer it."
+ }
+]

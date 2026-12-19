@@ -1,0 +1,158 @@
+{
+ "schemaVersion": 2,
+ "generatedAt": "2026-12-14T20:34:25Z",
+ "title": "Design System: PQ Atlas",
+ "extensions": {
+  "colorMeta": {
+   "gate-ens-blue": {
+    "role": "gate",
+    "displayName": "ENS Blue",
+    "canonical": "#0080BC"
+   },
+   "gate-dao-green": {
+    "role": "gate",
+    "displayName": "DAO Green",
+    "canonical": "#007C23"
+   },
+   "gate-ethereum": {
+    "role": "gate",
+    "displayName": "Ethereum",
+    "canonical": "#011A25"
+   },
+   "gate-multi-brown": {
+    "role": "gate",
+    "displayName": "Multi Brown",
+    "canonical": "#674D49"
+   },
+   "gate-other-gray": {
+    "role": "gate",
+    "displayName": "Other Gray",
+    "canonical": "#4A5C63"
+   },
+   "stamp-red": {
+    "role": "signal",
+    "displayName": "Stamp Red",
+    "canonical": "#a03d33"
+   }
+  },
+  "typographyMeta": {
+   "body": {
+    "displayName": "Body",
+    "purpose": "Card text, one 46rem column."
+   },
+   "chip": {
+    "displayName": "Chip",
+    "purpose": "Table labels, centered inside the chip."
+   }
+  },
+  "shadows": [
+   {
+    "name": "card",
+    "value": "0 1px 1px rgb(16 35 67 / .04), 0 4px 8px -2px rgb(16 35 67 / .07), 0 16px 32px -12px rgb(16 35 67 / .14)",
+    "purpose": "The only lift on the page."
+   },
+   {
+    "name": "popup",
+    "value": "0 4px 18px rgba(0,0,0,.08)",
+    "purpose": "Fold-out popups."
+   }
+  ],
+  "motion": [
+   {
+    "name": "progress-bar",
+    "value": "transform scaleX, no easing, follows scroll",
+    "purpose": "Reading progress. Disabled under prefers-reduced-motion."
+   }
+  ],
+  "breakpoints": [
+   {
+    "name": "notes-inline",
+    "value": "1400px"
+   },
+   {
+    "name": "index-stacks",
+    "value": "900px"
+   },
+   {
+    "name": "table-stacks",
+    "value": "600px"
+   }
+  ]
+ },
+ "components": [
+  {
+   "name": "Gate chip: ENS Blue",
+   "kind": "chip",
+   "refersTo": "chip-gate-ens",
+   "description": "Names the party who acts. ENS Blue.",
+   "html": "<span class=\"ds-chip\">ENS Blue</span>",
+   "css": ".ds-chip{display:inline-block;box-sizing:border-box;min-width:6.5rem;text-align:center;font:.6875rem/1 ui-sans-serif,system-ui,sans-serif;padding:.28rem .45rem .3rem;border-radius:3px;background:#0080BC;color:#f4f6f7}"
+  },
+  {
+   "name": "Gate chip: DAO Green",
+   "kind": "chip",
+   "refersTo": "chip-gate-dao",
+   "description": "Names the party who acts. DAO Green.",
+   "html": "<span class=\"ds-chip\">DAO Green</span>",
+   "css": ".ds-chip{display:inline-block;box-sizing:border-box;min-width:6.5rem;text-align:center;font:.6875rem/1 ui-sans-serif,system-ui,sans-serif;padding:.28rem .45rem .3rem;border-radius:3px;background:#007C23;color:#f4f6f7}"
+  },
+  {
+   "name": "Gate chip: Ethereum",
+   "kind": "chip",
+   "refersTo": "chip-gate-ethereum",
+   "description": "Names the party who acts. Ethereum.",
+   "html": "<span class=\"ds-chip\">Ethereum</span>",
+   "css": ".ds-chip{display:inline-block;box-sizing:border-box;min-width:6.5rem;text-align:center;font:.6875rem/1 ui-sans-serif,system-ui,sans-serif;padding:.28rem .45rem .3rem;border-radius:3px;background:#011A25;color:#f4f6f7}"
+  },
+  {
+   "name": "Condition stamp",
+   "kind": "custom",
+   "refersTo": "card",
+   "description": "Marks a card that describes code a CRQC breaks.",
+   "html": "<span class=\"ds-stamp\">Broken by a CRQC</span>",
+   "css": ".ds-stamp{display:inline-block;font:700 .75rem/1 ui-sans-serif,system-ui,sans-serif;color:#a03d33;border:2px solid #a03d33;border-radius:3px;padding:.3rem .5rem;transform:rotate(-2deg)}"
+  },
+  {
+   "name": "Progress bar",
+   "kind": "custom",
+   "refersTo": "card",
+   "description": "2px reading progress at the top of the window.",
+   "html": "<div class=\"ds-bar\"></div>",
+   "css": ".ds-bar{height:2px;background:#14191b;transform:scaleX(.5);transform-origin:0 50%}"
+  }
+ ],
+ "narrative": {
+  "northStar": "The Field Ledger",
+  "overview": "A plain reference book for people who must trust the numbers.",
+  "keyCharacteristics": [
+   "Index bound to the card's height",
+   "Color means who acts",
+   "One sans, one mono",
+   "Left-aligned except chip words",
+   "Light and noir themes"
+  ],
+  "rules": [
+   {
+    "name": "The Who-Acts Rule",
+    "body": "Bright color means ENS can act; dark color means ENS waits.",
+    "section": "colors"
+   },
+   {
+    "name": "The Gray Default Rule",
+    "body": "If a mark is not a gate chip or the stamp, it is gray.",
+    "section": "colors"
+   },
+   {
+    "name": "The Binding Rule",
+    "body": "The index is exactly as tall as the card.",
+    "section": "layout"
+   }
+  ],
+  "dos": [
+   "Do keep every column of chips the same width and height."
+  ],
+  "donts": [
+   "Don't center column titles."
+  ]
+ }
+}

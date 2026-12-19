@@ -1,0 +1,205 @@
+{
+ "schema": 1,
+ "note": "One trigger per outside party (PRD 6a). eip and iana fire by themselves (decision 95a); watch only flags the owner when its source changes. A row fires when every party it waits on has fired. Empty values (eip null, mnemonics [], url null) are not watched until the owner sets them. rows: rows that wait on the party (information).",
+ "triggers": [
+  {
+   "party": "Ethereum",
+   "kind": "eip",
+   "eip": 8141,
+   "fire_on": [
+    "Final"
+   ],
+   "rows": 117,
+   "approved_on": "2026-12-15"
+  },
+  {
+   "party": "Base",
+   "kind": "watch",
+   "url": "https://www.base.org/blog/post-quantum-roadmap",
+   "rows": 12,
+   "approved_on": "2026-12-15",
+   "part": {
+    "start": "<article class=\"mx-auto flex w-full max-w-[720px] flex-col\">",
+    "end": "</article>"
+   }
+  },
+  {
+   "party": "Optimism",
+   "kind": "watch",
+   "url": "https://optimism.io/blog/a-post-quantum-roadmap-for-the-superchain",
+   "rows": 12,
+   "approved_on": "2026-12-15"
+  },
+  {
+   "party": "Linea",
+   "kind": "watch",
+   "url": "https://docs.linea.build/changelog/release-notes",
+   "rows": 12,
+   "approved_on": "2026-12-15"
+  },
+  {
+   "party": "Scroll",
+   "kind": "watch",
+   "urls": [
+    {
+     "url": "https://raw.githubusercontent.com/scroll-tech/go-ethereum/develop/core/types/transaction.go"
+    },
+    {
+     "url": "https://github.com/scroll-tech/go-ethereum/releases.atom"
+    }
+   ],
+   "rows": 11,
+   "approved_on": "2026-12-15"
+  },
+  {
+   "party": "Arbitrum",
+   "kind": "watch",
+   "url": "https://docs.arbitrum.io/run-a-node/arbos-releases/overview",
+   "rows": 10,
+   "approved_on": "2026-12-15"
+  },
+  {
+   "party": "browsers and certificate authorities",
+   "kind": "watch",
+   "url": "https://datatracker.ietf.org/feed/document-changes/draft-ietf-plants-merkle-tree-certs/",
+   "rows": 10,
+   "approved_on": "2026-12-15"
+  },
+  {
+   "party": "the DNS root",
+   "kind": "watch",
+   "url": "https://data.iana.org/root-anchors/root-anchors.xml",
+   "rows": 7,
+   "approved_on": "2026-12-15"
+  },
+  {
+   "party": "npm",
+   "kind": "watch",
+   "url": "https://raw.githubusercontent.com/npm/documentation/main/content/packages-and-modules/securing-your-code/generating-provenance-statements.mdx",
+   "rows": 3,
+   "approved_on": "2026-12-15"
+  },
+  {
+   "party": "GitHub",
+   "kind": "watch",
+   "url": "https://token.actions.githubusercontent.com/.well-known/openid-configuration",
+   "rows": 2,
+   "approved_on": "2026-12-15"
+  },
+  {
+   "party": "Rhinestone",
+   "kind": "watch",
+   "url": "https://docs.rhinestone.dev/home/resources/dashboard",
+   "rows": 1,
+   "approved_on": "2026-12-15"
+  },
+  {
+   "party": "SendGrid",
+   "kind": "watch",
+   "url": "https://www.twilio.com/docs/sendgrid/for-developers/tracking-events/getting-started-event-webhook-security-features",
+   "rows": 1,
+   "approved_on": "2026-12-15"
+  },
+  {
+   "party": "the Web Push standard",
+   "kind": "watch",
+   "url": "https://www.iana.org/assignments/http-authschemes",
+   "rows": 1,
+   "approved_on": "2026-12-15",
+   "part": {
+    "start": "<table class=\"sortable dtable dtable--divided dtable--compact\" id=\"table-authschemes\">",
+    "end": "</table>"
+   }
+  },
+  {
+   "party": "Telegram",
+   "kind": "watch",
+   "url": "https://oauth.telegram.org/.well-known/openid-configuration",
+   "rows": 1,
+   "approved_on": "2026-12-15"
+  },
+  {
+   "party": "Celo",
+   "kind": "watch",
+   "urls": [
+    {
+     "url": "https://github.com/celo-org/celo-kona/releases.atom"
+    },
+    {
+     "url": "https://github.com/celo-org/op-geth/releases.atom"
+    }
+   ],
+   "rows": 1,
+   "approved_on": "2026-12-15"
+  },
+  {
+   "party": "Polygon",
+   "kind": "watch",
+   "url": "https://polygon.technology/blog/polygon-post-quantum-readiness",
+   "rows": 1,
+   "approved_on": "2026-12-15"
+  },
+  {
+   "party": "World Chain",
+   "kind": "watch",
+   "urls": [
+    {
+     "url": "https://github.com/worldcoin/world-chain/commits/main/wips.atom"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/worldcoin/bedrock/main/CHANGELOG.md"
+    }
+   ],
+   "rows": 1,
+   "approved_on": "2026-12-15"
+  },
+  {
+   "party": "Google Cloud",
+   "kind": "watch",
+   "url": "https://docs.cloud.google.com/docs/authentication/token-types.md",
+   "rows": 1,
+   "approved_on": "2026-12-15"
+  },
+  {
+   "party": "Swarm",
+   "kind": "watch",
+   "url": "https://www.ethswarm.org/papers/formal-specification.pdf",
+   "rows": 1,
+   "approved_on": "2026-12-15"
+  },
+  {
+   "party": "Sigstore",
+   "kind": "watch",
+   "urls": [
+    {
+     "url": "https://github.com/sigstore/rekor-tiles/releases.atom"
+    },
+    {
+     "url": "https://github.com/sigstore/sigstore-go/releases.atom"
+    },
+    {
+     "url": "https://github.com/sigstore/sigstore-js/releases.atom"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sigstore/root-signing/main/targets/trusted_root.json"
+    }
+   ],
+   "rows": 1,
+   "approved_on": "2026-12-15"
+  },
+  {
+   "party": "DNS zone owners",
+   "kind": "watch",
+   "url": "https://data.iana.org/root-anchors/root-anchors.xml",
+   "rows": 1,
+   "approved_on": "2026-12-15"
+  },
+  {
+   "party": "ZKsync",
+   "kind": "watch",
+   "url": "https://www.zksync.io/blog/beyond-bn254-airbender-prime",
+   "rows": 1,
+   "approved_on": "2026-12-15"
+  }
+ ]
+}

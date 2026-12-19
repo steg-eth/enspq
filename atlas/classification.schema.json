@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Canonical Atlas classification (2026-12-18)",
+  "type": "object",
+  "required": [
+    "id",
+    "needs_new_crypto",
+    "sets"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "needs_new_crypto": {
+      "enum": [
+        "yes",
+        "no",
+        "out-of-scope",
+        "unassessed"
+      ]
+    },
+    "sets": {
+      "type": "array",
+      "maxItems": 2
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "needs_new_crypto": {
+            "const": "unassessed"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "sets": {
+            "maxItems": 0
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "needs_new_crypto": {
+            "const": "yes"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "sets": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ]
+}

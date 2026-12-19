@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "name": "ENS post-quantum audit, data files",
+ "built_on": "2026-12-19",
+ "counts": {
+  "findings": 483,
+  "findings_can_start_today": 234,
+  "ledger_rows": 280,
+  "ledger_rows_can_start_today": 156
+ },
+ "sources": {
+  "report-v3.md": "c2684e96e3c3ae1ad1583fc9ac4b03bf2e4aa62b67ce6a51a5a903d121d85ac9",
+  "atlas card-v3.html": "53841b09b6faf4f34ad9e991c69e108f4bf86bc263f57b733b869d4457c3d254",
+  "update-path-v3z4.jsonl": "7e3e97f87027dbfb4620ec67f77c64b7318338bcb23aff76392d7f2ec23f4606",
+  "ledger rows-index.json": "59a850820143d1d32dbf58ae9f9127ac78af743acc6c149dc5871bcbf81532d6",
+  "ledger code-blocks.jsonl": "6cadb30bb3acdc96eb9e107aad975aa31edeb13b88ed74ff24308467f5fac15d"
+ },
+ "files": {
+  "findings.csv": "e95816c290973494ab9b1e80a2e1372aa7e701259cc5c20a28754e3a4a21ac7c",
+  "findings.json": "59611af48583fe0f093cd55d8ed23711668d67da43df48b544f9fd8b50c5926e",
+  "ledger.csv": "fbe38a5154eae4be564b104b4637a2a560ed00edca343469bbdf1b9addd014b2",
+  "ledger.json": "26873846e3a8c7f2f6d501124d77919ace9e59f0c4bdbc3b30385ee5ae2a66f1",
+  "llms.txt": "c06d023b34efd2de2975d405231c0282c1b140e8613b6e26ac5b1a937b1e152d"
+ },
+ "license": "CC BY 4.0",
+ "rules": "No priority, no deadline and no recommendation. Live progress is at the Worker status.json."
+}

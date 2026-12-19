@@ -1,0 +1,68 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "status.schema.json",
+ "title": "enspq.eth ledger status file, schema 1",
+ "description": "The only interface between the Worker and the page. tools/check_status.py checks this shape and the rules that a JSON Schema cannot state: every frozen row ID is present once, counts equal the sum of row statuses, and each status has its evidence.",
+ "type": "object",
+ "required": ["schema", "generated_at", "counts", "rows"],
+ "additionalProperties": false,
+ "properties": {
+  "schema": {"const": 1},
+  "generated_at": {"type": "string", "format": "date-time"},
+  "sample": {"type": "boolean", "description": "true only in test samples"},
+  "counts": {
+   "type": "object", "additionalProperties": false,
+   "required": ["not_started", "in_progress", "merged", "deployed", "retired", "not_yet_deployed", "published_only"],
+   "properties": {
+    "not_started": {"type": "integer", "minimum": 0}, "in_progress": {"type": "integer", "minimum": 0},
+    "merged": {"type": "integer", "minimum": 0}, "deployed": {"type": "integer", "minimum": 0},
+    "retired": {"type": "integer", "minimum": 0}, "not_yet_deployed": {"type": "integer", "minimum": 0},
+    "published_only": {"type": "integer", "minimum": 0}
+   }
+  },
+  "rows": {
+   "type": "object",
+   "description": "Key: the frozen row ID (data/row-keys.json).",
+   "additionalProperties": {"$ref": "#/$defs/row"}
+  }
+ },
+ "$defs": {
+  "pr": {
+   "type": "object", "additionalProperties": false, "required": ["url", "state", "counted_by"],
+   "properties": {
+    "url": {"type": "string", "pattern": "^https://github\\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+/pull/[1-9][0-9]*$"},
+    "state": {"enum": ["open", "merged"]},
+    "counted_by": {"enum": ["opened", "reviewed", "approved", "merged"]}
+   }
+  },
+  "row": {
+   "type": "object", "additionalProperties": false, "required": ["status", "evidence"],
+   "properties": {
+    "status": {"enum": ["not_started", "in_progress", "merged", "deployed", "retired", "not_yet_deployed", "published_only"]},
+    "evidence": {
+     "type": "object", "additionalProperties": false,
+     "properties": {
+      "prs": {"type": "array", "items": {"$ref": "#/$defs/pr"}},
+      "deployed": {
+       "type": "object", "additionalProperties": false, "required": ["by", "sentence", "checked_at"],
+       "properties": {
+        "by": {"enum": ["chain_check", "owner_mark"]},
+        "sentence": {"type": "string", "minLength": 10, "maxLength": 240},
+        "checked_at": {"type": "string", "format": "date-time"}
+       }
+      },
+      "audit": {"const": true, "description": "the baseline status comes from the audit's in-use check"}
+     }
+    },
+    "trigger": {
+     "type": "object", "additionalProperties": false, "required": ["state", "source"],
+     "properties": {
+      "state": {"const": "fired"},
+      "source": {"enum": ["eip", "iana", "owner"]},
+      "link": {"type": ["string", "null"], "description": "only an EIP or IANA page (PRD 9); null for an owner-confirmed trigger"}
+     }
+    }
+   }
+  }
+ }
+}

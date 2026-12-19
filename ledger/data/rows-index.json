@@ -1,0 +1,5530 @@
+{
+ "schema": 1,
+ "need": 483,
+ "today": 234,
+ "rows": [
+  {
+   "id": "ensdomains/apps-monorepo/.github/workflows/release-portal.yml",
+   "repo": "ensdomains/apps-monorepo",
+   "path": ".github/workflows/release-portal.yml",
+   "kind": "file",
+   "layer": "F",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "apps-monorepo@74fc733646c839046bd753dc1d0064f11a4bd4e6:.github/workflows/release-portal.yml:155:other",
+    "apps-monorepo@74fc733646c839046bd753dc1d0064f11a4bd4e6:.github/workflows/release-portal.yml:166:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/apps-monorepo/apps/manager/src/features/migration/commemorative-nft/contract.ts",
+   "repo": "ensdomains/apps-monorepo",
+   "path": "apps/manager/src/features/migration/commemorative-nft/contract.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "apps-monorepo@74fc733646c839046bd753dc1d0064f11a4bd4e6:apps/manager/src/features/migration/commemorative-nft/contract.ts:claimCommemorativeNft:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/apps-monorepo/apps/manager/src/features/migration/components/revokeMigrationApproval.ts",
+   "repo": "ensdomains/apps-monorepo",
+   "path": "apps/manager/src/features/migration/components/revokeMigrationApproval.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "apps-monorepo@74fc733646c839046bd753dc1d0064f11a4bd4e6:apps/manager/src/features/migration/components/revokeMigrationApproval.ts:77:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/apps-monorepo/apps/manager/src/features/migration/service/graceRenewal.ts",
+   "repo": "ensdomains/apps-monorepo",
+   "path": "apps/manager/src/features/migration/service/graceRenewal.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "apps-monorepo@74fc733646c839046bd753dc1d0064f11a4bd4e6:apps/manager/src/features/migration/service/graceRenewal.ts:executeGraceRenewal:offchain-signer",
+    "apps-monorepo@74fc733646c839046bd753dc1d0064f11a4bd4e6:apps/manager/src/features/migration/service/graceRenewal.ts:submitGraceRenewal:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/apps-monorepo/apps/manager/src/features/notifications/data/queries/auth.ts",
+   "repo": "ensdomains/apps-monorepo",
+   "path": "apps/manager/src/features/notifications/data/queries/auth.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "apps-monorepo@74fc733646c839046bd753dc1d0064f11a4bd4e6:apps/manager/src/features/notifications/data/queries/auth.ts:mutationFn:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/apps-monorepo/apps/manager/src/features/profile/service/profileImageUpload.ts",
+   "repo": "ensdomains/apps-monorepo",
+   "path": "apps/manager/src/features/profile/service/profileImageUpload.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "apps-monorepo@74fc733646c839046bd753dc1d0064f11a4bd4e6:apps/manager/src/features/profile/service/profileImageUpload.ts:signImageUpload:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/apps-monorepo/apps/manager/src/features/register-v2/service/l2FundingSource.ts",
+   "repo": "ensdomains/apps-monorepo",
+   "path": "apps/manager/src/features/register-v2/service/l2FundingSource.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Multi",
+    "waits_on": "Arbitrum, Base and Optimism"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "apps-monorepo@74fc733646c839046bd753dc1d0064f11a4bd4e6:apps/manager/src/features/register-v2/service/l2FundingSource.ts:getL2FundingSource.ensureAllowance:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/apps-monorepo/apps/manager/src/features/wallet/service/leftoverFunds.ts",
+   "repo": "ensdomains/apps-monorepo",
+   "path": "apps/manager/src/features/wallet/service/leftoverFunds.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "apps-monorepo@74fc733646c839046bd753dc1d0064f11a4bd4e6:apps/manager/src/features/wallet/service/leftoverFunds.ts:send:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/apps-monorepo/apps/manager/src/lib/smart-account/issueRhinestoneAccessToken.ts",
+   "repo": "ensdomains/apps-monorepo",
+   "path": "apps/manager/src/lib/smart-account/issueRhinestoneAccessToken.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "app-release",
+   "gate": {
+    "kind": "o",
+    "name": "Rhinestone",
+    "waits_on": "Rhinestone"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "apps-monorepo@74fc733646c839046bd753dc1d0064f11a4bd4e6:apps/manager/src/lib/smart-account/issueRhinestoneAccessToken.ts:mintAccessToken:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/apps-monorepo/apps/portal/src/features/dns-import/queries/getDnsImportData.ts",
+   "repo": "ensdomains/apps-monorepo",
+   "path": "apps/portal/src/features/dns-import/queries/getDnsImportData.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "dao-swappable",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "apps-monorepo@74fc733646c839046bd753dc1d0064f11a4bd4e6:apps/portal/src/features/dns-import/queries/getDnsImportData.ts:36:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/apps-monorepo/apps/portal/src/features/dnssec-debug/constants.ts",
+   "repo": "ensdomains/apps-monorepo",
+   "path": "apps/portal/src/features/dnssec-debug/constants.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "app-release",
+   "gate": {
+    "kind": "o",
+    "name": "DNS root",
+    "waits_on": "the DNS root"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "apps-monorepo@74fc733646c839046bd753dc1d0064f11a4bd4e6:apps/portal/src/features/dnssec-debug/constants.ts:67:trust-anchor"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/apps-monorepo/apps/portal/src/features/dnssec-debug/utils/crypto.ts",
+   "repo": "ensdomains/apps-monorepo",
+   "path": "apps/portal/src/features/dnssec-debug/utils/crypto.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "app-release",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "apps-monorepo@74fc733646c839046bd753dc1d0064f11a4bd4e6:apps/portal/src/features/dnssec-debug/utils/crypto.ts:verifyDnssecSignature:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/apps-monorepo/apps/portal/src/features/reverse-resolution/hooks/useSetL2ReverseName.ts",
+   "repo": "ensdomains/apps-monorepo",
+   "path": "apps/portal/src/features/reverse-resolution/hooks/useSetL2ReverseName.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Multi",
+    "waits_on": "Arbitrum, Base, Linea, Optimism and Scroll"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "apps-monorepo@74fc733646c839046bd753dc1d0064f11a4bd4e6:apps/portal/src/features/reverse-resolution/hooks/useSetL2ReverseName.ts:useSetL2ReverseName.mutationFn:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/apps-monorepo/packages/smart-account/src/providers/rhinestone/l2-bridge.ts",
+   "repo": "ensdomains/apps-monorepo",
+   "path": "packages/smart-account/src/providers/rhinestone/l2-bridge.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Multi",
+    "waits_on": "Arbitrum, Base and Optimism"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "apps-monorepo@74fc733646c839046bd753dc1d0064f11a4bd4e6:packages/smart-account/src/providers/rhinestone/l2-bridge.ts:485:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/apps-monorepo/packages/smart-account/src/providers/rhinestone/revoke-sessions.ts",
+   "repo": "ensdomains/apps-monorepo",
+   "path": "packages/smart-account/src/providers/rhinestone/revoke-sessions.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "apps-monorepo@74fc733646c839046bd753dc1d0064f11a4bd4e6:packages/smart-account/src/providers/rhinestone/revoke-sessions.ts:sendAndConfirm:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/apps-monorepo/packages/smart-account/src/providers/rhinestone/session.ts",
+   "repo": "ensdomains/apps-monorepo",
+   "path": "packages/smart-account/src/providers/rhinestone/session.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "redeploy",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "apps-monorepo@74fc733646c839046bd753dc1d0064f11a4bd4e6:packages/smart-account/src/providers/rhinestone/session.ts:createDestinationSession:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/apps-monorepo/packages/transaction-manager/src/actors/eoa-batch-transport.actor.ts",
+   "repo": "ensdomains/apps-monorepo",
+   "path": "packages/transaction-manager/src/actors/eoa-batch-transport.actor.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "apps-monorepo@74fc733646c839046bd753dc1d0064f11a4bd4e6:packages/transaction-manager/src/actors/eoa-batch-transport.actor.ts:submitEOABatch:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/apps-monorepo/packages/transaction-manager/src/actors/eoa-transport.actor.ts",
+   "repo": "ensdomains/apps-monorepo",
+   "path": "packages/transaction-manager/src/actors/eoa-transport.actor.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "apps-monorepo@74fc733646c839046bd753dc1d0064f11a4bd4e6:packages/transaction-manager/src/actors/eoa-transport.actor.ts:submitEOATransaction:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/apps-monorepo/packages/transaction-manager/src/actors/warp-transport.actor.ts",
+   "repo": "ensdomains/apps-monorepo",
+   "path": "packages/transaction-manager/src/actors/warp-transport.actor.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "redeploy",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "apps-monorepo@74fc733646c839046bd753dc1d0064f11a4bd4e6:packages/transaction-manager/src/actors/warp-transport.actor.ts:submitWarpTransaction:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/apps-monorepo/packages/transaction-manager/src/helpers/hca-funding-approval.ts",
+   "repo": "ensdomains/apps-monorepo",
+   "path": "packages/transaction-manager/src/helpers/hca-funding-approval.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "apps-monorepo@74fc733646c839046bd753dc1d0064f11a4bd4e6:packages/transaction-manager/src/helpers/hca-funding-approval.ts:submitReservedApproval:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/apps-monorepo/packages/transaction-manager/src/helpers/hca-usdc-permit.ts",
+   "repo": "ensdomains/apps-monorepo",
+   "path": "packages/transaction-manager/src/helpers/hca-usdc-permit.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "app-release",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "apps-monorepo@74fc733646c839046bd753dc1d0064f11a4bd4e6:packages/transaction-manager/src/helpers/hca-usdc-permit.ts:115:ecrecover"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/apps-monorepo/packages/transaction-manager/src/machines/registration/registration.hca.actors.ts",
+   "repo": "ensdomains/apps-monorepo",
+   "path": "packages/transaction-manager/src/machines/registration/registration.hca.actors.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "apps-monorepo@74fc733646c839046bd753dc1d0064f11a4bd4e6:packages/transaction-manager/src/machines/registration/registration.hca.actors.ts:signDaiFundingPermitActor:offchain-signer",
+    "apps-monorepo@74fc733646c839046bd753dc1d0064f11a4bd4e6:packages/transaction-manager/src/machines/registration/registration.hca.actors.ts:signFundingPermitActor:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/apps-monorepo/packages/transaction-manager/src/machines/registration/withheld-867d42cb8c00.actors.ts",
+   "repo": "ensdomains/apps-monorepo",
+   "path": "packages/transaction-manager/src/machines/registration/withheld-867d42cb8c00.actors.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "apps-monorepo@74fc733646c839046bd753dc1d0064f11a4bd4e6:packages/transaction-manager/src/machines/registration/withheld-867d42cb8c00.actors.ts:286:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/apps-monorepo/workers/api-worker/src/app/routes/webhook/sendgrid.ts",
+   "repo": "ensdomains/apps-monorepo",
+   "path": "workers/api-worker/src/app/routes/webhook/sendgrid.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "app-release",
+   "gate": {
+    "kind": "o",
+    "name": "SendGrid",
+    "waits_on": "SendGrid"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "apps-monorepo@74fc733646c839046bd753dc1d0064f11a4bd4e6:workers/api-worker/src/app/routes/webhook/sendgrid.ts:95:p256-verify"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/apps-monorepo/workers/api-worker/src/services/auth/helpers.ts",
+   "repo": "ensdomains/apps-monorepo",
+   "path": "workers/api-worker/src/services/auth/helpers.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "apps-monorepo@74fc733646c839046bd753dc1d0064f11a4bd4e6:workers/api-worker/src/services/auth/helpers.ts:25:erc1271"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/apps-monorepo/workers/api-worker/src/services/auth/index.ts",
+   "repo": "ensdomains/apps-monorepo",
+   "path": "workers/api-worker/src/services/auth/index.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "app-release",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "apps-monorepo@74fc733646c839046bd753dc1d0064f11a4bd4e6:workers/api-worker/src/services/auth/index.ts:182:ecrecover"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/apps-monorepo/workers/api-worker/src/services/delivery/push.ts",
+   "repo": "ensdomains/apps-monorepo",
+   "path": "workers/api-worker/src/services/delivery/push.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "app-release",
+   "gate": {
+    "kind": "o",
+    "name": "The Web Push standard",
+    "waits_on": "the Web Push standard"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "apps-monorepo@74fc733646c839046bd753dc1d0064f11a4bd4e6:workers/api-worker/src/services/delivery/push.ts:106:other",
+    "apps-monorepo@74fc733646c839046bd753dc1d0064f11a4bd4e6:workers/api-worker/src/services/delivery/push.ts:125:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/apps-monorepo/workers/api-worker/src/services/telegram/oidc.ts",
+   "repo": "ensdomains/apps-monorepo",
+   "path": "workers/api-worker/src/services/telegram/oidc.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "app-release",
+   "gate": {
+    "kind": "o",
+    "name": "Telegram",
+    "waits_on": "Telegram"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "apps-monorepo@74fc733646c839046bd753dc1d0064f11a4bd4e6:workers/api-worker/src/services/telegram/oidc.ts:verifyTelegramIdToken:rsa-verify"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/lib/ens-contracts/contracts/ccipRead/GatewayProvider.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/lib/ens-contracts/contracts/ccipRead/GatewayProvider.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/lib/ens-contracts/contracts/ccipRead/GatewayProvider.sol:GatewayProvider.setGateways(string[]):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/lib/ens-contracts/contracts/resolvers/profiles/DNSResolver.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/lib/ens-contracts/contracts/resolvers/profiles/DNSResolver.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/lib/ens-contracts/contracts/resolvers/profiles/DNSResolver.sol:DNSResolver.setDNSRecords(bytes32,bytes):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/lib/ens-contracts/contracts/resolvers/profiles/PubkeyResolver.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/lib/ens-contracts/contracts/resolvers/profiles/PubkeyResolver.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "redeploy",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/lib/ens-contracts/contracts/resolvers/profiles/PubkeyResolver.sol:PubkeyResolver.setPubkey(bytes32,bytes32,bytes32):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/lib/nexus/contracts/Nexus.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/lib/nexus/contracts/Nexus.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "redeploy",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/lib/nexus/contracts/Nexus.sol:Nexus.initializeAccount(bytes):ecrecover",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/lib/nexus/contracts/Nexus.sol:Nexus.setRegistry(IERC7484,address[],uint8):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/lib/nexus/contracts/base/BaseAccount.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/lib/nexus/contracts/base/BaseAccount.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "redeploy",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/lib/nexus/contracts/base/BaseAccount.sol:BaseAccount.withdrawDepositTo(address,uint256):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/lib/nexus/contracts/lib/LibPREP.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/lib/nexus/contracts/lib/LibPREP.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "redeploy",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/lib/nexus/contracts/lib/LibPREP.sol:LibPREP.isValid(address,bytes32,address):ecrecover"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/lib/solady/src/utils/ECDSA.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/lib/solady/src/utils/ECDSA.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "redeploy",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/lib/solady/src/utils/ECDSA.sol:ECDSA.recover(bytes32,bytes32,bytes32):ecrecover",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/lib/solady/src/utils/ECDSA.sol:ECDSA.recover(bytes32,uint8,bytes32,bytes32):ecrecover",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/lib/solady/src/utils/ECDSA.sol:ECDSA.recoverCalldata(bytes32,bytes):ecrecover",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/lib/solady/src/utils/ECDSA.sol:ECDSA.tryRecover(bytes32,bytes):ecrecover",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/lib/solady/src/utils/ECDSA.sol:ECDSA.tryRecover(bytes32,bytes32,bytes32):ecrecover",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/lib/solady/src/utils/ECDSA.sol:ECDSA.tryRecoverCalldata(bytes32,bytes):ecrecover"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/script/migrate.ts",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/script/migrate.ts",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/script/migrate.ts:disableV1Registrars:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/script/migrate.ts:reclaimV1RegistrarOwnership:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/script/migrate.ts:sendAdminWrite:other#L2207",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/script/migrate.ts:sendOwnerGatedWrite:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/script/migration.ts",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/script/migration.ts",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@48b3e2d39513b9dd32ef1850877a29009bc807b9:contracts/script/migration.ts:disableV1Registrars:offchain-signer",
+    "contracts-v2@48b3e2d39513b9dd32ef1850877a29009bc807b9:contracts/script/migration.ts:executePreparedOwnerTransactions:offchain-signer",
+    "contracts-v2@48b3e2d39513b9dd32ef1850877a29009bc807b9:contracts/script/migration.ts:privateKeyRpcProvider.request:offchain-signer",
+    "contracts-v2@48b3e2d39513b9dd32ef1850877a29009bc807b9:contracts/script/migration.ts:reclaimV1RegistrarOwnership:offchain-signer",
+    "contracts-v2@48b3e2d39513b9dd32ef1850877a29009bc807b9:contracts/script/migration.ts:registerViaV1Controller:offchain-signer",
+    "contracts-v2@48b3e2d39513b9dd32ef1850877a29009bc807b9:contracts/script/migration.ts:sendAdminWrite:offchain-signer",
+    "contracts-v2@48b3e2d39513b9dd32ef1850877a29009bc807b9:contracts/script/migration.ts:sendOwnerGatedWrite:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/script/migrations/ownerTx.ts",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/script/migrations/ownerTx.ts",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/script/migrations/ownerTx.ts:executePreparedOwnerTransactions:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/script/migrations/prepareMigration.ts",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/script/migrations/prepareMigration.ts",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/script/migrations/prepareMigration.ts:main:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/script/migrations/rpc.ts",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/script/migrations/rpc.ts",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/script/migrations/rpc.ts:privateKeyRpcProvider.request:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/script/preMigration.ts",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/script/preMigration.ts",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@48b3e2d39513b9dd32ef1850877a29009bc807b9:contracts/script/preMigration.ts:submitBatchWithBinaryFallback:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/script/preMigration.ts:submitBatchWithBinaryFallback:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/script/prepareMigration.ts",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/script/prepareMigration.ts",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@48b3e2d39513b9dd32ef1850877a29009bc807b9:contracts/script/prepareMigration.ts:main:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/src/access-control/EnhancedAccessControl.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/src/access-control/EnhancedAccessControl.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/access-control/EnhancedAccessControl.sol:EnhancedAccessControl.modifier:canGrantRoles(uint256,uint256):other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/access-control/EnhancedAccessControl.sol:EnhancedAccessControl.modifier:canRevokeRoles(uint256,uint256):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/src/dns/DNSTLDResolver.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/src/dns/DNSTLDResolver.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "dao-swappable",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@48b3e2d39513b9dd32ef1850877a29009bc807b9:contracts/src/dns/DNSTLDResolver.sol:DNSTLDResolver._verifyDNSSEC(bytes,bytes):other",
+    "contracts-v2@db889488ec132c7c974102b1df424cbe7a7cb51d:contracts/src/dns/DNSTLDResolver.sol:328:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/src/dns/DNSTXTResolver.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/src/dns/DNSTXTResolver.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "redeploy",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@48b3e2d39513b9dd32ef1850877a29009bc807b9:contracts/src/dns/DNSTXTResolver.sol:DNSTXTResolver.resolve(bytes,bytes,bytes):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/src/dns/TemporaryDNSRegistrar.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/src/dns/TemporaryDNSRegistrar.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/dns/TemporaryDNSRegistrar.sol:77:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/src/erc1155/ERC1155Singleton.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/src/erc1155/ERC1155Singleton.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/erc1155/ERC1155Singleton.sol:ERC1155Singleton._checkApproval(address,address):other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/erc1155/ERC1155Singleton.sol:ERC1155Singleton.setApprovalForAll(address,bool):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/src/hca/HCAFundingSessionValidator.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/src/hca/HCAFundingSessionValidator.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "redeploy",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": "not_yet_deployed",
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/hca/HCAFundingSessionValidator.sol:179:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/hca/HCAFundingSessionValidator.sol:349:ecrecover"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/src/hca/HCAOwnerAndSessionValidator.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/src/hca/HCAOwnerAndSessionValidator.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "redeploy",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/hca/HCAOwnerAndSessionValidator.sol:239:ecrecover",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/hca/HCAOwnerAndSessionValidator.sol:408:ecrecover",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/hca/HCAOwnerAndSessionValidator.sol:477:ecrecover",
+    "contracts-v2@db889488ec132c7c974102b1df424cbe7a7cb51d:contracts/src/hca/HCAOwnerAndSessionValidator.sol:239:ecrecover",
+    "contracts-v2@db889488ec132c7c974102b1df424cbe7a7cb51d:contracts/src/hca/HCAOwnerAndSessionValidator.sol:264:ecrecover",
+    "contracts-v2@db889488ec132c7c974102b1df424cbe7a7cb51d:contracts/src/hca/HCAOwnerAndSessionValidator.sol:408:ecrecover",
+    "contracts-v2@db889488ec132c7c974102b1df424cbe7a7cb51d:contracts/src/hca/HCAOwnerAndSessionValidator.sol:477:ecrecover",
+    "contracts-v2@db889488ec132c7c974102b1df424cbe7a7cb51d:contracts/src/hca/HCAOwnerAndSessionValidator.sol:494:ecrecover"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/src/hca/StandaloneHCAFactory.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/src/hca/StandaloneHCAFactory.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/hca/StandaloneHCAFactory.sol:101:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/src/hca/StandaloneSingleOwnerHCA.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/src/hca/StandaloneSingleOwnerHCA.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/hca/StandaloneSingleOwnerHCA.sol:108:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/src/hca/libraries/HCASignatureLib.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/src/hca/libraries/HCASignatureLib.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "redeploy",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/hca/libraries/HCASignatureLib.sol:103:ecrecover"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/src/hca/libraries/HCASmartSessionLib.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/src/hca/libraries/HCASmartSessionLib.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "redeploy",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/hca/libraries/HCASmartSessionLib.sol:115:ecrecover"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/src/migration/MigrationHelper.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/src/migration/MigrationHelper.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/migration/MigrationHelper.sol:207:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/src/migration/UnlockedMigrationController.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/src/migration/UnlockedMigrationController.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/migration/UnlockedMigrationController.sol:101:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/src/registrar/AbstractETHRegistrar.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/src/registrar/AbstractETHRegistrar.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/registrar/AbstractETHRegistrar.sol:AbstractETHRegistrar.setRentPriceOracle(IRentPriceOracle):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/src/registrar/ETHRenewerV1.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/src/registrar/ETHRenewerV1.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/registrar/ETHRenewerV1.sol:100:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/registrar/ETHRenewerV1.sol:93:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/src/registrar/StandardRentPriceOracle.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/src/registrar/StandardRentPriceOracle.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/registrar/StandardRentPriceOracle.sol:231:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/registrar/StandardRentPriceOracle.sol:250:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/registrar/StandardRentPriceOracle.sol:259:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/src/registry/BoxedURIRenderer.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/src/registry/BoxedURIRenderer.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/registry/BoxedURIRenderer.sol:50:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/src/registry/PermissionedRegistry.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/src/registry/PermissionedRegistry.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/registry/PermissionedRegistry.sol:150:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/registry/PermissionedRegistry.sol:158:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/registry/PermissionedRegistry.sol:167:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/registry/PermissionedRegistry.sol:177:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/registry/PermissionedRegistry.sol:188:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/registry/PermissionedRegistry.sol:229:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/registry/PermissionedRegistry.sol:252:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/registry/PermissionedRegistry.sol:267:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/registry/PermissionedRegistry.sol:276:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/registry/PermissionedRegistry.sol:303:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/registry/PermissionedRegistry.sol:467:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/registry/PermissionedRegistry.sol:479:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/registry/PermissionedRegistry.sol:656:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/src/registry/StaticURIRenderer.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/src/registry/StaticURIRenderer.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/registry/StaticURIRenderer.sol:53:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/src/registry/UserRegistry.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/src/registry/UserRegistry.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/registry/UserRegistry.sol:120:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/src/registry/WrapperRegistry.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/src/registry/WrapperRegistry.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/registry/WrapperRegistry.sol:268:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/registry/WrapperRegistry.sol:290:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/src/resolver/PermissionedResolver.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/src/resolver/PermissionedResolver.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "redeploy",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@48b3e2d39513b9dd32ef1850877a29009bc807b9:contracts/src/resolver/PermissionedResolver.sol:PermissionedResolver._authorizeUpgrade(address):other",
+    "contracts-v2@48b3e2d39513b9dd32ef1850877a29009bc807b9:contracts/src/resolver/PermissionedResolver.sol:PermissionedResolver.authorizeAddrRoles(bytes,uint256,address,bool):other#L379",
+    "contracts-v2@48b3e2d39513b9dd32ef1850877a29009bc807b9:contracts/src/resolver/PermissionedResolver.sol:PermissionedResolver.authorizeDataRoles(bytes,string,address,bool):other#L351",
+    "contracts-v2@48b3e2d39513b9dd32ef1850877a29009bc807b9:contracts/src/resolver/PermissionedResolver.sol:PermissionedResolver.authorizeNameRoles(bytes,uint256,address,bool):other#L285",
+    "contracts-v2@48b3e2d39513b9dd32ef1850877a29009bc807b9:contracts/src/resolver/PermissionedResolver.sol:PermissionedResolver.authorizeTextRoles(bytes,string,address,bool):other#L318",
+    "contracts-v2@48b3e2d39513b9dd32ef1850877a29009bc807b9:contracts/src/resolver/PermissionedResolver.sol:PermissionedResolver.setAddr(bytes32,uint256,bytes):other",
+    "contracts-v2@48b3e2d39513b9dd32ef1850877a29009bc807b9:contracts/src/resolver/PermissionedResolver.sol:PermissionedResolver.setAlias(bytes,bytes):other",
+    "contracts-v2@48b3e2d39513b9dd32ef1850877a29009bc807b9:contracts/src/resolver/PermissionedResolver.sol:PermissionedResolver.setData(bytes32,string,bytes):other",
+    "contracts-v2@48b3e2d39513b9dd32ef1850877a29009bc807b9:contracts/src/resolver/PermissionedResolver.sol:PermissionedResolver.setPubkey(bytes32,bytes32,bytes32):other",
+    "contracts-v2@48b3e2d39513b9dd32ef1850877a29009bc807b9:contracts/src/resolver/PermissionedResolver.sol:PermissionedResolver.setText(bytes32,string,string):other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/resolver/PermissionedResolver.sol:152:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/resolver/PermissionedResolver.sol:166:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/resolver/PermissionedResolver.sol:180:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/resolver/PermissionedResolver.sol:190:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/resolver/PermissionedResolver.sol:200:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/resolver/PermissionedResolver.sol:213:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/resolver/PermissionedResolver.sol:223:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/resolver/PermissionedResolver.sol:233:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/resolver/PermissionedResolver.sol:256:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/resolver/PermissionedResolver.sol:292:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/resolver/PermissionedResolver.sol:348:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/src/resolver/PublicResolverV2.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/src/resolver/PublicResolverV2.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "redeploy",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@48b3e2d39513b9dd32ef1850877a29009bc807b9:contracts/src/resolver/PublicResolverV2.sol:33:other",
+    "contracts-v2@48b3e2d39513b9dd32ef1850877a29009bc807b9:contracts/src/resolver/PublicResolverV2.sol:PublicResolverV2.approve(bytes32,address,bool):other",
+    "contracts-v2@48b3e2d39513b9dd32ef1850877a29009bc807b9:contracts/src/resolver/PublicResolverV2.sol:PublicResolverV2.isAuthorised(bytes32):other",
+    "contracts-v2@48b3e2d39513b9dd32ef1850877a29009bc807b9:contracts/src/resolver/PublicResolverV2.sol:PublicResolverV2.setApprovalForAll(address,bool):other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/resolver/PublicResolverV2.sol:134:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/resolver/PublicResolverV2.sol:145:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/resolver/PublicResolverV2.sol:181:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/src/reverse-registrar/DefaultReverseRegistrarAdapter.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/src/reverse-registrar/DefaultReverseRegistrarAdapter.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "redeploy",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@48b3e2d39513b9dd32ef1850877a29009bc807b9:contracts/src/reverse-registrar/DefaultReverseRegistrarAdapter.sol:DefaultReverseRegistrarAdapter.setName(address,string):other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/reverse-registrar/DefaultReverseRegistrarAdapter.sol:65:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/reverse-registrar/DefaultReverseRegistrarAdapter.sol:73:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/src/reverse-registrar/L2ReverseRegistrar.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/src/reverse-registrar/L2ReverseRegistrar.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Multi",
+    "waits_on": "Arbitrum, Base, Linea, Optimism and Scroll"
+   },
+   "can_start": false,
+   "baseline": "not_yet_deployed",
+   "atlas_finding_ids": [
+    "contracts-v2@48b3e2d39513b9dd32ef1850877a29009bc807b9:contracts/src/reverse-registrar/L2ReverseRegistrar.sol:L2ReverseRegistrar._validateSignature(bytes,address,bytes32):ecrecover",
+    "contracts-v2@48b3e2d39513b9dd32ef1850877a29009bc807b9:contracts/src/reverse-registrar/L2ReverseRegistrar.sol:L2ReverseRegistrar._validateSignature(bytes,address,bytes32):erc1271",
+    "contracts-v2@48b3e2d39513b9dd32ef1850877a29009bc807b9:contracts/src/reverse-registrar/L2ReverseRegistrar.sol:L2ReverseRegistrar.setName(string):other",
+    "contracts-v2@48b3e2d39513b9dd32ef1850877a29009bc807b9:contracts/src/reverse-registrar/L2ReverseRegistrar.sol:L2ReverseRegistrar.setNameForAddr(address,string):other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/reverse-registrar/L2ReverseRegistrar.sol:105:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/reverse-registrar/L2ReverseRegistrar.sol:160:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/reverse-registrar/L2ReverseRegistrar.sol:163:ecrecover",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/reverse-registrar/L2ReverseRegistrar.sol:163:erc1271"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/src/reverse-registrar/L2ReverseRegistrarWithMigration.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/src/reverse-registrar/L2ReverseRegistrarWithMigration.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS multisig",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": "not_yet_deployed",
+   "atlas_finding_ids": [
+    "contracts-v2@48b3e2d39513b9dd32ef1850877a29009bc807b9:contracts/src/reverse-registrar/L2ReverseRegistrarWithMigration.sol:L2ReverseRegistrarWithMigration.batchSetName(address[]):other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/reverse-registrar/L2ReverseRegistrarWithMigration.sol:55:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/src/reverse-registrar/ReverseRegistrarAdapter.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/src/reverse-registrar/ReverseRegistrarAdapter.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "redeploy",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@48b3e2d39513b9dd32ef1850877a29009bc807b9:contracts/src/reverse-registrar/ReverseRegistrarAdapter.sol:ReverseRegistrarAdapter.claim(address,address):other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/reverse-registrar/ReverseRegistrarAdapter.sol:65:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/reverse-registrar/ReverseRegistrarAdapter.sol:74:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/src/reverse-registrar/libraries/AccountNamerLib.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/src/reverse-registrar/libraries/AccountNamerLib.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/reverse-registrar/libraries/AccountNamerLib.sol:AccountNamerLib.isNamer(address,address):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/src/universalResolver/UpgradableUniversalResolverProxy.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/src/universalResolver/UpgradableUniversalResolverProxy.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@17f68094eefc2ee9819238d30c398e4140c997f6:contracts/src/universalResolver/UpgradableUniversalResolverProxy.sol:UpgradableUniversalResolverProxy.modifier:onlyAdmin():other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/universalResolver/UpgradableUniversalResolverProxy.sol:59:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/src/utils/ContractNamer.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/src/utils/ContractNamer.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/utils/ContractNamer.sol:39:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/utils/ContractNamer.sol:43:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/contracts/src/utils/PermissionedAddressSet.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "contracts/src/utils/PermissionedAddressSet.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/utils/PermissionedAddressSet.sol:52:other",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:contracts/src/utils/PermissionedAddressSet.sol:64:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/sub/ensdomains/ens-contracts@f0151aa/contracts/dnssec-oracle/DNSSEC.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "sub/ensdomains/ens-contracts@f0151aa/contracts/dnssec-oracle/DNSSEC.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "dao-swappable",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:sub/ensdomains/ens-contracts@f0151aa/contracts/dnssec-oracle/DNSSEC.sol:DNSSEC.anchors:trust-anchor",
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:sub/ensdomains/ens-contracts@f0151aa/contracts/dnssec-oracle/DNSSEC.sol:DNSSEC.verifyRRSet(RRSetWithSignature[],uint256):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/contracts-v2/sub/ensdomains/ens-contracts@f0151aa/contracts/root/Controllable.sol",
+   "repo": "ensdomains/contracts-v2",
+   "path": "sub/ensdomains/ens-contracts@f0151aa/contracts/root/Controllable.sol",
+   "kind": "file",
+   "layer": "B",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "contracts-v2@68471ab593858708ba8af390914816972316dea7:sub/ensdomains/ens-contracts@f0151aa/contracts/root/Controllable.sol:Controllable.setController(address,bool):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/dnsprovejs/.github/workflows/publish.yml",
+   "repo": "ensdomains/dnsprovejs",
+   "path": ".github/workflows/publish.yml",
+   "kind": "file",
+   "layer": "F",
+   "update_path": "outside-only",
+   "gate": {
+    "kind": "o",
+    "name": "Multi",
+    "waits_on": "GitHub and npm"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "dnsprovejs@06b39dfbed0e03b0f4f69558fa13a4dbf0b05296:.github/workflows/publish.yml:9:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/dnsprovejs/src/prove.ts",
+   "repo": "ensdomains/dnsprovejs",
+   "path": "src/prove.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "app-release",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "dnsprovejs@06b39dfbed0e03b0f4f69558fa13a4dbf0b05296:src/prove.ts:61:trust-anchor",
+    "dnsprovejs@06b39dfbed0e03b0f4f69558fa13a4dbf0b05296:src/prove.ts:DNSQuery.verifySignature:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/durin/gateway/src/handlers/getCcipRead.ts",
+   "repo": "ensdomains/durin",
+   "path": "gateway/src/handlers/getCcipRead.ts",
+   "kind": "file",
+   "layer": "C",
+   "update_path": "app-release",
+   "gate": {
+    "kind": "r",
+    "name": "service operator",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "durin@f19cd3e48f72a8c02cf43dad06002ffebe3e4a46:gateway/src/handlers/getCcipRead.ts:getCcipRead:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/durin/src/L1Resolver.sol",
+   "repo": "ensdomains/durin",
+   "path": "src/L1Resolver.sol",
+   "kind": "file",
+   "layer": "C",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS multisig",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "durin@f19cd3e48f72a8c02cf43dad06002ffebe3e4a46:src/L1Resolver.sol:L1Resolver.setL2Registry(bytes32,uint64,address):other",
+    "durin@f19cd3e48f72a8c02cf43dad06002ffebe3e4a46:src/L1Resolver.sol:L1Resolver.setSigner(address):other",
+    "durin@f19cd3e48f72a8c02cf43dad06002ffebe3e4a46:src/L1Resolver.sol:L1Resolver.setURL(string):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/durin/src/L2Registry.sol",
+   "repo": "ensdomains/durin",
+   "path": "src/L2Registry.sol",
+   "kind": "file",
+   "layer": "C",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Multi",
+    "waits_on": "Arbitrum, Base, Celo, Linea, Optimism, Polygon, Scroll and World Chain"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "durin@f19cd3e48f72a8c02cf43dad06002ffebe3e4a46:src/L2Registry.sol:L2Registry.createSubnode(bytes32,string,address,bytes[]):other",
+    "durin@f19cd3e48f72a8c02cf43dad06002ffebe3e4a46:src/L2Registry.sol:L2Registry.modifier:onlyOwner():other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/durin/src/L2Resolver.sol",
+   "repo": "ensdomains/durin",
+   "path": "src/L2Resolver.sol",
+   "kind": "file",
+   "layer": "C",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Multi",
+    "waits_on": "Arbitrum, Base, Celo, Linea, Optimism, Polygon, Scroll and World Chain"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "durin@f19cd3e48f72a8c02cf43dad06002ffebe3e4a46:src/L2Resolver.sol:L2Resolver.isAuthorised(bytes32):other",
+    "durin@f19cd3e48f72a8c02cf43dad06002ffebe3e4a46:src/L2Resolver.sol:L2Resolver.setABIWithSignature(bytes32,uint256,bytes,uint256,address,bytes):erc1271",
+    "durin@f19cd3e48f72a8c02cf43dad06002ffebe3e4a46:src/L2Resolver.sol:L2Resolver.setAddrWithSignature(bytes32,uint256,bytes,uint256,address,bytes):erc1271",
+    "durin@f19cd3e48f72a8c02cf43dad06002ffebe3e4a46:src/L2Resolver.sol:L2Resolver.setContenthashWithSignature(bytes32,bytes,uint256,address,bytes):erc1271",
+    "durin@f19cd3e48f72a8c02cf43dad06002ffebe3e4a46:src/L2Resolver.sol:L2Resolver.setTextWithSignature(bytes32,string,string,uint256,address,bytes):erc1271"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens/contracts/ENSRegistry.sol",
+   "repo": "ensdomains/ens",
+   "path": "contracts/ENSRegistry.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens@5ea18f062b1eac4b81145dfed073dfb99b692642:contracts/ENSRegistry.sol:108:other",
+    "ens@5ea18f062b1eac4b81145dfed073dfb99b692642:contracts/ENSRegistry.sol:22:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens/contracts/FIFSRegistrar.sol",
+   "repo": "ensdomains/ens",
+   "path": "contracts/FIFSRegistrar.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": "published_only",
+   "atlas_finding_ids": [
+    "ens@5ea18f062b1eac4b81145dfed073dfb99b692642:contracts/FIFSRegistrar.sol:33:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens/contracts/ReverseRegistrar.sol",
+   "repo": "ensdomains/ens",
+   "path": "contracts/ReverseRegistrar.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens@5ea18f062b1eac4b81145dfed073dfb99b692642:contracts/ReverseRegistrar.sol:50:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-app-v3/src/components/@molecules/ProfileEditor/Avatar/AvatarUpload.tsx",
+   "repo": "ensdomains/ens-app-v3",
+   "path": "src/components/@molecules/ProfileEditor/Avatar/AvatarUpload.tsx",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-app-v3@2a91ebca7d7d3437cd2c42a79748095e42d5ab5a:src/components/@molecules/ProfileEditor/Avatar/AvatarUpload.tsx:UploadComponent.mutationFn:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-app-v3/src/components/@molecules/ProfileEditor/Header/HeaderUpload.tsx",
+   "repo": "ensdomains/ens-app-v3",
+   "path": "src/components/@molecules/ProfileEditor/Header/HeaderUpload.tsx",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-app-v3@2a91ebca7d7d3437cd2c42a79748095e42d5ab5a:src/components/@molecules/ProfileEditor/Header/HeaderUpload.tsx:UploadComponent.mutationFn:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-app-v3/src/components/pages/profile/[name]/registration/steps/Transactions.tsx",
+   "repo": "ensdomains/ens-app-v3",
+   "path": "src/components/pages/profile/[name]/registration/steps/Transactions.tsx",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-app-v3@2a91ebca7d7d3437cd2c42a79748095e42d5ab5a:src/components/pages/profile/[name]/registration/steps/Transactions.tsx:Transactions:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-app-v3/src/utils/dns/rootKeyRollover/index.ts",
+   "repo": "ensdomains/ens-app-v3",
+   "path": "src/utils/dns/rootKeyRollover/index.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "dao-swappable",
+   "gate": {
+    "kind": "o",
+    "name": "DNS root",
+    "waits_on": "the DNS root"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-app-v3@2a91ebca7d7d3437cd2c42a79748095e42d5ab5a:src/utils/dns/rootKeyRollover/index.ts:getDnsImportDataWithRootKeyRollover:trust-anchor"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-avatar-worker/src/utils/eth.ts",
+   "repo": "ensdomains/ens-avatar-worker",
+   "path": "src/utils/eth.ts",
+   "kind": "file",
+   "layer": "F",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-avatar-worker@a62ca626bc421939d6fcc201dbd11f39babb930a:src/utils/eth.ts:getVerifiedAddress.verify:ecrecover",
+    "ens-avatar-worker@a62ca626bc421939d6fcc201dbd11f39babb930a:src/utils/eth.ts:getVerifiedAddress.verify:erc1271"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/ccipRead/GatewayProvider.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/ccipRead/GatewayProvider.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/ccipRead/GatewayProvider.sol:GatewayProvider.setGateways(string[]):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/dnsregistrar/DNSRegistrar.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/dnsregistrar/DNSRegistrar.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "dao-swappable",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@126b7566a40906393cc1a04385e1f41db80abf98:contracts/dnsregistrar/DNSRegistrar.sol:DNSRegistrar.modifier:onlyOwner():other",
+    "ens-contracts@126b7566a40906393cc1a04385e1f41db80abf98:contracts/dnsregistrar/DNSRegistrar.sol:DNSRegistrar.proveAndClaimWithResolver(bytes,DNSSEC.RRSetWithSignature[],bytes,address,address):other",
+    "ens-contracts@6cb14bb154e359786f0f1efac150e015c65a2a18:contracts/dnsregistrar/DNSRegistrar.sol:DNSRegistrar._claim(bytes,DNSSEC.RRSetWithSignature[]):other",
+    "ens-contracts@6cb14bb154e359786f0f1efac150e015c65a2a18:contracts/dnsregistrar/DNSRegistrar.sol:DNSRegistrar.modifier:onlyOwner():other",
+    "ens-contracts@6cb14bb154e359786f0f1efac150e015c65a2a18:contracts/dnsregistrar/DNSRegistrar.sol:DNSRegistrar.proveAndClaimWithResolver(bytes,DNSSEC.RRSetWithSignature[],address,address):other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/dnsregistrar/DNSRegistrar.sol:DNSRegistrar.modifier:onlyOwner():other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/dnsregistrar/DNSRegistrar.sol:DNSRegistrar.proveAndClaimWithResolver(bytes,DNSSEC.RRSetWithSignature[],address,address):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/dnsregistrar/OffchainDNSResolver.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/dnsregistrar/OffchainDNSResolver.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "dao-swappable",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@76768ccbe1b948c63b06cb0a2579957d539a73d6:contracts/dnsregistrar/OffchainDNSResolver.sol:OffchainDNSResolver.resolveCallback(bytes,bytes):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/dnsregistrar/SimplePublicSuffixList.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/dnsregistrar/SimplePublicSuffixList.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/dnsregistrar/SimplePublicSuffixList.sol:SimplePublicSuffixList.addPublicSuffixes(bytes[]):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/dnssec-oracle/DNSSEC.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/dnssec-oracle/DNSSEC.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "dao-swappable",
+   "gate": {
+    "kind": "o",
+    "name": "DNS root",
+    "waits_on": "the DNS root"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@126b7566a40906393cc1a04385e1f41db80abf98:contracts/dnssec-oracle/DNSSEC.sol:DNSSEC.anchors:trust-anchor",
+    "ens-contracts@6cb14bb154e359786f0f1efac150e015c65a2a18:contracts/dnssec-oracle/DNSSEC.sol:DNSSEC.anchors:trust-anchor",
+    "ens-contracts@76768ccbe1b948c63b06cb0a2579957d539a73d6:contracts/dnssec-oracle/DNSSEC.sol:DNSSEC.anchors:trust-anchor",
+    "ens-contracts@cbb30e6686b19c7e7a320fb6795c173243bd184d:contracts/dnssec-oracle/DNSSEC.sol:DNSSEC.anchors:trust-anchor"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/dnssec-oracle/DNSSECImpl.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/dnssec-oracle/DNSSECImpl.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "dao-swappable",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@cbb30e6686b19c7e7a320fb6795c173243bd184d:contracts/dnssec-oracle/DNSSECImpl.sol:DNSSECImpl.setAlgorithm(uint8,Algorithm):other",
+    "ens-contracts@cbb30e6686b19c7e7a320fb6795c173243bd184d:contracts/dnssec-oracle/DNSSECImpl.sol:DNSSECImpl.verifySignatureWithKey(RRUtils.DNSKEY,bytes,RRUtils.SignedSet,RRSetWithSignature):other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/dnssec-oracle/DNSSECImpl.sol:DNSSECImpl.setAnchors(bytes):other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/dnssec-oracle/DNSSECImpl.sol:DNSSECImpl.verifyRRSetAt(RRSetWithSignature[],uint256):trust-anchor",
+    "ens-contracts@f59359917f0bb83213ae918faf6279866ce17c8b:contracts/dnssec-oracle/DNSSECImpl.sol:DNSSECImpl.constructor(bytes):trust-anchor",
+    "ens-contracts@f59359917f0bb83213ae918faf6279866ce17c8b:contracts/dnssec-oracle/DNSSECImpl.sol:DNSSECImpl.setAlgorithm(uint8,Algorithm):other",
+    "ens-contracts@f59359917f0bb83213ae918faf6279866ce17c8b:contracts/dnssec-oracle/DNSSECImpl.sol:DNSSECImpl.verifySignatureWithKey(RRUtils.DNSKEY,bytes,RRUtils.SignedSet,RRSetWithSignature):rsa-verify"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/dnssec-oracle/Owned.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/dnssec-oracle/Owned.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@cbb30e6686b19c7e7a320fb6795c173243bd184d:contracts/dnssec-oracle/Owned.sol:Owned.modifier:owner_only():other",
+    "ens-contracts@f59359917f0bb83213ae918faf6279866ce17c8b:contracts/dnssec-oracle/Owned.sol:Owned.modifier:owner_only():other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/dnssec-oracle/algorithms/EllipticCurve.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/dnssec-oracle/algorithms/EllipticCurve.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "dao-swappable",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@126b7566a40906393cc1a04385e1f41db80abf98:contracts/dnssec-oracle/algorithms/EllipticCurve.sol:EllipticCurve.validateSignature(bytes32,uint[2],uint[2]):p256-verify"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/dnssec-oracle/algorithms/P256SHA256Algorithm.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/dnssec-oracle/algorithms/P256SHA256Algorithm.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "dao-swappable",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/dnssec-oracle/algorithms/P256SHA256Algorithm.sol:P256SHA256Algorithm.verify(bytes,bytes,bytes):p256-verify"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/dnssec-oracle/algorithms/RSASHA1Algorithm.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/dnssec-oracle/algorithms/RSASHA1Algorithm.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "dao-swappable",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@126b7566a40906393cc1a04385e1f41db80abf98:contracts/dnssec-oracle/algorithms/RSASHA1Algorithm.sol:RSASHA1Algorithm.verify(bytes,bytes,bytes):sha1",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/dnssec-oracle/algorithms/RSASHA1Algorithm.sol:RSASHA1Algorithm.verify(bytes,bytes,bytes):rsa-verify"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/dnssec-oracle/algorithms/RSASHA256Algorithm.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/dnssec-oracle/algorithms/RSASHA256Algorithm.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "dao-swappable",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@126b7566a40906393cc1a04385e1f41db80abf98:contracts/dnssec-oracle/algorithms/RSASHA256Algorithm.sol:RSASHA256Algorithm.verify(bytes,bytes,bytes):sha256",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/dnssec-oracle/algorithms/RSASHA256Algorithm.sol:RSASHA256Algorithm.verify(bytes,bytes,bytes):rsa-verify"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/ethregistrar/BaseRegistrarImplementation.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/ethregistrar/BaseRegistrarImplementation.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/ethregistrar/BaseRegistrarImplementation.sol:5:other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/ethregistrar/BaseRegistrarImplementation.sol:8:other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/ethregistrar/BaseRegistrarImplementation.sol:BaseRegistrarImplementation._isApprovedOrOwner(address,uint256):other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/ethregistrar/BaseRegistrarImplementation.sol:BaseRegistrarImplementation.addController(address):other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/ethregistrar/BaseRegistrarImplementation.sol:BaseRegistrarImplementation.modifier:onlyController():other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/ethregistrar/RegistrarSecurityController.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/ethregistrar/RegistrarSecurityController.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": "retired",
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/ethregistrar/RegistrarSecurityController.sol:RegistrarSecurityController.addRegistrarController(address):other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/ethregistrar/RegistrarSecurityController.sol:RegistrarSecurityController.disableRegistrarController(address):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/legacy/PublicResolver_mainnet_9412610.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/legacy/PublicResolver_mainnet_9412610.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "redeploy",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@0c8057986af9ae956f974c47b8d6375cb369c8d3:contracts/legacy/PublicResolver_mainnet_9412610.sol:1576:other",
+    "ens-contracts@0c8057986af9ae956f974c47b8d6375cb369c8d3:contracts/legacy/PublicResolver_mainnet_9412610.sol:1711:other",
+    "ens-contracts@0c8057986af9ae956f974c47b8d6375cb369c8d3:contracts/legacy/PublicResolver_mainnet_9412610.sol:1717:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/registry/ENSRegistry.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/registry/ENSRegistry.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@126b7566a40906393cc1a04385e1f41db80abf98:contracts/registry/ENSRegistry.sol:ENSRegistry.modifier:authorised(bytes32):other",
+    "ens-contracts@126b7566a40906393cc1a04385e1f41db80abf98:contracts/registry/ENSRegistry.sol:ENSRegistry.setApprovalForAll(address,bool):other",
+    "ens-contracts@126b7566a40906393cc1a04385e1f41db80abf98:contracts/registry/ENSRegistry.sol:ENSRegistry.setSubnodeOwner(bytes32,bytes32,address):other",
+    "ens-contracts@6cb14bb154e359786f0f1efac150e015c65a2a18:contracts/registry/ENSRegistry.sol:ENSRegistry.modifier:authorised(bytes32):other",
+    "ens-contracts@6cb14bb154e359786f0f1efac150e015c65a2a18:contracts/registry/ENSRegistry.sol:ENSRegistry.setApprovalForAll(address,bool):other",
+    "ens-contracts@6cb14bb154e359786f0f1efac150e015c65a2a18:contracts/registry/ENSRegistry.sol:ENSRegistry.setSubnodeOwner(bytes32,bytes32,address):other",
+    "ens-contracts@76768ccbe1b948c63b06cb0a2579957d539a73d6:contracts/registry/ENSRegistry.sol:ENSRegistry.modifier:authorised(bytes32):other",
+    "ens-contracts@76768ccbe1b948c63b06cb0a2579957d539a73d6:contracts/registry/ENSRegistry.sol:ENSRegistry.setApprovalForAll(address,bool):other",
+    "ens-contracts@76768ccbe1b948c63b06cb0a2579957d539a73d6:contracts/registry/ENSRegistry.sol:ENSRegistry.setSubnodeOwner(bytes32,bytes32,address):other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/registry/ENSRegistry.sol:ENSRegistry.modifier:authorised(bytes32):other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/registry/ENSRegistry.sol:ENSRegistry.setApprovalForAll(address,bool):other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/registry/ENSRegistry.sol:ENSRegistry.setSubnodeOwner(bytes32,bytes32,address):other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/registry/ENSRegistry.sol:ENSRegistry.setSubnodeRecord(bytes32,bytes32,address,address,uint64):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/registry/FIFSRegistrar.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/registry/FIFSRegistrar.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": "published_only",
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/registry/FIFSRegistrar.sol:FIFSRegistrar.register(bytes32,address):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/resolvers/OwnedResolver.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/resolvers/OwnedResolver.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/resolvers/OwnedResolver.sol:OwnedResolver.isAuthorised(bytes32):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/resolvers/PublicResolver.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/resolvers/PublicResolver.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/resolvers/PublicResolver.sol:PublicResolver.approve(bytes32,address,bool):other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/resolvers/PublicResolver.sol:PublicResolver.isAuthorised(bytes32):other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/resolvers/PublicResolver.sol:PublicResolver.setApprovalForAll(address,bool):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/resolvers/ResolverBase.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/resolvers/ResolverBase.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@126b7566a40906393cc1a04385e1f41db80abf98:contracts/resolvers/ResolverBase.sol:ResolverBase.modifier:authorised(bytes32):other",
+    "ens-contracts@6cb14bb154e359786f0f1efac150e015c65a2a18:contracts/resolvers/ResolverBase.sol:ResolverBase.modifier:authorised(bytes32):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/resolvers/profiles/ABIResolver.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/resolvers/profiles/ABIResolver.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/resolvers/profiles/ABIResolver.sol:ABIResolver.setABI(bytes32,uint256,bytes):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/resolvers/profiles/AddrResolver.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/resolvers/profiles/AddrResolver.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@126b7566a40906393cc1a04385e1f41db80abf98:contracts/resolvers/profiles/AddrResolver.sol:AddrResolver.setAddr(bytes32,uint,bytes):other",
+    "ens-contracts@6cb14bb154e359786f0f1efac150e015c65a2a18:contracts/resolvers/profiles/AddrResolver.sol:AddrResolver.setAddr(bytes32,address):other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/resolvers/profiles/AddrResolver.sol:AddrResolver.setAddr(bytes32,address):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/resolvers/profiles/ContentHashResolver.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/resolvers/profiles/ContentHashResolver.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/resolvers/profiles/ContentHashResolver.sol:ContentHashResolver.setContenthash(bytes32,bytes):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/resolvers/profiles/DNSResolver.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/resolvers/profiles/DNSResolver.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/resolvers/profiles/DNSResolver.sol:DNSResolver.setDNSRecords(bytes32,bytes):other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/resolvers/profiles/DNSResolver.sol:DNSResolver.setZonehash(bytes32,bytes):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/resolvers/profiles/DataResolver.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/resolvers/profiles/DataResolver.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/resolvers/profiles/DataResolver.sol:DataResolver.setData(bytes32,string,bytes):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/resolvers/profiles/InterfaceResolver.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/resolvers/profiles/InterfaceResolver.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/resolvers/profiles/InterfaceResolver.sol:InterfaceResolver.setInterface(bytes32,bytes4,address):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/resolvers/profiles/NameResolver.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/resolvers/profiles/NameResolver.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/resolvers/profiles/NameResolver.sol:NameResolver.setName(bytes32,string):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/resolvers/profiles/PubkeyResolver.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/resolvers/profiles/PubkeyResolver.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "redeploy",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/resolvers/profiles/PubkeyResolver.sol:PubkeyResolver.pubkey(bytes32):other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/resolvers/profiles/PubkeyResolver.sol:PubkeyResolver.setPubkey(bytes32,bytes32,bytes32):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/resolvers/profiles/TextResolver.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/resolvers/profiles/TextResolver.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/resolvers/profiles/TextResolver.sol:TextResolver.setText(bytes32,string,string):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/reverseRegistrar/DefaultReverseRegistrar.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/reverseRegistrar/DefaultReverseRegistrar.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/reverseRegistrar/DefaultReverseRegistrar.sol:DefaultReverseRegistrar.setNameForAddr(address,string):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/reverseRegistrar/L2ReverseRegistrar.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/reverseRegistrar/L2ReverseRegistrar.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Multi",
+    "waits_on": "Arbitrum, Base, Linea, Optimism and Scroll"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/reverseRegistrar/L2ReverseRegistrar.sol:L2ReverseRegistrar.modifier:authorised(address):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/reverseRegistrar/L2ReverseRegistrarWithMigration.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/reverseRegistrar/L2ReverseRegistrarWithMigration.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS multisig",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/reverseRegistrar/L2ReverseRegistrarWithMigration.sol:L2ReverseRegistrarWithMigration.batchSetName(address[]):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/reverseRegistrar/ReverseRegistrar.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/reverseRegistrar/ReverseRegistrar.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/reverseRegistrar/ReverseRegistrar.sol:ReverseRegistrar.claimForAddr(address,address,address):other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/reverseRegistrar/ReverseRegistrar.sol:ReverseRegistrar.setDefaultResolver(address):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/reverseRegistrar/SignatureUtils.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/reverseRegistrar/SignatureUtils.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Multi",
+    "waits_on": "Ethereum, Arbitrum, Base, Linea, Optimism and Scroll"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/reverseRegistrar/SignatureUtils.sol:SignatureUtils.validateSignatureWithExpiry(bytes,address,bytes32,uint256):ecrecover",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/reverseRegistrar/SignatureUtils.sol:SignatureUtils.validateSignatureWithExpiry(bytes,address,bytes32,uint256):erc1271"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/reverseResolver/ChainReverseResolver.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/reverseResolver/ChainReverseResolver.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/reverseResolver/ChainReverseResolver.sol:ChainReverseResolver._resolveName(address):snark-verify",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/reverseResolver/ChainReverseResolver.sol:ChainReverseResolver.setGatewayURLs(string[]):other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/reverseResolver/ChainReverseResolver.sol:ChainReverseResolver.setGatewayVerifier(address):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/root/Controllable.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/root/Controllable.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@126b7566a40906393cc1a04385e1f41db80abf98:contracts/root/Controllable.sol:Controllable.setController(address,bool):other",
+    "ens-contracts@6cb14bb154e359786f0f1efac150e015c65a2a18:contracts/root/Controllable.sol:Controllable.setController(address,bool):other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/root/Controllable.sol:Controllable.setController(address,bool):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/root/Ownable.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/root/Ownable.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/root/Ownable.sol:Ownable.modifier:onlyOwner():other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/root/Root.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/root/Root.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@126b7566a40906393cc1a04385e1f41db80abf98:contracts/root/Root.sol:Root.setResolver(address):other",
+    "ens-contracts@126b7566a40906393cc1a04385e1f41db80abf98:contracts/root/Root.sol:Root.setSubnodeOwner(bytes32,address):other",
+    "ens-contracts@6cb14bb154e359786f0f1efac150e015c65a2a18:contracts/root/Root.sol:Root.setResolver(address):other",
+    "ens-contracts@6cb14bb154e359786f0f1efac150e015c65a2a18:contracts/root/Root.sol:Root.setSubnodeOwner(bytes32,address):other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/root/Root.sol:Root.setResolver(address):other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/root/Root.sol:Root.setSubnodeOwner(bytes32,address):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/root/RootSecurityController.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/root/RootSecurityController.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS multisig",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/root/RootSecurityController.sol:RootSecurityController.disableTLD(bytes32):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/utils/ERC20Recoverable.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/utils/ERC20Recoverable.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/utils/ERC20Recoverable.sol:ERC20Recoverable.recoverFunds(address,address,uint256):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/utils/MigrationHelper.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/utils/MigrationHelper.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": "retired",
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/utils/MigrationHelper.sol:MigrationHelper.migrateNames(address,uint256[],bytes):other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/utils/MigrationHelper.sol:MigrationHelper.setMigrationTarget(address):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/utils/UniversalSigValidator.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/utils/UniversalSigValidator.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Multi",
+    "waits_on": "Ethereum, Arbitrum, Base, Linea, Optimism and Scroll"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/utils/UniversalSigValidator.sol:UniversalSigValidator.isValidSigImpl(address,bytes32,bytes,bool):ecrecover",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/utils/UniversalSigValidator.sol:UniversalSigValidator.isValidSigImpl(address,bytes32,bytes,bool):erc1271"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/wrapper/Controllable.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/wrapper/Controllable.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/wrapper/Controllable.sol:Controllable.setController(address,bool):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/wrapper/ERC1155Fuse.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/wrapper/ERC1155Fuse.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/wrapper/ERC1155Fuse.sol:ERC1155Fuse.approve(address,uint256):other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/wrapper/ERC1155Fuse.sol:ERC1155Fuse.safeTransferFrom(address,address,uint256,uint256,bytes):other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/wrapper/ERC1155Fuse.sol:ERC1155Fuse.setApprovalForAll(address,bool):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/contracts/wrapper/NameWrapper.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "contracts/wrapper/NameWrapper.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "redeploy",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/wrapper/NameWrapper.sol:NameWrapper.extendExpiry(bytes32,bytes32,uint64):other#L455",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/wrapper/NameWrapper.sol:NameWrapper.modifier:onlyTokenOwner(bytes32):other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/wrapper/NameWrapper.sol:NameWrapper.onERC721Received(address,address,uint256,bytes):other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/wrapper/NameWrapper.sol:NameWrapper.registerAndWrapETH2LD(string,address,uint256,address,uint16):other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/wrapper/NameWrapper.sol:NameWrapper.renew(uint256,uint256):other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/wrapper/NameWrapper.sol:NameWrapper.setChildFuses(bytes32,bytes32,uint32,uint64):other#L534",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/wrapper/NameWrapper.sol:NameWrapper.setSubnodeOwner(bytes32,string,address,uint32,uint64):other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/wrapper/NameWrapper.sol:NameWrapper.setSubnodeRecord(bytes32,string,address,address,uint64,uint32,uint64):other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/wrapper/NameWrapper.sol:NameWrapper.unwrap(bytes32,bytes32,address):other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/wrapper/NameWrapper.sol:NameWrapper.unwrapETH2LD(bytes32,address,address):other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/wrapper/NameWrapper.sol:NameWrapper.upgrade(bytes,bytes):other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/wrapper/NameWrapper.sol:NameWrapper.wrap(bytes,address,address):other#L364",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:contracts/wrapper/NameWrapper.sol:NameWrapper.wrapETH2LD(string,address,uint16,address):other#L255"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/dnsregistrar/00_deploy_offchain_dns_resolver.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/dnsregistrar/00_deploy_offchain_dns_resolver.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/dnsregistrar/00_deploy_offchain_dns_resolver.ts:12:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/dnsregistrar/05_deploy_public_suffix_list.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/dnsregistrar/05_deploy_public_suffix_list.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/dnsregistrar/05_deploy_public_suffix_list.ts:25:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/dnsregistrar/10_deploy_dnsregistrar.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/dnsregistrar/10_deploy_dnsregistrar.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/dnsregistrar/10_deploy_dnsregistrar.ts:47:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/dnsregistrar/20_set_tlds.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/dnsregistrar/20_set_tlds.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/dnsregistrar/20_set_tlds.ts:112:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/dnssec-oracle/00_deploy_algorithms.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/dnssec-oracle/00_deploy_algorithms.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/dnssec-oracle/00_deploy_algorithms.ts:8:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/dnssec-oracle/00_deploy_digests.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/dnssec-oracle/00_deploy_digests.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/dnssec-oracle/00_deploy_digests.ts:8:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/dnssec-oracle/10_deploy_oracle.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/dnssec-oracle/10_deploy_oracle.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/dnssec-oracle/10_deploy_oracle.ts:33:other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/dnssec-oracle/10_deploy_oracle.ts:59:offchain-signer",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/dnssec-oracle/10_deploy_oracle.ts:81:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/ethregistrar/00_deploy_base_registrar_implementation.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/ethregistrar/00_deploy_base_registrar_implementation.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/ethregistrar/00_deploy_base_registrar_implementation.ts:15:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/ethregistrar/00_deploy_registrar_security_controller.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/ethregistrar/00_deploy_registrar_security_controller.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/ethregistrar/00_deploy_registrar_security_controller.ts:28:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/ethregistrar/00_setup_base_registrar.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/ethregistrar/00_setup_base_registrar.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/ethregistrar/00_setup_base_registrar.ts:28:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/ethregistrar/01_deploy_exponential_premium_price_oracle.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/ethregistrar/01_deploy_exponential_premium_price_oracle.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/ethregistrar/01_deploy_exponential_premium_price_oracle.ts:19:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/ethregistrar/02_deploy_legacy_eth_registrar_controller.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/ethregistrar/02_deploy_legacy_eth_registrar_controller.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/ethregistrar/02_deploy_legacy_eth_registrar_controller.ts:32:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/ethregistrar/03_deploy_wrapped_eth_registrar_controller.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/ethregistrar/03_deploy_wrapped_eth_registrar_controller.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/ethregistrar/03_deploy_wrapped_eth_registrar_controller.ts:62:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/ethregistrar/04_deploy_eth_registrar_controller.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/ethregistrar/04_deploy_eth_registrar_controller.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/ethregistrar/04_deploy_eth_registrar_controller.ts:57:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/ethregistrar/05_deploy_static_bulk_renewal.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/ethregistrar/05_deploy_static_bulk_renewal.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/ethregistrar/05_deploy_static_bulk_renewal.ts:15:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/l2/00_deploy_l2_reverse_registrar.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/l2/00_deploy_l2_reverse_registrar.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS multisig",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/l2/00_deploy_l2_reverse_registrar.ts:321:offchain-signer",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/l2/00_deploy_l2_reverse_registrar.ts:safeDeploy:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/registry/00_deploy_registry.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/registry/00_deploy_registry.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/registry/00_deploy_registry.ts:61:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/resolvers/00_deploy_eth_owned_resolver.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/resolvers/00_deploy_eth_owned_resolver.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/resolvers/00_deploy_eth_owned_resolver.ts:21:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/resolvers/00_deploy_extended_dns_resolver.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/resolvers/00_deploy_extended_dns_resolver.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/resolvers/00_deploy_extended_dns_resolver.ts:9:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/resolvers/00_deploy_legacy_public_resolver.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/resolvers/00_deploy_legacy_public_resolver.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/resolvers/00_deploy_legacy_public_resolver.ts:16:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/resolvers/00_deploy_public_resolver.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/resolvers/00_deploy_public_resolver.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/resolvers/00_deploy_public_resolver.ts:20:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/reverseregistrar/00_deploy_reverse_registrar.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/reverseregistrar/00_deploy_reverse_registrar.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/reverseregistrar/00_deploy_reverse_registrar.ts:26:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/reverseregistrar/01_deploy_default_reverse_registrar.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/reverseregistrar/01_deploy_default_reverse_registrar.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/reverseregistrar/01_deploy_default_reverse_registrar.ts:20:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/reverseregistrar/02_deploy_chain_reverse_resolver/00_arbitrum.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/reverseregistrar/02_deploy_chain_reverse_resolver/00_arbitrum.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/reverseregistrar/02_deploy_chain_reverse_resolver/00_arbitrum.ts:5:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/reverseregistrar/02_deploy_chain_reverse_resolver/00_base.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/reverseregistrar/02_deploy_chain_reverse_resolver/00_base.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/reverseregistrar/02_deploy_chain_reverse_resolver/00_base.ts:5:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/reverseregistrar/02_deploy_chain_reverse_resolver/00_linea.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/reverseregistrar/02_deploy_chain_reverse_resolver/00_linea.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/reverseregistrar/02_deploy_chain_reverse_resolver/00_linea.ts:5:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/reverseregistrar/02_deploy_chain_reverse_resolver/00_optimism.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/reverseregistrar/02_deploy_chain_reverse_resolver/00_optimism.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/reverseregistrar/02_deploy_chain_reverse_resolver/00_optimism.ts:5:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/reverseregistrar/02_deploy_chain_reverse_resolver/00_scroll.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/reverseregistrar/02_deploy_chain_reverse_resolver/00_scroll.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/reverseregistrar/02_deploy_chain_reverse_resolver/00_scroll.ts:5:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/root/00_deploy_root.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/root/00_deploy_root.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/root/00_deploy_root.ts:16:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/root/00_setup_root.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/root/00_setup_root.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/root/00_setup_root.ts:25:other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/root/00_setup_root.ts:39:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/root/01_deploy_root_security_controller.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/root/01_deploy_root_security_controller.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/root/01_deploy_root_security_controller.ts:28:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/utils/00_deploy_batch_gateway_provider.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/utils/00_deploy_batch_gateway_provider.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/utils/00_deploy_batch_gateway_provider.ts:15:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/utils/01_deploy_universal_resolver.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/utils/01_deploy_universal_resolver.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/utils/01_deploy_universal_resolver.ts:13:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/utils/10_deploy_migration_helper.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/utils/10_deploy_migration_helper.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/utils/10_deploy_migration_helper.ts:21:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/utils/shared/00_deploy_multicall.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/utils/shared/00_deploy_multicall.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/utils/shared/00_deploy_multicall.ts:54:offchain-signer",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/utils/shared/00_deploy_multicall.ts:7:ecrecover"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/utils/shared/00_deploy_universal_sig_validator.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/utils/shared/00_deploy_universal_sig_validator.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/utils/shared/00_deploy_universal_sig_validator.ts:35:other",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/utils/shared/00_deploy_universal_sig_validator.ts:41:ecrecover",
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/utils/shared/00_deploy_universal_sig_validator.ts:63:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/wrapper/00_deploy_static_metadata_service.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/wrapper/00_deploy_static_metadata_service.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/wrapper/00_deploy_static_metadata_service.ts:17:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/deploy/wrapper/01_deploy_name_wrapper.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "deploy/wrapper/01_deploy_name_wrapper.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:deploy/wrapper/01_deploy_name_wrapper.ts:36:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/npm/@openzeppelin/contracts@4.1.0/access/Ownable.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "npm/@openzeppelin/contracts@4.1.0/access/Ownable.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@126b7566a40906393cc1a04385e1f41db80abf98:npm/@openzeppelin/contracts@4.1.0/access/Ownable.sol:Ownable.modifier:onlyOwner():other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/npm/@openzeppelin/contracts@4.8.3/access/Ownable.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "npm/@openzeppelin/contracts@4.8.3/access/Ownable.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@6cb14bb154e359786f0f1efac150e015c65a2a18:npm/@openzeppelin/contracts@4.8.3/access/Ownable.sol:Ownable.modifier:onlyOwner():other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/npm/@openzeppelin/contracts@4.9.3/access/Ownable.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "npm/@openzeppelin/contracts@4.9.3/access/Ownable.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:npm/@openzeppelin/contracts@4.9.3/access/Ownable.sol:Ownable.modifier:onlyOwner():other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/npm/@openzeppelin/contracts@5.1.0/access/Ownable.sol",
+   "repo": "ensdomains/ens-contracts",
+   "path": "npm/@openzeppelin/contracts@5.1.0/access/Ownable.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:npm/@openzeppelin/contracts@5.1.0/access/Ownable.sol:Ownable.modifier:onlyOwner():other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-contracts/tasks/create_l2_safe.ts",
+   "repo": "ensdomains/ens-contracts",
+   "path": "tasks/create_l2_safe.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-contracts@e2287fceb943ba06f4cace5c53bb01fa5c7521f1:tasks/create_l2_safe.ts:taskCreateL2Safe:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ens-metadata-service/src/service/rasterize.ts",
+   "repo": "ensdomains/ens-metadata-service",
+   "path": "src/service/rasterize.ts",
+   "kind": "file",
+   "layer": "F",
+   "update_path": "outside-only",
+   "gate": {
+    "kind": "o",
+    "name": "Google Cloud",
+    "waits_on": "Google Cloud"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens-metadata-service@2ba1baa37ac68c7c1f075704134889886f462c20:src/service/rasterize.ts:rasterize:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/.github/workflows/deploy-docs.yml",
+   "repo": "ensdomains/ensjs",
+   "path": ".github/workflows/deploy-docs.yml",
+   "kind": "file",
+   "layer": "F",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:.github/workflows/deploy-docs.yml:70:offchain-signer",
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:.github/workflows/deploy-docs.yml:81:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/.github/workflows/publish.yml",
+   "repo": "ensdomains/ensjs",
+   "path": ".github/workflows/publish.yml",
+   "kind": "file",
+   "layer": "F",
+   "update_path": "outside-only",
+   "gate": {
+    "kind": "o",
+    "name": "Multi",
+    "waits_on": "GitHub and npm"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:.github/workflows/publish.yml:87:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/package.json",
+   "repo": "ensdomains/ensjs",
+   "path": "package.json",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "app-release",
+   "gate": {
+    "kind": "o",
+    "name": "Multi",
+    "waits_on": "npm and Sigstore"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:package.json:9:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/dns/getDnsImportData.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/dns/getDnsImportData.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "dao-swappable",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/dns/getDnsImportData.ts:getDnsImportData:sha1"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/dns/getDnsOwner.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/dns/getDnsOwner.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "outside-only",
+   "gate": {
+    "kind": "o",
+    "name": "Multi",
+    "waits_on": "the DNS root and DNS zone owners"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/dns/getDnsOwner.ts:getDnsOwner:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/dns/importDnsName.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/dns/importDnsName.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/dns/importDnsName.ts:importDnsName:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/wallet/registrar/commitName.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/wallet/registrar/commitName.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/wallet/registrar/commitName.ts:commitName:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/wallet/registrar/registerName.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/wallet/registrar/registerName.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/wallet/registrar/registerName.ts:registerName:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/wallet/registrar/renewName.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/wallet/registrar/renewName.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/wallet/registrar/renewName.ts:renewName:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/wallet/resolver/setAbiRecord.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/wallet/resolver/setAbiRecord.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/wallet/resolver/setAbiRecord.ts:setAbiRecord:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/wallet/resolver/setAddressRecord.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/wallet/resolver/setAddressRecord.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/wallet/resolver/setAddressRecord.ts:setAddressRecord:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/wallet/resolver/setContentHashRecord.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/wallet/resolver/setContentHashRecord.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/wallet/resolver/setContentHashRecord.ts:setContentHashRecord:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/wallet/resolver/setTextRecord.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/wallet/resolver/setTextRecord.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/wallet/resolver/setTextRecord.ts:setTextRecord:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v1/nameWrapper/setChildFuses.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/wallet/v1/nameWrapper/setChildFuses.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/wallet/v1/nameWrapper/setChildFuses.ts:setChildFuses:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v1/nameWrapper/setFuses.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/wallet/v1/nameWrapper/setFuses.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/wallet/v1/nameWrapper/setFuses.ts:setFuses:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v1/nameWrapper/unwrapName.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/wallet/v1/nameWrapper/unwrapName.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/wallet/v1/nameWrapper/unwrapName.ts:unwrapName:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v1/nameWrapper/wrapName.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/wallet/v1/nameWrapper/wrapName.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/wallet/v1/nameWrapper/wrapName.ts:wrapName:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v1/registry/createSubname.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/wallet/v1/registry/createSubname.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/wallet/v1/registry/createSubname.ts:makeCreateSubnameFunctionData:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v1/registry/deleteSubname.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/wallet/v1/registry/deleteSubname.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/wallet/v1/registry/deleteSubname.ts:deleteSubname:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v1/registry/setResolver.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/wallet/v1/registry/setResolver.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/wallet/v1/registry/setResolver.ts:setResolver:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v1/registry/transferName.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/wallet/v1/registry/transferName.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/wallet/v1/registry/transferName.ts:transferName:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v1/resolver/clearRecords.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/wallet/v1/resolver/clearRecords.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/wallet/v1/resolver/clearRecords.ts:clearRecords:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v1/resolver/setRecords.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/wallet/v1/resolver/setRecords.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/wallet/v1/resolver/setRecords.ts:setRecords:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v1/reverseRegistrar/setPrimaryName.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/wallet/v1/reverseRegistrar/setPrimaryName.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/wallet/v1/reverseRegistrar/setPrimaryName.ts:setPrimaryName:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v2/accessControl/revokeRoles.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/wallet/v2/accessControl/revokeRoles.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/wallet/v2/accessControl/revokeRoles.ts:revokeRoles:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v2/registry/createSubname.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/wallet/v2/registry/createSubname.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/wallet/v2/registry/createSubname.ts:createSubname:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v2/registry/deleteSubname.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/wallet/v2/registry/deleteSubname.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/wallet/v2/registry/deleteSubname.ts:deleteSubname:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v2/registry/deleteSubnames.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/wallet/v2/registry/deleteSubnames.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/wallet/v2/registry/deleteSubnames.ts:deleteSubnames:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v2/registry/setParent.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/wallet/v2/registry/setParent.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/wallet/v2/registry/setParent.ts:setParent:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v2/registry/setResolver.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/wallet/v2/registry/setResolver.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/wallet/v2/registry/setResolver.ts:setResolver:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v2/registry/setSubregistry.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/wallet/v2/registry/setSubregistry.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/wallet/v2/registry/setSubregistry.ts:setSubregistry:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v2/resolver/grantResolverRoles.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/wallet/v2/resolver/grantResolverRoles.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/wallet/v2/resolver/grantResolverRoles.ts:grantResolverRoles:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v2/resolver/linkToNode.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/wallet/v2/resolver/linkToNode.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/wallet/v2/resolver/linkToNode.ts:linkToNode:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v2/resolver/linkToRecord.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/wallet/v2/resolver/linkToRecord.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/wallet/v2/resolver/linkToRecord.ts:linkToRecord:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v2/resolver/revokeResolverRoles.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/wallet/v2/resolver/revokeResolverRoles.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/wallet/v2/resolver/revokeResolverRoles.ts:revokeResolverRoles:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v2/resolver/setRecords.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/wallet/v2/resolver/setRecords.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/wallet/v2/resolver/setRecords.ts:setRecords:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v2/verifiableFactory/deploySubregistry.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/wallet/v2/verifiableFactory/deploySubregistry.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/wallet/v2/verifiableFactory/deploySubregistry.ts:deploySubregistry:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/ensjs/src/actions/wallet/v2/verifiableFactory/deployVerifiableProxy.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/ensjs/src/actions/wallet/v2/verifiableFactory/deployVerifiableProxy.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/ensjs/src/actions/wallet/v2/verifiableFactory/deployVerifiableProxy.ts:deployVerifiableProxy:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/ensjs/packages/react/src/query/writeEnsRecords.ts",
+   "repo": "ensdomains/ensjs",
+   "path": "packages/react/src/query/writeEnsRecords.ts",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ensjs@dc18f742a351faa83123ee52074ea9c5b35ab3f2:packages/react/src/query/writeEnsRecords.ts:writeEnsRecords:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/go-ens/call.go",
+   "repo": "ensdomains/go-ens",
+   "path": "call.go",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "go-ens@22a6893d30da1aa14e896526d691b0d1b0aa9f98:call.go:107:offchain-signer",
+    "go-ens@22a6893d30da1aa14e896526d691b0d1b0aa9f98:call.go:134:ecrecover"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/go-ens/contracts/v1/resolver/contract.go",
+   "repo": "ensdomains/go-ens",
+   "path": "contracts/v1/resolver/contract.go",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "redeploy",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "go-ens@22a6893d30da1aa14e896526d691b0d1b0aa9f98:contracts/v1/resolver/contract.go:766:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/go-ens/contracts/v2/publicresolver/contract.go",
+   "repo": "ensdomains/go-ens",
+   "path": "contracts/v2/publicresolver/contract.go",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "redeploy",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "go-ens@22a6893d30da1aa14e896526d691b0d1b0aa9f98:contracts/v2/publicresolver/contract.go:1070:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/go-ens/util/signer.go",
+   "repo": "ensdomains/go-ens",
+   "path": "util/signer.go",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "go-ens@22a6893d30da1aa14e896526d691b0d1b0aa9f98:util/signer.go:36:offchain-signer",
+    "go-ens@22a6893d30da1aa14e896526d691b0d1b0aa9f98:util/signer.go:46:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/go-ens/v1/name.go",
+   "repo": "ensdomains/go-ens",
+   "path": "v1/name.go",
+   "kind": "file",
+   "layer": "E",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "go-ens@22a6893d30da1aa14e896526d691b0d1b0aa9f98:v1/name.go:151:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/governance-contracts/contracts/ENSGovernor.sol",
+   "repo": "ensdomains/governance-contracts",
+   "path": "contracts/ENSGovernor.sol",
+   "kind": "file",
+   "layer": "D",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:contracts/ENSGovernor.sol:12:other",
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:contracts/ENSGovernor.sol:5:ecrecover",
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:contracts/ENSGovernor.sol:ENSGovernor._executor():other",
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:contracts/ENSGovernor.sol:ENSGovernor.propose(address[],uint256[],bytes[],string):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/governance-contracts/contracts/ENSToken.sol",
+   "repo": "ensdomains/governance-contracts",
+   "path": "contracts/ENSToken.sol",
+   "kind": "file",
+   "layer": "D",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:contracts/ENSToken.sol:19:other",
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:contracts/ENSToken.sol:6:other",
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:contracts/ENSToken.sol:7:ecrecover",
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:contracts/ENSToken.sol:8:ecrecover",
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:contracts/ENSToken.sol:8:other",
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:contracts/ENSToken.sol:ENSToken.claimTokens(uint256,address,bytes32[]):other",
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:contracts/ENSToken.sol:ENSToken.mint(address,uint256):other",
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:contracts/ENSToken.sol:ENSToken.sweep(address):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/governance-contracts/contracts/ERC20MultiDelegate.sol",
+   "repo": "ensdomains/governance-contracts",
+   "path": "contracts/ERC20MultiDelegate.sol",
+   "kind": "file",
+   "layer": "D",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:contracts/ERC20MultiDelegate.sol:36:other",
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:contracts/ERC20MultiDelegate.sol:37:other",
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:contracts/ERC20MultiDelegate.sol:ERC20MultiDelegate.delegateMulti(uint256[],uint256[],uint256[]):other",
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:contracts/ERC20MultiDelegate.sol:ERC20MultiDelegate.setMetadataResolver(IUniversalResolver):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/governance-contracts/contracts/MerkleAirdrop.sol",
+   "repo": "ensdomains/governance-contracts",
+   "path": "contracts/MerkleAirdrop.sol",
+   "kind": "file",
+   "layer": "D",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": "retired",
+   "atlas_finding_ids": [
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:contracts/MerkleAirdrop.sol:12:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/governance-contracts/contracts/TimelockController.sol",
+   "repo": "ensdomains/governance-contracts",
+   "path": "contracts/TimelockController.sol",
+   "kind": "file",
+   "layer": "D",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:contracts/TimelockController.sol:1:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/governance-contracts/contracts/TokenLock.sol",
+   "repo": "ensdomains/governance-contracts",
+   "path": "contracts/TokenLock.sol",
+   "kind": "file",
+   "layer": "D",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:contracts/TokenLock.sol:TokenLock.claim(address,uint256):other",
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:contracts/TokenLock.sol:TokenLock.lock(address,uint256):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/governance-contracts/contracts/TokenStream.sol",
+   "repo": "ensdomains/governance-contracts",
+   "path": "contracts/TokenStream.sol",
+   "kind": "file",
+   "layer": "D",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:contracts/TokenStream.sol:TokenStream.claim(address,uint256):other",
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:contracts/TokenStream.sol:TokenStream.setEndTime(uint256):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/governance-contracts/deploy/00_timelock.js",
+   "repo": "ensdomains/governance-contracts",
+   "path": "deploy/00_timelock.js",
+   "kind": "file",
+   "layer": "D",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:deploy/00_timelock.js:module.exports:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/governance-contracts/deploy/00_token.js",
+   "repo": "ensdomains/governance-contracts",
+   "path": "deploy/00_token.js",
+   "kind": "file",
+   "layer": "D",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:deploy/00_token.js:module.exports:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/governance-contracts/deploy/10_governor.js",
+   "repo": "ensdomains/governance-contracts",
+   "path": "deploy/10_governor.js",
+   "kind": "file",
+   "layer": "D",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:deploy/10_governor.js:module.exports:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/governance-contracts/deploy/10_multi_delegate.js",
+   "repo": "ensdomains/governance-contracts",
+   "path": "deploy/10_multi_delegate.js",
+   "kind": "file",
+   "layer": "D",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:deploy/10_multi_delegate.js:module.exports:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/governance-contracts/deploy/10_tokenlock.js",
+   "repo": "ensdomains/governance-contracts",
+   "path": "deploy/10_tokenlock.js",
+   "kind": "file",
+   "layer": "D",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:deploy/10_tokenlock.js:module.exports:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/governance-contracts/deploy/10_utility_contract.js",
+   "repo": "ensdomains/governance-contracts",
+   "path": "deploy/10_utility_contract.js",
+   "kind": "file",
+   "layer": "D",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:deploy/10_utility_contract.js:module.exports:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/governance-contracts/deploy/20_distribute_tokens.js",
+   "repo": "ensdomains/governance-contracts",
+   "path": "deploy/20_distribute_tokens.js",
+   "kind": "file",
+   "layer": "D",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:deploy/20_distribute_tokens.js:module.exports:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/governance-contracts/deploy/30_set_merkle_root.js",
+   "repo": "ensdomains/governance-contracts",
+   "path": "deploy/30_set_merkle_root.js",
+   "kind": "file",
+   "layer": "D",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:deploy/30_set_merkle_root.js:module.exports:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/governance-contracts/deploy/40_transfer_ownership.js",
+   "repo": "ensdomains/governance-contracts",
+   "path": "deploy/40_transfer_ownership.js",
+   "kind": "file",
+   "layer": "D",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:deploy/40_transfer_ownership.js:module.exports:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/governance-contracts/deploy/50_ep2_airdrop.js",
+   "repo": "ensdomains/governance-contracts",
+   "path": "deploy/50_ep2_airdrop.js",
+   "kind": "file",
+   "layer": "D",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:deploy/50_ep2_airdrop.js:module.exports:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/governance-contracts/hardhat.config.js",
+   "repo": "ensdomains/governance-contracts",
+   "path": "hardhat.config.js",
+   "kind": "file",
+   "layer": "D",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "governance-contracts@5a6e46e8dec518bfba46ac47a68b7baae96b2163:hardhat.config.js:23:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/multi-delegate/apps/web/src/screens/Manage.tsx",
+   "repo": "ensdomains/multi-delegate",
+   "path": "apps/web/src/screens/Manage.tsx",
+   "kind": "file",
+   "layer": "D",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "multi-delegate@9e273e9d35f3d8ba57567b516a53aa2d45c74d19:apps/web/src/screens/Manage.tsx:Manage.handleMultiDelegate:other",
+    "multi-delegate@9e273e9d35f3d8ba57567b516a53aa2d45c74d19:apps/web/src/screens/Manage.tsx:Manage.handleNativeDelegate:other",
+    "multi-delegate@9e273e9d35f3d8ba57567b516a53aa2d45c74d19:apps/web/src/screens/Manage.tsx:Manage:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/offchain-resolver/packages/gateway-worker/src/server.ts",
+   "repo": "ensdomains/offchain-resolver",
+   "path": "packages/gateway-worker/src/server.ts",
+   "kind": "file",
+   "layer": "C",
+   "update_path": "app-release",
+   "gate": {
+    "kind": "r",
+    "name": "service operator",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "offchain-resolver@099b7e9827899efcf064e71b7125f7b4fc2e342f:packages/gateway-worker/src/server.ts:makeServer.func:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/offchain-resolver/packages/gateway/src/server.ts",
+   "repo": "ensdomains/offchain-resolver",
+   "path": "packages/gateway/src/server.ts",
+   "kind": "file",
+   "layer": "C",
+   "update_path": "app-release",
+   "gate": {
+    "kind": "r",
+    "name": "service operator",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "offchain-resolver@099b7e9827899efcf064e71b7125f7b4fc2e342f:packages/gateway/src/server.ts:makeServer.func:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/primary-name-gateway/packages/contracts/src/L2ReverseResolver.sol",
+   "repo": "ensdomains/primary-name-gateway",
+   "path": "packages/contracts/src/L2ReverseResolver.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "redeploy",
+   "gate": {
+    "kind": "o",
+    "name": "Multi",
+    "waits_on": "Ethereum, Base, Linea, Optimism and Scroll"
+   },
+   "can_start": false,
+   "baseline": "not_yet_deployed",
+   "atlas_finding_ids": [
+    "primary-name-gateway@5f175435af7a448d9ec8f0970bc150d5a8f54e8b:packages/contracts/src/L2ReverseResolver.sol:L2ReverseResolver.verifyName(address,bytes):snark-verify"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/primary-name-gateway/packages/contracts/src/op/OPBatchInboxVerifier.sol",
+   "repo": "ensdomains/primary-name-gateway",
+   "path": "packages/contracts/src/op/OPBatchInboxVerifier.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "redeploy",
+   "gate": {
+    "kind": "o",
+    "name": "Multi",
+    "waits_on": "Ethereum, Base and Optimism"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "primary-name-gateway@5f175435af7a448d9ec8f0970bc150d5a8f54e8b:packages/contracts/src/op/OPBatchInboxVerifier.sol:OPBatchInboxVerifier._batcherBlob(bytes,uint256):ecrecover"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/primary-name-gateway/packages/contracts/src/op/OPBlob.sol",
+   "repo": "ensdomains/primary-name-gateway",
+   "path": "packages/contracts/src/op/OPBlob.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "redeploy",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "primary-name-gateway@5f175435af7a448d9ec8f0970bc150d5a8f54e8b:packages/contracts/src/op/OPBlob.sol:OPBlob._open(bytes32,uint256,uint256,bytes,bytes,uint256):kzg"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/primary-name-gateway/packages/registrar-indexer/src/inbox.ts",
+   "repo": "ensdomains/primary-name-gateway",
+   "path": "packages/registrar-indexer/src/inbox.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "outside-only",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "primary-name-gateway@5f175435af7a448d9ec8f0970bc150d5a8f54e8b:packages/registrar-indexer/src/inbox.ts:InboxCommitSource.channelStarts:other",
+    "primary-name-gateway@5f175435af7a448d9ec8f0970bc150d5a8f54e8b:packages/registrar-indexer/src/inbox.ts:InboxCommitSource.indexCommit:kzg"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/reverse-record-setter/packages/api/src/routes/reverse.ts",
+   "repo": "ensdomains/reverse-record-setter",
+   "path": "packages/api/src/routes/reverse.ts",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "app-release",
+   "gate": {
+    "kind": "r",
+    "name": "service operator",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "reverse-record-setter@8a14a939be0c54cdab6d9291c0bcfeea7f4749b5:packages/api/src/routes/reverse.ts:106:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/reverse-record-setter/packages/frontend/src/components/ReverseRecordForm.tsx",
+   "repo": "ensdomains/reverse-record-setter",
+   "path": "packages/frontend/src/components/ReverseRecordForm.tsx",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Multi",
+    "waits_on": "Arbitrum, Base, Linea, Optimism and Scroll"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "reverse-record-setter@8a14a939be0c54cdab6d9291c0bcfeea7f4749b5:packages/frontend/src/components/ReverseRecordForm.tsx:ReverseRecordForm.handleSubmit:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/root/contracts/Controllable.sol",
+   "repo": "ensdomains/root",
+   "path": "contracts/Controllable.sol",
+   "kind": "file",
+   "layer": "F",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "root@212f8d2635d97ca4c64222a6056e69a9b006ee39:contracts/Controllable.sol:Controllable.modifier:onlyController():other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/root/contracts/Ownable.sol",
+   "repo": "ensdomains/root",
+   "path": "contracts/Ownable.sol",
+   "kind": "file",
+   "layer": "F",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "root@212f8d2635d97ca4c64222a6056e69a9b006ee39:contracts/Ownable.sol:Ownable.modifier:onlyOwner():other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/tldclaims/contracts/TLDToken.sol",
+   "repo": "ensdomains/tldclaims",
+   "path": "contracts/TLDToken.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS multisig",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "tldclaims@bbad4cd4be7157084c965dfdcd9ab60785ca3c4e:contracts/TLDToken.sol:TLDToken.burn(uint256):other",
+    "tldclaims@bbad4cd4be7157084c965dfdcd9ab60785ca3c4e:contracts/TLDToken.sol:TLDToken.claim(uint256,address):other",
+    "tldclaims@bbad4cd4be7157084c965dfdcd9ab60785ca3c4e:contracts/TLDToken.sol:TLDToken.mintTLD(string,address,string):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/tldclaims/hardhat.config.js",
+   "repo": "ensdomains/tldclaims",
+   "path": "hardhat.config.js",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "tldclaims@bbad4cd4be7157084c965dfdcd9ab60785ca3c4e:hardhat.config.js:31:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/tldclaims/npm/@ensdomains/ens@0.6.0/contracts/ENSRegistry.sol",
+   "repo": "ensdomains/tldclaims",
+   "path": "npm/@ensdomains/ens@0.6.0/contracts/ENSRegistry.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "tldclaims@bbad4cd4be7157084c965dfdcd9ab60785ca3c4e:npm/@ensdomains/ens@0.6.0/contracts/ENSRegistry.sol:ENSRegistry.setApprovalForAll(address,bool):other",
+    "tldclaims@bbad4cd4be7157084c965dfdcd9ab60785ca3c4e:npm/@ensdomains/ens@0.6.0/contracts/ENSRegistry.sol:ENSRegistry.setSubnodeOwner(bytes32,bytes32,address):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/tldclaims/npm/@ensdomains/root@0.2.0/contracts/Controllable.sol",
+   "repo": "ensdomains/tldclaims",
+   "path": "npm/@ensdomains/root@0.2.0/contracts/Controllable.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS DAO",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "tldclaims@bbad4cd4be7157084c965dfdcd9ab60785ca3c4e:npm/@ensdomains/root@0.2.0/contracts/Controllable.sol:Controllable.modifier:onlyController():other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/tldclaims/npm/@ensdomains/root@0.2.0/contracts/Ownable.sol",
+   "repo": "ensdomains/tldclaims",
+   "path": "npm/@ensdomains/root@0.2.0/contracts/Ownable.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "ENS multisig",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "tldclaims@bbad4cd4be7157084c965dfdcd9ab60785ca3c4e:npm/@ensdomains/root@0.2.0/contracts/Ownable.sol:Ownable.modifier:onlyOwner():other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/tldclaims/npm/@openzeppelin/contracts@4.0.0/token/ERC721/ERC721.sol",
+   "repo": "ensdomains/tldclaims",
+   "path": "npm/@openzeppelin/contracts@4.0.0/token/ERC721/ERC721.sol",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "user-wallet",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "tldclaims@bbad4cd4be7157084c965dfdcd9ab60785ca3c4e:npm/@openzeppelin/contracts@4.0.0/token/ERC721/ERC721.sol:ERC721._isApprovedOrOwner(address,uint256):other",
+    "tldclaims@bbad4cd4be7157084c965dfdcd9ab60785ca3c4e:npm/@openzeppelin/contracts@4.0.0/token/ERC721/ERC721.sol:ERC721.approve(address,uint256):other",
+    "tldclaims@bbad4cd4be7157084c965dfdcd9ab60785ca3c4e:npm/@openzeppelin/contracts@4.0.0/token/ERC721/ERC721.sol:ERC721.setApprovalForAll(address,bool):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/tldclaims/scripts/deploy.js",
+   "repo": "ensdomains/tldclaims",
+   "path": "scripts/deploy.js",
+   "kind": "file",
+   "layer": "A",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "tldclaims@bbad4cd4be7157084c965dfdcd9ab60785ca3c4e:scripts/deploy.js:main:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/unruggable-gateways/contracts/AbstractVerifier.sol",
+   "repo": "ensdomains/unruggable-gateways",
+   "path": "contracts/AbstractVerifier.sol",
+   "kind": "file",
+   "layer": "C",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "unruggable-gateways@7426ac57509e2023a673956439eed29998d2e371:contracts/AbstractVerifier.sol:AbstractVerifier.setGatewayURLs(string[]):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/unruggable-gateways/contracts/InteractiveVerifier.sol",
+   "repo": "ensdomains/unruggable-gateways",
+   "path": "contracts/InteractiveVerifier.sol",
+   "kind": "file",
+   "layer": "C",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": "published_only",
+   "atlas_finding_ids": [
+    "unruggable-gateways@7426ac57509e2023a673956439eed29998d2e371:contracts/InteractiveVerifier.sol:InteractiveVerifier.setStateRoot(uint256,bytes32):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/unruggable-gateways/contracts/linea/LineaVerifier.sol",
+   "repo": "ensdomains/unruggable-gateways",
+   "path": "contracts/linea/LineaVerifier.sol",
+   "kind": "file",
+   "layer": "C",
+   "update_path": "outside-only",
+   "gate": {
+    "kind": "o",
+    "name": "Linea",
+    "waits_on": "Linea"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "unruggable-gateways@7426ac57509e2023a673956439eed29998d2e371:contracts/linea/LineaVerifier.sol:LineaVerifier.getStorageValues(bytes,GatewayRequest,bytes):trust-anchor"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/unruggable-gateways/contracts/linea/UnfinalizedLineaVerifier.sol",
+   "repo": "ensdomains/unruggable-gateways",
+   "path": "contracts/linea/UnfinalizedLineaVerifier.sol",
+   "kind": "file",
+   "layer": "C",
+   "update_path": "outside-only",
+   "gate": {
+    "kind": "o",
+    "name": "Multi",
+    "waits_on": "Ethereum and Linea"
+   },
+   "can_start": false,
+   "baseline": "published_only",
+   "atlas_finding_ids": [
+    "unruggable-gateways@7426ac57509e2023a673956439eed29998d2e371:contracts/linea/UnfinalizedLineaVerifier.sol:UnfinalizedLineaVerifier.getStorageValues(bytes,GatewayRequest,bytes):trust-anchor"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/unruggable-gateways/contracts/op/OPFaultGameFinder.sol",
+   "repo": "ensdomains/unruggable-gateways",
+   "path": "contracts/op/OPFaultGameFinder.sol",
+   "kind": "file",
+   "layer": "C",
+   "update_path": "outside-only",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "unruggable-gateways@7426ac57509e2023a673956439eed29998d2e371:contracts/op/OPFaultGameFinder.sol:OPFaultGameFinder._isAllowedProposer(address,address[]):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/unruggable-gateways/contracts/scroll/ScrollVerifier.sol",
+   "repo": "ensdomains/unruggable-gateways",
+   "path": "contracts/scroll/ScrollVerifier.sol",
+   "kind": "file",
+   "layer": "C",
+   "update_path": "outside-only",
+   "gate": {
+    "kind": "o",
+    "name": "Scroll",
+    "waits_on": "Scroll"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "unruggable-gateways@7426ac57509e2023a673956439eed29998d2e371:contracts/scroll/ScrollVerifier.sol:ScrollVerifier.getStorageValues(bytes,GatewayRequest,bytes):snark-verify"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/unruggable-gateways/contracts/trusted/LazyOwnable.sol",
+   "repo": "ensdomains/unruggable-gateways",
+   "path": "contracts/trusted/LazyOwnable.sol",
+   "kind": "file",
+   "layer": "C",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": "published_only",
+   "atlas_finding_ids": [
+    "unruggable-gateways@7426ac57509e2023a673956439eed29998d2e371:contracts/trusted/LazyOwnable.sol:LazyOwnable.modifier:onlyOwner():other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/unruggable-gateways/contracts/trusted/LazyTrustedVerifier.sol",
+   "repo": "ensdomains/unruggable-gateways",
+   "path": "contracts/trusted/LazyTrustedVerifier.sol",
+   "kind": "file",
+   "layer": "C",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": "published_only",
+   "atlas_finding_ids": [
+    "unruggable-gateways@7426ac57509e2023a673956439eed29998d2e371:contracts/trusted/LazyTrustedVerifier.sol:LazyTrustedVerifier.setGatewayURLs(string[]):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/unruggable-gateways/contracts/zksync/ZKSyncVerifier.sol",
+   "repo": "ensdomains/unruggable-gateways",
+   "path": "contracts/zksync/ZKSyncVerifier.sol",
+   "kind": "file",
+   "layer": "C",
+   "update_path": "outside-only",
+   "gate": {
+    "kind": "o",
+    "name": "ZKsync",
+    "waits_on": "ZKsync"
+   },
+   "can_start": false,
+   "baseline": "published_only",
+   "atlas_finding_ids": [
+    "unruggable-gateways@7426ac57509e2023a673956439eed29998d2e371:contracts/zksync/ZKSyncVerifier.sol:ZKSyncVerifier.getStorageValues(bytes,GatewayRequest,bytes):other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/unruggable-gateways/scripts/deploy.ts",
+   "repo": "ensdomains/unruggable-gateways",
+   "path": "scripts/deploy.ts",
+   "kind": "file",
+   "layer": "C",
+   "update_path": "operator-config",
+   "gate": {
+    "kind": "r",
+    "name": "Maintainers",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "unruggable-gateways@7426ac57509e2023a673956439eed29998d2e371:scripts/deploy.ts:37:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/unruggable-gateways/src/TrustedRollup.ts",
+   "repo": "ensdomains/unruggable-gateways",
+   "path": "src/TrustedRollup.ts",
+   "kind": "file",
+   "layer": "C",
+   "update_path": "app-release",
+   "gate": {
+    "kind": "r",
+    "name": "service operator",
+    "waits_on": null
+   },
+   "can_start": true,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "unruggable-gateways@7426ac57509e2023a673956439eed29998d2e371:src/TrustedRollup.ts:TrustedRollup.constructor:offchain-signer"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/unruggable-gateways/src/linea/UnfinalizedLineaRollup.ts",
+   "repo": "ensdomains/unruggable-gateways",
+   "path": "src/linea/UnfinalizedLineaRollup.ts",
+   "kind": "file",
+   "layer": "C",
+   "update_path": "outside-only",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "unruggable-gateways@7426ac57509e2023a673956439eed29998d2e371:src/linea/UnfinalizedLineaRollup.ts:UnfinalizedLineaRollup._fetchCommit:kzg"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ensdomains/unruggable-gateways/src/scroll/EuclidRollup.ts",
+   "repo": "ensdomains/unruggable-gateways",
+   "path": "src/scroll/EuclidRollup.ts",
+   "kind": "file",
+   "layer": "C",
+   "update_path": "app-release",
+   "gate": {
+    "kind": "o",
+    "name": "Ethereum",
+    "waits_on": "Ethereum"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "unruggable-gateways@7426ac57509e2023a673956439eed29998d2e371:src/scroll/EuclidRollup.ts:EuclidRollup._fetchCommit:sha256"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "app.ens.domains",
+   "repo": null,
+   "path": "app.ens.domains",
+   "kind": "website",
+   "layer": "F",
+   "update_path": "outside-only",
+   "gate": {
+    "kind": "o",
+    "name": "Browsers and CAs",
+    "waits_on": "browsers and certificate authorities"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "app.ens.domains:443:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "blog.ens.domains",
+   "repo": null,
+   "path": "blog.ens.domains",
+   "kind": "website",
+   "layer": "F",
+   "update_path": "outside-only",
+   "gate": {
+    "kind": "o",
+    "name": "Browsers and CAs",
+    "waits_on": "browsers and certificate authorities"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "blog.ens.domains:443:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ccip-v2.ens.xyz",
+   "repo": null,
+   "path": "ccip-v2.ens.xyz",
+   "kind": "website",
+   "layer": "F",
+   "update_path": "outside-only",
+   "gate": {
+    "kind": "o",
+    "name": "Browsers and CAs",
+    "waits_on": "browsers and certificate authorities"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ccip-v2.ens.xyz:443:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ccip-v3.ens.xyz",
+   "repo": null,
+   "path": "ccip-v3.ens.xyz",
+   "kind": "website",
+   "layer": "F",
+   "update_path": "outside-only",
+   "gate": {
+    "kind": "o",
+    "name": "Browsers and CAs",
+    "waits_on": "browsers and certificate authorities"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ccip-v3.ens.xyz:443:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "discuss.ens.domains",
+   "repo": null,
+   "path": "discuss.ens.domains",
+   "kind": "website",
+   "layer": "F",
+   "update_path": "outside-only",
+   "gate": {
+    "kind": "o",
+    "name": "Browsers and CAs",
+    "waits_on": "browsers and certificate authorities"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "discuss.ens.domains:443:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "dnssec-oracle.ens.domains",
+   "repo": null,
+   "path": "dnssec-oracle.ens.domains",
+   "kind": "website",
+   "layer": "F",
+   "update_path": "outside-only",
+   "gate": {
+    "kind": "o",
+    "name": "Browsers and CAs",
+    "waits_on": "browsers and certificate authorities"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "dnssec-oracle.ens.domains:443:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "docs.ens.domains",
+   "repo": null,
+   "path": "docs.ens.domains",
+   "kind": "website",
+   "layer": "F",
+   "update_path": "outside-only",
+   "gate": {
+    "kind": "o",
+    "name": "Browsers and CAs",
+    "waits_on": "browsers and certificate authorities"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "docs.ens.domains:443:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "ens.domains",
+   "repo": null,
+   "path": "ens.domains",
+   "kind": "website",
+   "layer": "F",
+   "update_path": "outside-only",
+   "gate": {
+    "kind": "o",
+    "name": "Browsers and CAs",
+    "waits_on": "browsers and certificate authorities"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "ens.domains:443:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "go.ens.xyz",
+   "repo": null,
+   "path": "go.ens.xyz",
+   "kind": "website",
+   "layer": "F",
+   "update_path": "outside-only",
+   "gate": {
+    "kind": "o",
+    "name": "Browsers and CAs",
+    "waits_on": "browsers and certificate authorities"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "go.ens.xyz:443:other"
+   ],
+   "report_ids": []
+  },
+  {
+   "id": "metadata.ens.domains",
+   "repo": null,
+   "path": "metadata.ens.domains",
+   "kind": "website",
+   "layer": "F",
+   "update_path": "outside-only",
+   "gate": {
+    "kind": "o",
+    "name": "Browsers and CAs",
+    "waits_on": "browsers and certificate authorities"
+   },
+   "can_start": false,
+   "baseline": null,
+   "atlas_finding_ids": [
+    "metadata.ens.domains:443:other"
+   ],
+   "report_ids": []
+  }
+ ]
+}

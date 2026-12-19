@@ -1,0 +1,35 @@
+# ENS post-quantum audit
+
+As of 2026-12-19. This is a record of what the audit found. It sets no priority and no deadline, and it makes no recommendation.
+
+Scope: 31 ENS repositories at 42 commits and 12 ENS-run websites. 4,150 findings: 313 out of scope, 3,837 in scope. Of the 3,837 in scope, 483 rely on cryptography that a cryptographically relevant quantum computer could break, 3,352 need no change and 2 are unassessed.
+
+## Files (in the same folder as this file)
+
+- findings.csv, findings.json: the 483 findings that rely on breakable cryptography. One row for each finding.
+- ledger.csv, ledger.json: 280 rows, one for each file or website that holds at least one of those findings. 156 rows can start today. 124 rows wait for a party outside ENS.
+- manifest.json: the counts, the SHA-256 of each source and the SHA-256 of each file above.
+
+## Fields
+
+- update_path_first: the first update path of the finding. The report uses this as the class of the finding. The six values, with the name and meaning that the report gives each:
+  - user-wallet: class W in the report, "wallet upgrade". Each holder moves to a post-quantum wallet; ENS changes no code.
+  - operator-config: class O in the report, "config change". The operator changes a setting.
+  - redeploy: class R in the report, "contract redeploy". ENS deploys a new contract.
+  - dao-swappable: class D in the report, "DAO swap". The DAO votes to replace this part.
+  - outside-only: class U in the report, "upstream fix". A third party fixes it; ENS changes nothing.
+  - app-release: class A in the report, "app release". The maintainers release a new version of the app.
+- gate_first, gate_waits_on: the party that must act before ENS can act. The value nobody means ENS can start.
+- can_start_today: true when at least one update path of the finding, or of a file, waits on nobody.
+- paths: every update path of the finding, as label: update_path > waits_on.
+- scope: local when ENS code checks a signature or holds the private key. inherited when ENS relies on another system for the check.
+- status: empty, or retired, not_yet_deployed or published_only. This is the audit baseline.
+- code_url: a link to the lines at the pinned commit. The files hold no code text.
+
+## Live progress
+
+Progress for each Ledger row is at https://pq-ledger.estmcmxci.co/status.json. It updates every 10 minutes. It has the same 280 rows as ledger.csv.
+
+## Licence
+
+CC BY 4.0 for the report and the data files. Code excerpts that the report quotes keep the licence of their own repository.

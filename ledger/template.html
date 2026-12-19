@@ -1,0 +1,247 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>ENS Post-Quantum Ledger</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>(()=>{const r=document.documentElement,q=matchMedia('(prefers-color-scheme: dark)');const get=()=>{try{return localStorage.getItem('pq-theme')}catch(e){return null}};const dark=()=>{const t=get();return t?t==='dark':q.matches};const ap=()=>{const d=dark();d?r.setAttribute('data-theme','mythic'):r.removeAttribute('data-theme');const b=document.getElementById('thb');if(b){b.setAttribute('aria-pressed',d);b.setAttribute('aria-label',d?'Light mode':'Dark mode')}};document.addEventListener('click',e=>{if(!e.target.closest('#thb'))return;try{localStorage.setItem('pq-theme',dark()?'light':'dark')}catch(x){}ap()});q.addEventListener('change',ap);ap();document.addEventListener('DOMContentLoaded',ap)})()</script>
+<style>
+:root{color-scheme:light;
+ --g0:#f4f6f7;--g1:#e9edee;--g3:#cfd6d8;--g5:#9aa3a6;--g6:#4e575a;--g8:#1c2123;--g9:#14191b;
+ --red:#a03d33;--purple:#6e5883;--edge:#7f888b;--hit:#fbefc4;
+ --mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,monospace;
+ --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+ --pad:clamp(1.5rem,3.2vw,2.75rem);
+ --panel:#fff;
+ --ledger-w:46rem}
+:root{--v-atlas:#6d4aff;--v-report:#a86400;--v-ledger:#00838f}
+:root[data-theme=mythic]{--v-atlas:#9b83ff;--v-report:#e3a53a;--v-ledger:#3fc1cf;--panel:#121212;color-scheme:dark;--g0:#121212;--g1:#000;--g2:#1c1c1c;--g3:#2b2b2b;--g5:#5a5a5a;--g6:#a0a0a0;--g8:#d6d6d6;--g9:#f2f2f2;--edge:#5a5a5a;--red:#e0796d;--purple:#b39bd0}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--g1);color:var(--g9);font-family:var(--sans);font-size:1rem;line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+/* one window: the page never scrolls; the card body does */
+html,body{height:100%;overflow:hidden}
+body{display:flex;flex-direction:column;height:100dvh}
+[hidden]{display:none!important}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline;text-decoration-thickness:from-font;text-underline-offset:.2em}
+a:focus-visible,button:focus-visible{outline:2px solid var(--purple);outline-offset:2px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* tab strip (no bulb: the bulb is in the rail) */
+.tabs{flex:none;display:flex;align-items:center;gap:1rem;padding:0 1rem;border-bottom:1px solid var(--g3);background:var(--g1)}
+.tabs ul{display:flex;gap:1.5rem;margin:0;padding:0;list-style:none}
+.tabs a{display:block;padding:.85rem 0 .7rem;font-size:.6875rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--g6);border-bottom:1.5px solid transparent;margin-bottom:-1px}
+.tabs a:hover{color:var(--g9);text-decoration:none}
+.tabs a[aria-current=page]{color:var(--g9);border-bottom-color:var(--g9)}
+
+/* the atlas layout (card-v3.html .wrap): rail 15.5rem, card minmax(0,46rem), gap 1rem, centered */
+.wrap{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:15.5rem minmax(0,var(--ledger-w));grid-template-rows:minmax(0,1fr);gap:1rem;justify-content:center;padding:1.5rem 1.25rem 0}
+/* atlas, 80rem and wider: the card centered in the window, the rail at the end of the left column */
+@media (min-width:80rem){.wrap{grid-template-columns:minmax(0,1fr) minmax(0,var(--ledger-w)) minmax(0,1fr);justify-content:stretch}#nav{grid-column:1;justify-self:end;width:15.5rem}main{grid-column:2}}
+/* the rail: atlas nav and #tree */
+#nav{min-height:0;overflow:auto;overscroll-behavior:contain;display:flex;flex-direction:column;font-family:var(--sans);font-size:.75rem;line-height:1.35;background:color-mix(in srgb,var(--g3) 75%,var(--g1));border-radius:8px;padding:.75rem .5rem}
+.top{display:flex;align-items:center;justify-content:space-between;margin:.35rem 0 1rem .6rem}
+.brand{display:block;color:var(--g9);width:6.5rem}
+.brand:hover{text-decoration:none}
+.brand svg{display:block;width:100%;height:auto}
+.tbtn{display:inline-flex;align-items:center;gap:.15rem}
+/* the three assets: one square each; the open one is filled */
+.views{display:flex;align-items:center;gap:.05rem}
+.vs{display:grid;place-items:center;width:1.25rem;height:1.25rem;border-radius:4px}
+.vs.a{--c:var(--v-atlas)}.vs.r{--c:var(--v-report)}.vs.l{--c:var(--v-ledger)}
+.vs i{display:block;width:.75rem;height:.75rem;border:2px solid var(--c);border-radius:2px;transition:background-color .15s}
+.vs:hover{text-decoration:none}
+.vs:hover i{background:color-mix(in srgb,var(--c) 30%,transparent)}
+.vs[aria-current=page] i{background:var(--c)}
+.srb{display:grid;place-items:center;width:2rem;height:2rem;border:0;border-radius:4px;background:none;color:var(--g6);cursor:pointer}
+.srb:hover{color:var(--g9);background:var(--g3)}
+.mtog{display:none}
+/* the layer heading: #tree details.lv>summary (.6875rem, 650, .08em, uppercase, g9, padding .45rem .6rem, radius 4px) */
+.lvb{display:flex;gap:.45rem;align-items:baseline;width:100%;margin:0 0 .1rem;padding:.45rem .6rem;border:0;border-radius:4px;background:none;cursor:pointer;text-align:start;font-family:var(--sans);font-size:.6875rem;line-height:1.35;font-weight:650;letter-spacing:.08em;text-transform:uppercase;color:var(--g9)}
+.lvb:hover{color:var(--g9)}
+/* the current layer: atlas .lv>summary.on */
+.lvb[aria-current=true]{background:color-mix(in srgb,var(--g3) 55%,var(--g0))}
+
+/* the card (atlas .cardbox + #card padding) */
+main{min-width:0;min-height:0;display:flex;flex-direction:column;background:var(--g0);border:1px solid var(--g3);border-radius:8px;padding:var(--pad) var(--pad) calc(var(--pad) * .5)}
+h1{margin:0;font-size:2rem;line-height:1.12;font-weight:600;letter-spacing:-.02em;color:var(--g9);text-wrap:balance}
+.lede{margin:.75rem 0 0;font-size:1.0625rem;line-height:1.5;color:var(--g8);text-wrap:pretty}
+/* the live-counts line: always hidden (decision 127); the script fills its text, the page never shows it */
+.live{margin:.5rem 0 0;font-size:.8125rem;color:var(--g6);font-variant-numeric:tabular-nums}
+.live>span{display:inline-block;white-space:nowrap}
+.live span+span::before{content:"·";margin:0 .55rem;color:var(--g5)}
+.stv a{color:inherit;text-decoration:underline;text-decoration-thickness:from-font}
+
+/* the table: the atlas Code table (#card .callout), computed values; the card body scrolls, the header stays */
+/* the window: the atlas raised white panel (html #card aside.callout); the rows scroll inside it */
+.ledger{flex:1 1 auto;min-height:0;overflow:auto;overscroll-behavior:contain;margin:1.5rem calc(var(--pad) * -.5) 0;padding:0 1.5rem 1rem;background:var(--panel);border:1px solid var(--g1);border-radius:6px;box-shadow:0 1px 1px rgb(16 35 67 / .04),0 4px 8px -2px rgb(16 35 67 / .07),0 16px 32px -12px rgb(16 35 67 / .14);font-size:.9375rem;line-height:1.45}
+table{width:100%;max-width:100%;border-collapse:separate;border-spacing:0;margin:0}
+th,td{text-align:start;padding:.55rem .9rem .55rem 0;vertical-align:top;border-bottom:1px solid var(--g3)}
+td:last-child,th:last-child{padding-right:0}
+thead th{position:sticky;top:0;z-index:2;background:var(--panel);padding-top:1.25rem;font-family:var(--sans);font-size:.6875rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--g6)}
+thead th+th{text-align:center;white-space:nowrap}
+tr.rh th{position:relative;font-family:var(--sans);font-size:.75rem;font-weight:600;padding-top:1rem;padding-left:1.35rem;color:var(--g9)}
+tr.rh th a{font-size:.8125rem}
+.arch{font-family:var(--sans);font-weight:400;font-size:.6875rem;color:var(--g6);border:1px solid var(--g3);border-radius:4px;padding:.05rem .35rem;margin-left:.5rem;vertical-align:.1em}
+tbody tr.x{display:none}
+tbody.open tr.x{display:table-row}
+.more{margin:.8rem 0 0;padding:0;border:0;background:none;font-family:var(--sans);font-size:.75rem;color:var(--g6);cursor:pointer;text-decoration:underline;text-decoration-thickness:from-font}
+.more:hover{color:var(--g9)}
+tr.mr td{padding-top:0}
+tbody tr:last-child td{border-bottom:0}
+
+/* file cell */
+td.fc{position:relative;left:0;top:0;padding-left:1.35rem;padding-right:2rem}
+.tdm{position:absolute;left:.1rem;top:calc(.55rem + .5lh);margin-top:-4.5px;width:9px;height:9px;border-radius:2px;background:var(--red)}
+.tdm::after{content:"";position:absolute;inset:0;margin:auto;width:3px;height:3px;border-radius:50%;background:var(--g0)}
+code{font-family:var(--mono);font-size:.8125rem;color:var(--g8)}
+.fd{color:var(--g6)}
+.fn{color:var(--g9)}
+td.fc .fd,td.fc .fn{white-space:normal;overflow-wrap:normal;word-break:keep-all}
+td.fc .fn{display:inline-block;max-width:100%}
+td.hostrow .fn{overflow-wrap:anywhere}
+/* the repository chevron: collapses the files under their repository (the outer level; the file chevron is the inner one) */
+.gb{position:absolute;left:-.15rem;top:calc(1rem + .5lh);transform:translateY(-50%);display:grid;place-items:center;width:1.5rem;height:1.5rem;padding:0;border:0;border-radius:4px;background:none;font:inherit;color:var(--g6);cursor:pointer}
+.gb:hover{color:var(--g9);background:var(--g3)}
+.gb svg{display:block;transition:transform .15s}
+.gb[aria-expanded=true] svg{transform:rotate(90deg)}
+tbody.c tr:not(.rh){display:none!important}
+/* a collapsed repository keeps its rows in the column sizing, so the columns do not move when a repository opens or closes (not on the phone, where the rows are not table rows) */
+@media (min-width:601px){tbody.c tr:not(.rh):not(.x),tbody.c.open tr.x{display:table-row!important;visibility:collapse}}
+/* the file expander: a chevron at the right edge of the file cell; the open row lists the atlas cards */
+.xb{position:absolute;right:.2rem;top:calc(.55rem + .5lh);transform:translateY(-50%);display:grid;place-items:center;width:1.5rem;height:1.5rem;padding:0;border:0;border-radius:4px;background:none;font:inherit;color:var(--g6);cursor:pointer}
+.xb:hover{color:var(--g9);background:var(--g3)}
+.xb svg{display:block;transition:transform .15s}
+.xb[aria-expanded=true] svg{transform:rotate(90deg)}
+tr.op td{border-bottom:0}
+tr.xp td{padding:0 0 .8rem 1.35rem;border-bottom:1px solid var(--g3)}
+.xi{font-family:var(--sans);font-size:.8125rem;line-height:1.4;color:var(--g6)}
+.xi ul{margin:0;padding:0;list-style:none}
+.xi li+li{margin-top:.25rem}
+.xi a{display:inline-flex;align-items:baseline;gap:.4rem;color:var(--g8)}
+.xi a svg{flex:none;color:var(--g5)}
+.fw.st{display:block;margin-top:.15rem}
+
+/* value columns: as narrow as their content, chips as wide as the column, words centered */
+td[role=cell]{position:relative;width:1%;white-space:nowrap}
+.chip{display:block;width:100%;margin:0;font-family:var(--sans);font-size:.6875rem;line-height:1;padding:.28rem .45rem .3rem;border-radius:4px;border:1px solid transparent;background:none;color:var(--g8);text-align:center;white-space:nowrap;vertical-align:top}
+.chip.gt-r{background:#0080BC;border-color:#0080BC;color:#fff}
+.chip.gt-o{background:#4A5C63;border-color:#4A5C63;color:#fff}
+.chip[data-g="ENS DAO"]{background:#007C23;border-color:#007C23;color:#fff}
+.chip[data-g="Ethereum"]{background:#011A25;border-color:#011A25;color:#fff}
+.chip[data-g="Multi"]{background:#674D49;border-color:#674D49;color:#fff}
+:root[data-theme=mythic] .chip[data-g="Ethereum"]{border-color:var(--g5)}
+/* muted plain values (atlas: "no gate", "none needed") */
+.chip.gt-n,.chip.c-none-needed{color:var(--g6)}
+.fold{font-family:inherit;cursor:pointer;gap:.35em}
+.fw.st .chip.c-st{display:inline-flex;align-items:center;width:auto;color:var(--g6);vertical-align:.1em}
+.ar{font-size:.7em;transition:transform .15s}
+.fold[aria-expanded=true] .ar{transform:rotate(90deg)}
+.fold:focus-visible{outline:2px solid var(--purple);outline-offset:2px}
+.fw{position:relative;display:block}
+.fw .fs{text-wrap:pretty;position:fixed;z-index:50;width:max-content;max-width:22rem;padding:.5rem .7rem;background:var(--g0);border:1px solid var(--g3);border-radius:4px;box-shadow:0 4px 18px rgba(0,0,0,.08);font-size:.8125rem;line-height:1.4;color:var(--g8);white-space:normal;text-align:left}
+.stv{display:block;padding:.28rem .45rem .3rem;font-size:.6875rem;line-height:1;color:var(--g8);text-align:center;white-space:nowrap;border:1px solid transparent}
+
+footer{flex:none;margin:0 1rem;padding:0 var(--pad);font-size:.75rem;color:var(--g6)}
+footer p{margin:.6rem 0 .7rem}
+
+/* narrow screens: the atlas rule at 900px; the rail becomes one row above the card */
+@media (max-width:900px){
+ .wrap{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);padding-top:1rem}
+ #nav{overflow:visible}
+ .mtog{display:block;width:100%;text-align:start;font-family:var(--sans);font-size:.75rem;padding:.5rem 0;border:0;border-bottom:1px solid var(--g3);background:none;color:var(--g9);cursor:pointer}
+ #nav:not(.open) #tree{display:none}
+ #tree{margin-top:.75rem}
+}
+/* phone: the table becomes a stack, path on top, fields in one line under it (atlas, 600px) */
+@media (max-width:600px){
+ .tabs ul{gap:1.1rem}
+ .wrap{padding:.5rem .5rem 0;gap:.5rem}
+ main{padding:1.25rem 1rem .5rem}
+ h1{font-size:1.75rem}
+ .lede{font-size:1rem}
+ .ledger{margin:1.25rem -.5rem 0;padding:.5rem .75rem .75rem}
+ footer{margin:0 .5rem;padding:0 1rem}
+ thead{display:none}
+ table,tbody{display:block}
+ tbody tr.rh,tbody tr.mr{display:block}
+ tbody tr.rh th,tbody tr.mr td{display:block;padding-right:0}
+ tbody tr[data-p],tbody.open tr.x[data-p]{display:flex;flex-wrap:wrap;gap:.35rem .5rem;padding:.55rem 0 .55rem 1.35rem;border-bottom:1px solid var(--g3)}
+ tbody tr.x{display:none}
+ tbody tr[data-p] td{padding:0;border:0}
+ tbody tr[data-p] td.fc{flex:0 0 100%;position:static;padding-right:1.75rem}
+ tbody tr[data-p].op{border-bottom:0}
+ tbody tr.xp td{display:block;padding:0 0 .55rem 1.35rem}
+ tbody tr.xp:not([hidden]){display:block;border-bottom:1px solid var(--g3)}
+ tbody tr.xp.x:not([hidden]){display:none}
+ tbody.open tr.xp.x:not([hidden]){display:block}
+ tbody tr[data-p]{position:relative}
+ .tdm{left:.1rem;top:calc(.55rem + .5lh)}
+ td[role=cell]{width:auto}
+ td[role=cell] .chip{display:inline-block;width:auto}
+ .fw{display:inline}
+ .fw.st{display:block}
+ .stv{display:inline-block}
+}
+</style></head><body>
+<nav class="tabs" aria-label="Views"><ul><li><a href="#">Atlas</a></li><li><a href="#">Report</a></li><li><a href="#" aria-current="page">Ledger</a></li></ul></nav>
+<div class="wrap">
+<nav id="nav" aria-label="Layers"><div class="top">__BRAND__<span class="views" role="group" aria-label="Views"><a class="vs a" href="#" aria-label="Atlas" title="Atlas"><i></i></a><a class="vs r" href="#" aria-label="Report" title="Report"><i></i></a><a class="vs l" href="#" aria-label="Ledger" title="Ledger" aria-current="page"><i></i></a></span><span class="tbtn"><button type="button" class="srb thb" id="thb" aria-label="Dark mode" aria-pressed="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg></button></span></div><button type="button" class="mtog" id="mtog" aria-expanded="false" aria-controls="tree">__CURRENT__</button><div id="tree">__RAIL__</div></nav>
+<main id="main">
+<h1>ENS Post-Quantum Ledger</h1>
+<p class="lede">The ledger tracks ENS’s move to post-quantum cryptography. It lists every file and public website that needs new cryptography, who has to move first, and where each fix stands.</p>
+<p class="live" id="llive" hidden></p>
+<div class="ledger"><table>
+<thead><tr><th scope="col">File</th><th scope="col">Update path</th><th scope="col">Gate</th><th scope="col">Status</th></tr></thead>
+__TBODY__
+</table></div>
+<script>(()=>{
+/* Fills the Status cells from the Worker's status file (PRD 8; decision 123). The live-counts line gets its text but stays hidden (decision 127). Changes no layout. */
+const SRC='https://pq-ledger.estmcmxci.co/status.json',SITES='Public ENS websites/';
+const ROOT=document.currentScript.closest('#lmain,#main');if(!ROOT)return;
+const LIVE=ROOT.querySelector('#llive'),ST=['not_started','in_progress','merged','deployed','retired','not_yet_deployed','published_only'];
+const BASE={retired:'Retired',not_yet_deployed:'Not yet deployed',published_only:'Published only'},WORD={not_started:'not started',in_progress:'in progress',merged:'merged',deployed:'deployed'};
+const PR=/^https:\/\/github\.com\/[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+\/pull\/([1-9][0-9]*)$/;
+const cells=[...ROOT.querySelectorAll('tr[data-p]')].map(tr=>{const c=tr.querySelector('.stv[data-status]'),p=tr.dataset.p;return{id:p.startsWith(SITES)?p.slice(SITES.length):p,c,base:c.textContent==='not started'?null:c.textContent}});
+const fail=()=>{cells.forEach(x=>{if(!x.base)x.c.textContent='unavailable'});LIVE.hidden=true};
+const valid=d=>{if(!d||d.schema!==1||typeof d.rows!=='object'||!d.rows||typeof d.counts!=='object'||!d.counts||isNaN(Date.parse(d.generated_at)))return false;
+ const ids=new Set(cells.map(x=>x.id));if(Object.keys(d.rows).length!==ids.size||!Object.keys(d.rows).every(k=>ids.has(k)))return false;
+ const t=Object.fromEntries(ST.map(s=>[s,0]));
+ for(const x of cells){const r=d.rows[x.id];if(!r||!ST.includes(r.status))return false;t[r.status]++;
+  if(BASE[r.status]&&BASE[r.status]!==x.base)return false;if(!BASE[r.status]&&r.status==='not_started'&&x.base)return false;
+  const prs=(r.evidence&&r.evidence.prs)||[];if(!Array.isArray(prs)||!prs.every(p=>p&&PR.test(p.url)))return false;
+  if(['in_progress','merged','deployed'].includes(r.status)&&!prs.length)return false;
+  if(r.status==='deployed'&&!(r.evidence.deployed&&r.evidence.deployed.sentence))return false}
+ return ST.every(s=>d.counts[s]===t[s])};
+const fill=d=>{cells.forEach(x=>{const r=d.rows[x.id];if(BASE[r.status]){x.c.textContent=BASE[r.status];return}
+  x.c.textContent=WORD[r.status];(r.evidence.prs||[]).forEach(p=>{const a=document.createElement('a');a.href=p.url;a.textContent='#'+PR.exec(p.url)[1];x.c.append(' ',a)});
+  if(r.status==='deployed')x.c.title=r.evidence.deployed.sentence});
+ const c=d.counts,when=new Date(d.generated_at).toISOString().slice(0,16).replace('T',' ')+' UTC';
+ LIVE.replaceChildren(...[['in progress',c.in_progress],['merged',c.merged],['deployed',c.deployed],['last update',when]].map(([k,v])=>{const s=document.createElement('span');s.textContent=k+': '+v;return s}));LIVE.hidden=true};
+const ac=new AbortController(),to=setTimeout(()=>ac.abort(),8000);
+fetch(SRC,{cache:'no-store',signal:ac.signal}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{clearTimeout(to);valid(d)?fill(d):fail()}).catch(()=>{clearTimeout(to);fail()});
+})()</script>
+</main>
+</div>
+<footer><p>ENS does not run this page.</p></footer>
+<script id="rows" type="application/json">__DATA__</script>
+<script>(()=>{
+const NAVEL=document.getElementById('nav'),MT=document.getElementById('mtog'),SC=document.querySelector('.ledger');
+const shut=x=>document.querySelectorAll('.fold[aria-expanded=true]').forEach(b=>{if(b!==x){b.setAttribute('aria-expanded','false');b.nextElementSibling.hidden=true}});
+const setX=(b,o)=>{b.setAttribute('aria-expanded',o);b.closest('tr').classList.toggle('op',o);document.getElementById(b.getAttribute('aria-controls')).hidden=!o};
+const closeMap=()=>{NAVEL.classList.remove('open');MT.setAttribute('aria-expanded','false')};
+MT.addEventListener('click',()=>{const o=NAVEL.classList.toggle('open');MT.setAttribute('aria-expanded',o)});
+const show=id=>{shut(null);
+ document.querySelectorAll('.lvb').forEach(b=>{const on=b.dataset.id===id;on?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current');if(on)MT.textContent=b.textContent});
+ document.querySelectorAll('tbody.grp').forEach(g=>g.hidden=g.dataset.lv!==id);SC.scrollTop=0};
+document.addEventListener('click',e=>{
+ const lv=e.target.closest('.lvb');if(lv){show(lv.dataset.id);closeMap();return}
+ const gb=e.target.closest('.gb');if(gb){shut(null);const c=gb.closest('tbody').classList.toggle('c');gb.setAttribute('aria-expanded',!c);return}
+ const xb=e.target.closest('.xb');if(xb){shut(null);setX(xb,xb.getAttribute('aria-expanded')!=='true');return}
+ const m=e.target.closest('.more');
+ if(m){const tb=m.closest('tbody');const o=tb.classList.toggle('open');m.setAttribute('aria-expanded',o);m.textContent=o?m.dataset.less:m.dataset.more;if(!o)tb.querySelectorAll('tr.x .xb[aria-expanded=true]').forEach(b=>setX(b,false));return}
+ const b=e.target.closest('.fold');shut(b);if(!b)return;
+ const o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',!o);const f=b.nextElementSibling;f.hidden=o;
+ if(!o){const r=b.getBoundingClientRect();f.style.top=(r.bottom+8)+'px';const w=document.documentElement.clientWidth;if(r.left+360>w){f.style.left='';f.style.right=Math.max(8,w-r.right)+'px'}else{f.style.right='';f.style.left=r.left+'px'}}
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){shut(null);closeMap()}});
+addEventListener('scroll',()=>shut(null),{passive:true,capture:true});
+})()</script>
+</body></html>

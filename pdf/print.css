@@ -1,0 +1,101 @@
+/* Steg print design for the ENS Post-Quantum Audit Report (beige page, Geist, Steg logo).
+   Layout model: the MASSA-01 report (cover, contents, running header and footer, tables with rules).
+   The two double-underscore placeholders below are filled in by build_pdf.cjs. */
+@page{size:A4;margin:27mm 22mm 26mm 24mm;background:#e9e5dc;
+  @top-left{content:"";font:500 6.75pt Geist,sans-serif;letter-spacing:.1em;color:#5d594f}
+  @top-right{content:"ENS POST-QUANTUM AUDIT REPORT";font:500 6.75pt Geist,sans-serif;letter-spacing:.1em;color:#5d594f}
+  @bottom-left{content:url("__LOGO_URI__")}
+  @bottom-right{content:counter(page) " / __TOTAL__";font:500 7.5pt Geist,sans-serif;color:#5d594f;font-variant-numeric:tabular-nums}
+}
+@page cover{margin:0;background:#e9e5dc;@top-left{content:none}@top-right{content:none}@bottom-left{content:none}@bottom-right{content:none}}
+@page toc{@top-left{content:"CONTENTS"}}
+:root{--paper:#e9e5dc;--ink:#010101;--body:#1c1b18;--muted:#5d594f;--rule:rgba(28,27,24,.2);--red:#a03d33;--purple:#6e5883;--orange:#8f4c2c;--yellow:#7a5810;--green:#3d6652;--teal:#006e79;--ens:#0080BC}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;background:var(--paper);color:var(--body);font-family:Geist,ui-sans-serif,system-ui,sans-serif;font-size:10pt;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+code{font-family:Menlo,"SF Mono",ui-monospace,monospace;font-size:7.75pt}
+
+/* cover */
+.cover{page:cover;height:296mm;overflow:hidden;break-after:page;padding:26mm 24mm 24mm;display:flex;flex-direction:column;justify-content:space-between;background:var(--paper)}
+.cover .logo svg{display:block;height:11mm;width:auto;fill:var(--ink)}
+.cover .title{margin:0;max-width:125mm;font-size:41pt;line-height:1.08;font-weight:400;letter-spacing:-.025em;color:var(--ink)}
+.cover .meta{display:grid;grid-template-columns:1fr 1fr;gap:8mm;padding:6mm 0 0;border-top:.6pt solid var(--rule)}
+.cover .meta .k{display:block;margin-bottom:1.3mm;font-size:6.75pt;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.cover .meta .v{font-size:10.5pt;line-height:1.3;color:var(--ink)}
+.cover .stamp{box-sizing:border-box;width:192px;height:51px;display:flex;align-items:center;padding:0 0 0 15px;border:3px solid var(--ens);border-radius:6px;box-shadow:inset 0 0 0 3px var(--paper),inset 0 0 0 5px var(--ens);color:var(--ens);font-weight:700;font-size:17.6px;line-height:1;letter-spacing:.02em;white-space:nowrap;transform:rotate(-2.5deg);opacity:.88;margin-left:2mm}
+.cover .mid .stamp{margin-top:11mm}
+.cover .stamp img{height:21px;width:auto;margin-left:auto;margin-right:15px}
+
+/* contents */
+section.toc-page{page:toc;break-before:page}
+section.toc-page h2{margin-bottom:5mm}
+section.toc-page h2::after{margin-top:3.5mm}
+.toc{list-style:none;margin:0;padding:0}
+.toc li{margin:0}
+.toc a{display:flex;align-items:baseline;gap:2.2mm}
+.toc .t{flex:none;max-width:140mm}
+.toc .d{flex:1;border-bottom:.6pt dotted rgba(28,27,24,.45);transform:translateY(-.8mm);min-width:6mm}
+.toc .pn{flex:none;font-variant-numeric:tabular-nums}
+.toc .l2{margin-top:3mm;font-weight:600;font-size:10pt;line-height:1.35;color:var(--ink)}
+.toc .l2:first-child{margin-top:0}
+.toc .l3{margin-top:.55mm;padding-left:7mm;font-size:8.5pt;line-height:1.3;color:var(--body)}
+
+/* sections and headings */
+section.pg{break-before:page}
+h2{margin:0 0 7mm;font-size:27pt;line-height:1.1;font-weight:500;letter-spacing:-.025em;color:var(--ink);text-wrap:balance;break-after:avoid}
+h2::after{content:"";display:block;width:11mm;height:1.6pt;margin-top:4.5mm;background:var(--ink)}
+h3{margin:7mm 0 2.4mm;font-size:12.5pt;line-height:1.3;font-weight:600;letter-spacing:-.005em;color:var(--ink);break-after:avoid}
+h4{margin:5mm 0 1.5mm;font-size:9.5pt;font-weight:600;color:var(--ink);break-after:avoid}
+section.pg>p{margin:0 0 3.4mm;orphans:3;widows:3;text-wrap:pretty}
+section.pg>ul,section.pg>ol:not(.refs){margin:1mm 0 3.4mm;padding-left:5mm}
+li{margin:0 0 1.3mm}
+section.pg>p:has(+.twx){break-after:avoid}
+p.fig{margin:2mm 0 5mm;font-size:8.25pt;line-height:1.4;color:var(--muted);break-before:avoid}
+
+/* links: internal links are plain; outside links show a quiet underline */
+a[href^="http"]{text-decoration:underline;text-decoration-thickness:.5pt;text-underline-offset:.2em;text-decoration-color:rgba(28,27,24,.4)}
+
+/* evidence tags and references */
+.tag-ext,.tag-own{font-size:.75em;font-weight:400;color:var(--muted);line-height:1}
+ol.refs{margin:0;padding-left:7mm}
+ol.refs li{margin:0 0 2.2mm;padding-left:1mm;break-inside:avoid}
+
+/* tables */
+.twx,.tw{margin:0;padding:0;background:none;border:0;box-shadow:none;overflow:visible}
+.twx{margin-top:1.5mm;break-inside:avoid;break-after:avoid}
+.twx.big{break-inside:auto;break-after:auto}
+table{width:100%;border-collapse:collapse;font-size:8.5pt;line-height:1.4;font-variant-numeric:tabular-nums}
+th,td{text-align:left;vertical-align:top;padding:1.9mm 3mm 1.9mm 0;border-bottom:.5pt solid var(--rule)}
+th:last-child,td:last-child{padding-right:0}
+thead{display:table-header-group}
+thead th{padding-top:0;font-size:6.5pt;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);vertical-align:bottom;border-bottom:.8pt solid var(--ink)}
+tr{break-inside:avoid}
+.tw th,.tw td{text-align:left}
+.tw th.n,.tw td.num{text-align:center}
+#table-b-1 th.n,#table-b-1 td.num{text-align:right}
+#table-c-1 th,#table-c-1 td{text-align:left}
+#table-c-1 thead th:first-child{width:45%}
+#table-a-1 th:last-child,#table-a-1 td:last-child{text-align:center;vertical-align:middle}
+td.num{white-space:nowrap}
+.tw th.n,.tw td.num{width:1%}
+.tw th.n{white-space:normal}
+tfoot{display:table-row-group}
+tfoot td{font-weight:600}
+table.wide th,table.wide td{padding-right:2.2mm}
+table.wide th:last-child,table.wide td:last-child{padding-right:0}
+table.wide th.n,table.wide td.num{width:auto}
+table.wide{font-size:8pt}
+table.wide th,table.wide td{padding-top:1.45mm;padding-bottom:1.45mm}
+table.wide thead th{padding-top:0}
+tr.layer-heading th{padding:4.2mm 0 1.4mm;font-size:8.5pt;font-weight:600;letter-spacing:0;text-transform:none;color:var(--ink);border-bottom:.8pt solid var(--ink);vertical-align:bottom}
+.commit-list{display:flex;flex-wrap:wrap;gap:.4mm 3mm;margin-top:.6mm;font:400 7.25pt/1.5 Menlo,"SF Mono",ui-monospace,monospace;color:var(--muted)}
+.checksums td{padding:3.5mm 0;text-align:left}
+.digest-label{display:block;font-size:6.5pt;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.hash{overflow-wrap:anywhere}
+
+/* chips */
+.chip{display:inline-block;font-size:6.75pt;line-height:1;padding:.28em .45em .3em;border-radius:1.1mm;white-space:nowrap;vertical-align:.08em;border:.6pt solid currentColor}
+.chip.pcl{color:var(--muted);background:transparent}
+.chip.pcl-U{color:var(--muted)}.chip.pcl-D{color:var(--purple)}.chip.pcl-R{color:var(--orange)}.chip.pcl-O{color:var(--teal)}.chip.pcl-A{color:var(--yellow)}.chip.pcl-W{color:var(--green)}
+.chip.solid.c-crqc{background:transparent;color:var(--red);border:1.6pt solid var(--red);box-shadow:inset 0 0 0 1.3pt var(--paper),inset 0 0 0 2.2pt var(--red);padding:.34em .62em;transform:rotate(-2.5deg);letter-spacing:.02em;font-weight:700;opacity:.88}

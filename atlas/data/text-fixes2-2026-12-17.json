@@ -1,0 +1,44 @@
+[
+ {
+  "card_key": "A3-T3",
+  "field": "one_liner",
+  "old_text_on_the_page": "The scripts that installed the Name Wrapper and its image service. They ran from two accounts, a deployer and an owner, controlled by secp256k1 keys.",
+  "new_text": "The scripts that deploy the Name Wrapper and its metadata service. They sign with a deployer account and, off mainnet, an owner account. Both come from configured secp256k1 private keys."
+ },
+ {
+  "card_key": "A6-T3",
+  "field": "one_liner",
+  "old_text_on_the_page": "The scripts that installed the DNSSEC contract, the DNS registrar and the suffix list. They ran from more than one account (a deployer and an owner, and one script with its own account), controlled by secp256k1 keys.",
+  "new_text": "The scripts that deploy the DNSSEC contract, the DNS registrar and the suffix list. They sign with a deployer account and an owner account, and one script uses its own key. The configured keys are secp256k1 keys; on mainnet the owner is a fixed address."
+ },
+ {
+  "card_key": "B7-T1",
+  "field": "boundaries",
+  "old_text_on_the_page": "This is library code. ENSv2's own contracts do not call it; only the Nexus library does.",
+  "new_text": "This is library code. ENSv2's own contracts call the OpenZeppelin message-hash code directly. They do not import the Solady code; the ENSv2 account contract inherits it through the Nexus library."
+ },
+ {
+  "card_key": "C2-T6",
+  "field": "function",
+  "old_text_on_the_page": "Each proof checker confirms L2 state against a commitment on Ethereum, using one rollup contract fixed when the checker was deployed. Linea and Scroll checkers read a finalized state root. The OP checker verifies a supplied root against an L1 output commitment. The Arbitrum checker verifies an L2 block header against a rollup assertion.",
+  "new_text": "Each proof checker confirms L2 state against a commitment on Ethereum, using one rollup contract set when the checker was deployed. The OP checker compares a supplied output root with the output that the L2 output oracle contract holds. The Linea checker reads a finalized state root. The unfinalized Linea checker takes the state root from supplied data, and compares it with the finalized root only for blocks before the last finalized block."
+ },
+ {
+  "card_key": "E1-T3",
+  "field": "one_liner",
+  "old_text_on_the_page": "The app saves a migration-completion checkpoint in the browser and checks it against the chain before trusting it. It uses no cryptography a quantum computer weakens.",
+  "new_text": "The app saves a migration-completion checkpoint in the browser and checks it against the chain before trusting it. It hashes with Keccak-256, which a quantum computer barely weakens."
+ },
+ {
+  "card_key": "E1-T3",
+  "field": "quantum_exposure",
+  "old_text_on_the_page": "It is not. This code uses no cryptography that a quantum computer weakens.",
+  "new_text": "Barely. This code hashes with Keccak-256, which a quantum computer barely weakens. It checks no signature itself."
+ },
+ {
+  "card_key": "E1-T9",
+  "field": "one_liner",
+  "old_text_on_the_page": "The app code that copies the public-key record when a name moves resolver. That record holds one secp256k1 key, and has no room for another key type.",
+  "new_text": "The app code that reads the public-key record when a name moves resolver; it does not copy the record. That record holds one secp256k1 key as two 32-byte values, with no field for a key type."
+ }
+]

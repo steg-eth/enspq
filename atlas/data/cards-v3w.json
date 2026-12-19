@@ -1,0 +1,1241 @@
+{
+ "group": {
+  "A1": "The ENS registry",
+  "A2": ".eth names",
+  "A3": "The Name Wrapper",
+  "A4": "Resolvers",
+  "A5": "Primary names in ENS",
+  "A6": "DNS in ENS",
+  "A7": "ENS libraries and tooling",
+  "B1": "ENSv2 registries and registrars",
+  "B2": "ENSv2 resolvers",
+  "B3": "ENSv2 primary names",
+  "B4": "ENSv2 DNS in ENS",
+  "B5": "ENSv2 accounts",
+  "B6": "ENSv2 migration and deployment",
+  "B7": "ENSv2 code copied in from other projects",
+  "B8": "ENSv2 other shared code",
+  "C1": "Signed gateways",
+  "C2": "Proof gateways",
+  "D1": "DAO governance",
+  "E1": "ENS apps",
+  "E2": "ENS app libraries",
+  "F1": "Name image and data services",
+  "F2": "Small web services",
+  "F3": "Release and automation workflows",
+  "F4": "Public websites",
+  "F5": "Old org-level contracts"
+ },
+ "cards": {
+  "A1-T2": {
+   "t": "The owner of each name controls it",
+   "code": "The registry records an owner for every ENS name. The owner, or an operator the owner approves, can transfer the name, create names under it and choose its resolver. The root of all names and the contracts allowed to create top-level names follow the same rule.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the private key of any account whose public key is visible, and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Take over any name whose owner is a wallet with a visible public key: transfer it, create names under it, or point it to a resolver that returns false records.",
+   "lim": "A wallet's public key becomes public once the wallet sends a transaction or a signed message (such as an off-chain vote or a token approval). Until then, only its address is public. The address is a hash of the key, and a quantum computer cannot work back from the hash to the key. If the controller is a contract, such as a multisig or the DAO timelock, the risk moves to the keys of the people who sign for it and to any delay it enforces. The findings do not say which controllers are wallets and which are contracts. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance).",
+   "title": "The ENS registry: The owner of each name controls it"
+  },
+  "A1-T3": {
+   "t": "The accounts that deployed the contracts",
+   "code": "Deploy scripts created the registry and the root contract and handed over control of the root.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out a deployer account's private key and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Only what a deployer account still controls.",
+   "lim": "The findings do not say whether any deployer account still holds a role. A check of the contracts on the blockchain would answer it. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance).",
+   "title": "The ENS registry: The accounts that deployed the contracts"
+  },
+  "A1-T8": {
+   "t": "Hashes",
+   "code": "The registry finds names by their fingerprints (namehash and labelhash, Keccak-256).",
+   "q": "Barely. Grover's search, the quantum attack that looks for an input with a given hash, halves a hash's strength: Keccak-256 and SHA-256 go from 256 bits to about 128, which is still far out of reach.",
+   "brk": "Nothing practical.",
+   "now": "No report affects Keccak-256 or SHA-256, and ethereum.org recommends Keccak-256 for the future.",
+   "do": "Nothing practical.",
+   "lim": "Most of these are names and lookup keys, not security checks. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance). Some files here show a change because the same code also checks a caller or sends a wallet transaction. That exposure is not in the hash.",
+   "title": "The ENS registry: Hashes"
+  },
+  "A2-T2": {
+   "t": "Owners and approved contracts control names",
+   "code": "Each .eth name is a token. Its owner, or an approved operator, can transfer it. Only approved contracts can register and renew names, and the registrar's owner decides which contracts are approved. That owner is a security controller: its owner manages the approved contracts, and its emergency controllers can disable one.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the private key of any account whose public key is visible, and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Transfer any .eth name owned by an exposed wallet. If the registrar's owner were exposed, approve a contract that registers or renews names at will.",
+   "lim": "A wallet's public key becomes public once the wallet sends a transaction or a signed message (such as an off-chain vote or a token approval). Until then, only its address is public. The address is a hash of the key, and a quantum computer cannot work back from the hash to the key. If the controller is a contract, such as a multisig or the DAO timelock, the risk moves to the keys of the people who sign for it and to any delay it enforces. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance).",
+   "title": ".eth names: Owners and approved contracts control names"
+  },
+  "A2-T3": {
+   "t": "The accounts that deployed the contracts",
+   "code": "Deploy scripts installed the .eth registrar, its controllers and bulk renewal, and handed ownership to the security controller.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out a deployer account's private key and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Only what a deployer account still controls.",
+   "lim": "The findings do not say whether any deployer account still holds a role. A check of the contracts on the blockchain would answer it. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance).",
+   "title": ".eth names: The accounts that deployed the contracts"
+  },
+  "A2-T8": {
+   "t": "Hashes",
+   "code": "The .eth registrar uses Keccak-256 for name IDs, commit-reveal registration and interface IDs.",
+   "q": "Barely. Grover's search, the quantum attack that looks for an input with a given hash, halves a hash's strength: Keccak-256 and SHA-256 go from 256 bits to about 128, which is still far out of reach.",
+   "brk": "Nothing practical.",
+   "now": "No report affects Keccak-256 or SHA-256, and ethereum.org recommends Keccak-256 for the future.",
+   "do": "Nothing practical.",
+   "lim": "Most of these are names and lookup keys, not security checks.",
+   "title": ".eth names: Hashes"
+  },
+  "A3-T2": {
+   "t": "Owners and approved contracts control wrapped names",
+   "code": "The Name Wrapper turns names into tokens with permission locks. The token owner or an approved operator acts on each wrapped name. Approved contracts register and wrap new .eth names, and the wrapper's owner turns those contracts on and off.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the private key of any account whose public key is visible, and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Act on any wrapped name owned by an exposed wallet, within the locks already set on it. If the wrapper's owner were exposed, approve a contract that registers and wraps names.",
+   "lim": "A wallet's public key becomes public once the wallet sends a transaction or a signed message (such as an off-chain vote or a token approval). Until then, only its address is public. The address is a hash of the key, and a quantum computer cannot work back from the hash to the key. If the controller is a contract, such as a multisig or the DAO timelock, the risk moves to the keys of the people who sign for it and to any delay it enforces. The findings do not say which controllers are wallets and which are contracts. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance).",
+   "title": "The Name Wrapper: Owners and approved contracts control wrapped names"
+  },
+  "A3-T3": {
+   "t": "The accounts that deployed the contracts",
+   "code": "Deploy scripts installed the Name Wrapper and its image service.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out a deployer account's private key and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Only what a deployer account still controls.",
+   "lim": "The findings do not say whether any deployer account still holds a role. A check of the contracts on the blockchain would answer it.",
+   "title": "The Name Wrapper: The accounts that deployed the contracts"
+  },
+  "A3-T8": {
+   "t": "Hashes",
+   "code": "The Name Wrapper uses Keccak-256 for name IDs and interface IDs.",
+   "q": "Barely. Grover's search, the quantum attack that looks for an input with a given hash, halves a hash's strength: Keccak-256 and SHA-256 go from 256 bits to about 128, which is still far out of reach.",
+   "brk": "Nothing practical.",
+   "now": "No report affects Keccak-256 or SHA-256, and ethereum.org recommends Keccak-256 for the future.",
+   "do": "Nothing practical.",
+   "lim": "Most of these are names and lookup keys, not security checks. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance). Some files here show a change because the same code also checks a caller or sends a wallet transaction. That exposure is not in the hash.",
+   "title": "The Name Wrapper: Hashes"
+  },
+  "A4-T2": {
+   "t": "Name owners and their delegates write records",
+   "code": "Resolvers store a name's records, such as its wallet address. The name owner, an approved operator or a delegate can write them. One kind of resolver gives a single owner write access to every name it serves.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the private key of any account whose public key is visible, and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Change the records of names whose owner or delegate is an exposed wallet, for example to send payments to a different address.",
+   "lim": "A wallet's public key becomes public once the wallet sends a transaction or a signed message (such as an off-chain vote or a token approval). Until then, only its address is public. The address is a hash of the key, and a quantum computer cannot work back from the hash to the key. If the controller is a contract, such as a multisig or the DAO timelock, the risk moves to the keys of the people who sign for it and to any delay it enforces. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance).",
+   "title": "Resolvers: Name owners and their delegates write records"
+  },
+  "A4-T3": {
+   "t": "The accounts that deployed the contracts",
+   "code": "Deploy scripts installed the public resolver, the owned resolver and the extended DNS resolver.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out a deployer account's private key and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Only what a deployer account still controls.",
+   "lim": "The findings do not say whether any deployer account still holds a role. A check of the contracts on the blockchain would answer it. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance).",
+   "title": "Resolvers: The accounts that deployed the contracts"
+  },
+  "A4-T8": {
+   "t": "Hashes",
+   "code": "Resolvers use Keccak-256 to store records by name and to identify interfaces.",
+   "q": "Barely. Grover's search, the quantum attack that looks for an input with a given hash, halves a hash's strength: Keccak-256 and SHA-256 go from 256 bits to about 128, which is still far out of reach.",
+   "brk": "Nothing practical.",
+   "now": "No report affects Keccak-256 or SHA-256, and ethereum.org recommends Keccak-256 for the future.",
+   "do": "Nothing practical.",
+   "lim": "Most of these are names and lookup keys, not security checks. Some files here show a change because the same code also checks a caller or sends a wallet transaction. That exposure is not in the hash.",
+   "title": "Resolvers: Hashes"
+  },
+  "A4-T9": {
+   "t": "A key format that only fits today's keys",
+   "code": "The public-key record (defined in EIP-619) stores a secp256k1 public key as two 32-byte numbers.",
+   "q": "The record has room for one secp256k1 public key only, so a quantum-safe key cannot be published in it.",
+   "brk": "Keys published in this record could be broken: someone could work out the private key behind each one.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Work out the private key behind a published key and act as its holder wherever that key is used outside ENS.",
+   "lim": "The record only publishes a key. ENS itself checks nothing with it.",
+   "title": "Resolvers: A key format that only fits today's keys"
+  },
+  "A5-T0": {
+   "t": "The L2 checker can be replaced by its owner",
+   "code": "The resolver for L2 primary names trusts answers only through a checking contract (a verifier) and gateway addresses that its owner can replace.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the owner's private key, if the owner is an exposed wallet.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Replace the checker with one that accepts any answer, so ENS shows false primary names for L2 addresses.",
+   "lim": "A wallet's public key becomes public once the wallet sends a transaction or a signed message (such as an off-chain vote or a token approval). Until then, only its address is public. The address is a hash of the key, and a quantum computer cannot work back from the hash to the key. If the controller is a contract, such as a multisig or the DAO timelock, the risk moves to the keys of the people who sign for it and to any delay it enforces. The findings do not say which controllers are wallets and which are contracts. The change is counted on the card \"SignatureUtils and L2ReverseRegistrar\", where the owner sets the checker.",
+   "title": "Primary names in ENS: The L2 checker can be replaced by its owner"
+  },
+  "A5-T1": {
+   "t": "Signed requests use today's wallet signatures",
+   "code": "Someone can set the primary name of another address by sending a message that address signed. The contract checks the signature as a secp256k1 signature, or with the account's own check if it is a smart account.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the private key of any account whose public key is visible, and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Set the primary name of any exposed wallet to a name of their choice, so apps show that wallet under a false name.",
+   "lim": "Only wallets whose public key is visible can be affected. Smart accounts depend on the signature check they run. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance).",
+   "title": "Primary names in ENS: Signed requests use today's wallet signatures"
+  },
+  "A5-T2": {
+   "t": "Each address controls its own name",
+   "code": "Each address can set its own primary name. Approved contracts and the registrar's owner can set names for others, and the owner can change the default resolver.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the private key of any account whose public key is visible, and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Change the primary name of exposed wallets. If a registrar owner were exposed, overwrite primary names for many addresses or change the default resolver.",
+   "lim": "A wallet's public key becomes public once the wallet sends a transaction or a signed message (such as an off-chain vote or a token approval). Until then, only its address is public. The address is a hash of the key, and a quantum computer cannot work back from the hash to the key. If the controller is a contract, such as a multisig or the DAO timelock, the risk moves to the keys of the people who sign for it and to any delay it enforces. The findings do not say which controllers are wallets and which are contracts. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance).",
+   "title": "Primary names in ENS: Each address controls its own name"
+  },
+  "A5-T3": {
+   "t": "The accounts that deployed the contracts",
+   "code": "Deploy scripts installed the primary-name registrars on Ethereum and on each L2 chain (Arbitrum, Base, Linea and others).",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out a deployer account's private key and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Only what a deployer account still controls.",
+   "lim": "The findings do not say whether any deployer account still holds a role. A check of the contracts on the blockchain would answer it.",
+   "title": "Primary names in ENS: The accounts that deployed the contracts"
+  },
+  "A5-T4": {
+   "t": "L2 names read from blob data that relies on pairing math",
+   "code": "For OP-based L2 chains, primary names are read from the data the chain publishes in blobs (a cheap data format added to Ethereum in 2024). The code checks that data with KZG commitments.",
+   "q": "KZG uses pairing math on the BLS12-381 curve. Pairing math rests on the same kind of problem a quantum computer can solve.",
+   "brk": "Someone could make false blob data pass the KZG check.",
+   "now": "No source reports BLS12-381 broken. The NSA lists pairing-based cryptography among the algorithms it does not approve for U.S. national security systems, and the Ethereum Foundation now calls a different pairing curve, BN254, insecure even against ordinary computers.",
+   "do": "Make ENS accept a false primary name read from an OP-based L2 chain.",
+   "lim": "The same KZG check protects Ethereum's own blob data, so this exposure is shared with Ethereum itself.",
+   "title": "Primary names in ENS: L2 names read from blob data that relies on pairing math"
+  },
+  "A5-T5": {
+   "t": "L2 names proven with hashes",
+   "code": "Primary names on L2 chains are proven with storage proofs: Merkle-Patricia tries hashed with Keccak-256 for most chains, and Poseidon2 hashes for Linea.",
+   "q": "Barely. These proofs rest only on hash functions, and a quantum computer only halves a hash's strength.",
+   "brk": "Nothing practical.",
+   "now": "No report affects Keccak-256 or SHA-256, and ethereum.org recommends Keccak-256 for the future.",
+   "do": "Nothing practical.",
+   "lim": "These proofs are only as good as the L2 state root they start from; see \"OPBatchInboxVerifier and OPFaultVerifier\" and \"Linea, Scroll and zkSync L1 verifier contracts\".",
+   "title": "Primary names in ENS: L2 names proven with hashes"
+  },
+  "A5-T6": {
+   "t": "L2 names trust fixed sources on L1",
+   "code": "The L2 checks start from sources on Ethereum: Ethereum block hashes, the OP chain's dispute-game records, the key of the OP chain's batch poster, and the fixed parameters of the KZG setup.",
+   "q": "These fixed sources are not exposed themselves. Block hashes are hashes, and the dispute-game check only reads records on Ethereum. The contracts rely on two exposed checks. The batch poster's transaction is checked as a secp256k1 signature; see \"SignatureUtils and L2ReverseRegistrar\". The blob data is checked with KZG, which uses pairing math; see \"OPBlob.sol and kzg.ts\".",
+   "brk": "Someone could work out the batch poster's private key, or make false blob data pass the KZG check.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems. For KZG: No source reports BLS12-381 broken. The NSA lists pairing-based cryptography among the algorithms it does not approve for U.S. national security systems, and the Ethereum Foundation now calls a different pairing curve, BN254, insecure even against ordinary computers.",
+   "do": "Feed false L2 data to ENS through the batch poster's role, and so false primary names.",
+   "lim": "This depends on the OP chain's own design, which ENS does not control. The contract trusts the batch poster: it accepts the parent block that the batch poster says it built on.",
+   "title": "Primary names in ENS: L2 names trust fixed sources on L1"
+  },
+  "A5-T7": {
+   "t": "RPC access keys in scripts",
+   "code": "Prover and test scripts read blockchain data through RPC services with access keys in the web address.",
+   "q": "It is not, directly. This is a shared secret, like a password, not a key pair or a signature.",
+   "brk": "Nothing changes for the secret itself.",
+   "now": "Anyone who sees the secret can use it today. A secret sent over a connection without quantum-safe setup could be recorded now and decrypted later.",
+   "do": "Use the RPC service under that account.",
+   "lim": "This is a security-hygiene item, not a quantum one.",
+   "title": "Primary names in ENS: RPC access keys in scripts"
+  },
+  "A5-T8": {
+   "t": "Hashes",
+   "code": "Primary-name code uses Keccak-256 for reverse-name IDs and storage keys.",
+   "q": "Barely. Grover's search, the quantum attack that looks for an input with a given hash, halves a hash's strength: Keccak-256 and SHA-256 go from 256 bits to about 128, which is still far out of reach.",
+   "brk": "Nothing practical.",
+   "now": "No report affects Keccak-256 or SHA-256, and ethereum.org recommends Keccak-256 for the future.",
+   "do": "Nothing practical.",
+   "lim": "Most of these are names and lookup keys, not security checks. Some files here show a change because the same code also checks a caller or sends a wallet transaction. That exposure is not in the hash.",
+   "title": "Primary names in ENS: Hashes"
+  },
+  "A6-T0": {
+   "t": "A key ID number that proves nothing",
+   "code": "The proof tool uses a 16-bit key ID number (the key tag) to find the right DNS key among several.",
+   "q": "It is not. This code uses no cryptography that a quantum computer weakens.",
+   "brk": "Nothing.",
+   "now": "None.",
+   "do": "Nothing. The number only helps find a key; the signature check does the security work.",
+   "lim": "The number only helps find a key. It protects nothing on its own.",
+   "title": "DNS in ENS: A key ID number that proves nothing"
+  },
+  "A6-T1": {
+   "t": "Signature checks use RSA and P-256",
+   "code": "The ENS DNSSEC contract checks each DNS signature with the type the key names: RSA (types 5, 7 and 8) or P-256 (type 13). ENS accepts a web name only after this check passes.",
+   "q": "RSA is safe only because no one can split a very large number into its two prime factors. A large enough quantum computer could do that quickly. P-256 is an elliptic-curve signature. A large enough quantum computer could work out the private key from the public key.",
+   "brk": "Someone could forge a valid signature for any DNS zone's key.",
+   "now": "No source says RSA or P-256 is broken. The NSA does not approve P-256 for U.S. national security systems. Types 5 and 7 hash with SHA-1, which ordinary computers can already make collisions for.",
+   "do": "Pass false DNS records through the check, and with them claim or redirect web names in ENS.",
+   "lim": "Zone keys are public, so nothing hides them. The SHA-1 risk only reaches zones that still use SHA-1: signing types 5 and 7, or digest type 1. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance).",
+   "title": "DNS in ENS: Signature checks use RSA and P-256"
+  },
+  "A6-T2": {
+   "t": "Whoever controls the checking contract can change the rules",
+   "code": "The owner of the DNSSEC contract can replace the code that checks each signature type. The owner of the ENS root can replace the contract the DNS registrar trusts and its list of allowed suffixes. Who may claim a web name comes from a DNS text record that DNSSEC proves.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the private key of any account whose public key is visible, and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Install signature-checking code that accepts anything, which would undo every DNSSEC check at once.",
+   "lim": "A wallet's public key becomes public once the wallet sends a transaction or a signed message (such as an off-chain vote or a token approval). Until then, only its address is public. The address is a hash of the key, and a quantum computer cannot work back from the hash to the key. If the controller is a contract, such as a multisig or the DAO timelock, the risk moves to the keys of the people who sign for it and to any delay it enforces. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance).",
+   "title": "DNS in ENS: Whoever controls the checking contract can change the rules"
+  },
+  "A6-T3": {
+   "t": "The accounts that deployed the contracts",
+   "code": "Deploy scripts installed the DNSSEC contract, its signature and hash modules, the DNS registrar, the suffix list and the offchain DNS resolver, and set the allowed top-level names.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out a deployer account's private key and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Only what a deployer account still controls.",
+   "lim": "The findings do not say whether any deployer account still holds a role. A check of the contracts on the blockchain would answer it. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance).",
+   "title": "DNS in ENS: The accounts that deployed the contracts"
+  },
+  "A6-T6": {
+   "t": "The root keys are RSA",
+   "code": "ENS lets owners of ordinary web names, like example.com, claim the same name in ENS. To prove ownership, ENS checks DNSSEC, the system of digital signatures that secures DNS. Every check starts from two keys of the DNS root (the top of the whole DNS system), written into the ENS contract when it was deployed. Both use RSA-2048 with SHA-256.",
+   "q": "RSA is safe only because no one can split a very large number into its two prime factors. A large enough quantum computer could do that quickly.",
+   "brk": "Someone could work out the private keys behind the two root keys and sign fake DNS data that ENS accepts as genuine.",
+   "now": "No one has reported breaking RSA with ordinary computers. The NSA tells U.S. national security systems to use RSA keys of 3,072 bits or more for root keys, and these are 2,048 bits.",
+   "do": "Claim any web name in ENS, or make ENS return false records for names that rely on DNS.",
+   "lim": "Nothing. The root keys are public by design, so an attacker has everything a quantum computer needs. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance).",
+   "title": "DNS in ENS: The root keys are RSA"
+  },
+  "A6-T7": {
+   "t": "An RPC access key in an old config file",
+   "code": "An old configuration file holds an access key for Infura (a blockchain data service) in the web address.",
+   "q": "It is not, directly. This is a shared secret, like a password, not a key pair or a signature.",
+   "brk": "Nothing changes for the secret itself.",
+   "now": "Anyone who sees the secret can use it today. A secret sent over a connection without quantum-safe setup could be recorded now and decrypted later.",
+   "do": "Use the Infura service under that account.",
+   "lim": "This is a security-hygiene item, not a quantum one.",
+   "title": "DNS in ENS: An RPC access key in an old config file"
+  },
+  "A6-T8": {
+   "t": "Hashes, including old SHA-1",
+   "code": "DNS in ENS uses Keccak-256 for records and names, SHA-256 and SHA-1 for DNS key fingerprints (DS records), and SHA-1 for NSEC3 name hashing.",
+   "q": "Barely. Grover's search, the quantum attack that looks for an input with a given hash, halves a hash's strength: Keccak-256 and SHA-256 go from 256 bits to about 128, which is still far out of reach.",
+   "brk": "Nothing practical against the hashes.",
+   "now": "No report affects Keccak-256 or SHA-256, and ethereum.org recommends Keccak-256 for the future. SHA-1 is the exception: ordinary computers can already make SHA-1 collisions (11 uses here).",
+   "do": "Where SHA-1 is used for security, build two inputs with the same fingerprint.",
+   "lim": "Most of these are names and lookup keys, not security checks. Where SHA-1 protects DNS data (DS type 1, NSEC3), a collision could matter today. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance). Some files here show a change because the same code also verifies a signature or checks a caller. That exposure is not in the hash.",
+   "title": "DNS in ENS: Hashes, including old SHA-1"
+  },
+  "A6-T9": {
+   "t": "A key format that only fits today's keys",
+   "code": "A saved copy of a deployed resolver includes the public-key record format.",
+   "q": "The record has room for one secp256k1 public key only, so a quantum-safe key cannot be published in it.",
+   "brk": "Keys published in this record could be broken: someone could work out the private key behind each one.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Work out the private key behind a published key and act as its holder wherever that key is used outside ENS.",
+   "lim": "The record only publishes a key. ENS itself checks nothing with it.",
+   "title": "DNS in ENS: A key format that only fits today's keys"
+  },
+  "A7-T0": {
+   "t": "A package published without signing",
+   "code": "An npm package is published with no signature or provenance (a record of who built it) set in the repository.",
+   "q": "It is not. This code uses no cryptography that a quantum computer weakens.",
+   "brk": "Nothing changes.",
+   "now": "Someone who takes over the publishing account could publish a changed package, and users could not tell from a signature.",
+   "do": "Publish a changed version of the package.",
+   "lim": "This is a supply-chain hygiene item, not a quantum one.",
+   "title": "ENS libraries and tooling: A package published without signing"
+  },
+  "A7-T1": {
+   "t": "One signature checker for wallets and smart accounts",
+   "code": "A shared contract checks signed messages: secp256k1 for ordinary wallets, and the account's own check for smart accounts, including accounts not yet created (ERC-6492). Two deploy scripts also send transactions that were signed in advance.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the private key of any account whose public key is visible, and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Make the checker accept a forged message from any exposed wallet, wherever ENS or apps rely on it (for example, setting primary names by signature).",
+   "lim": "Smart accounts depend on the check they run themselves. Transactions signed in advance are already public.",
+   "title": "ENS libraries and tooling: One signature checker for wallets and smart accounts"
+  },
+  "A7-T2": {
+   "t": "A single owner controls shared helper contracts",
+   "code": "Shared helper contracts have a single owner who can transfer or give up control. Approved contracts can move names during migration.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the private key of any account whose public key is visible, and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Take control of the helper contracts whose owner is controlled by exposed wallets.",
+   "lim": "A wallet's public key becomes public once the wallet sends a transaction or a signed message (such as an off-chain vote or a token approval). Until then, only its address is public. The address is a hash of the key, and a quantum computer cannot work back from the hash to the key. If the controller is a contract, such as a multisig or the DAO timelock, the risk moves to the keys of the people who sign for it and to any delay it enforces. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance).",
+   "title": "ENS libraries and tooling: A single owner controls shared helper contracts"
+  },
+  "A7-T3": {
+   "t": "The accounts that deployed the contracts",
+   "code": "Shared deploy scripts and the script that creates the L2 multisig send transactions from deployer accounts.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out a deployer account's private key and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Only what a deployer account still controls.",
+   "lim": "The findings do not say whether any deployer account still holds a role. A check of the contracts on the blockchain would answer it.",
+   "title": "ENS libraries and tooling: The accounts that deployed the contracts"
+  },
+  "A7-T6": {
+   "t": "The L2 multisig's signer list and threshold are fixed in a script",
+   "code": "The script that creates the L2 multisig (a Safe) sets its signers and how many must agree: 1 of 4 in the test setup and 2 of 3 in the main setup.",
+   "q": "Each signer signs with secp256k1. A large enough quantum computer could work out a wallet's private key from its public key..",
+   "brk": "Someone could work out signers' private keys. In the main setup, 2 of 3 would be enough to act.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Approve any action the multisig can take.",
+   "lim": "Signers' public keys only appear on the blockchain after they sign. The findings do not say what the multisig controls. The script only sets the signer list. The signers move to post-quantum wallets in the multisig, not in this script.",
+   "title": "ENS libraries and tooling: The L2 multisig's signer list and threshold are fixed in a script"
+  },
+  "A7-T7": {
+   "t": "RPC access keys in config files",
+   "code": "A shared configuration file builds the Infura web address with an access key.",
+   "q": "It is not, directly. This is a shared secret, like a password, not a key pair or a signature.",
+   "brk": "Nothing changes for the secret itself.",
+   "now": "Anyone who sees the secret can use it today. A secret sent over a connection without quantum-safe setup could be recorded now and decrypted later.",
+   "do": "Use the Infura service under that account.",
+   "lim": "This is a security-hygiene item, not a quantum one.",
+   "title": "ENS libraries and tooling: RPC access keys in config files"
+  },
+  "A7-T8": {
+   "t": "Hashes, including old SHA-1",
+   "code": "Shared code uses Keccak-256 for name encoding, byte comparisons and contract addresses. It also bundles a SHA-1 library (solsha1).",
+   "q": "Barely. Grover's search, the quantum attack that looks for an input with a given hash, halves a hash's strength: Keccak-256 and SHA-256 go from 256 bits to about 128, which is still far out of reach.",
+   "brk": "Nothing practical.",
+   "now": "No report affects Keccak-256 or SHA-256, and ethereum.org recommends Keccak-256 for the future. SHA-1 is the exception: ordinary computers can already make SHA-1 collisions (3 uses here).",
+   "do": "Where SHA-1 is used for security, build two inputs with the same fingerprint.",
+   "lim": "Most of these are names and lookup keys, not security checks. Where SHA-1 protects DNS data (DS type 1, NSEC3), a collision could matter today.",
+   "title": "ENS libraries and tooling: Hashes, including old SHA-1"
+  },
+  "A7-T9": {
+   "t": "A key format that only fits today's keys",
+   "code": "An archived copy of the mainnet public resolver includes the public-key record format.",
+   "q": "The record has room for one secp256k1 public key only, so a quantum-safe key cannot be published in it.",
+   "brk": "Keys published in this record could be broken: someone could work out the private key behind each one.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Work out the private key behind a published key and act as its holder wherever that key is used outside ENS.",
+   "lim": "The record only publishes a key. ENS itself checks nothing with it.",
+   "title": "ENS libraries and tooling: A key format that only fits today's keys"
+  },
+  "B1-T2": {
+   "t": "Roles and owners control names and settings",
+   "code": "ENSv2 registries give control through roles and owners. Role holders can update names, freeze them or nominate who names an account. Owners can replace the price contract and reserve names.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the private key of any account whose public key is visible, and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Use any role or ownership held by an exposed wallet: change or freeze names, reserve names, or change prices.",
+   "lim": "A wallet's public key becomes public once the wallet sends a transaction or a signed message (such as an off-chain vote or a token approval). Until then, only its address is public. The address is a hash of the key, and a quantum computer cannot work back from the hash to the key. If the controller is a contract, such as a multisig or the DAO timelock, the risk moves to the keys of the people who sign for it and to any delay it enforces. The findings do not say which controllers are wallets and which are contracts. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance).",
+   "title": "ENSv2 registries and registrars: Roles and owners control names and settings"
+  },
+  "B1-T8": {
+   "t": "Hashes",
+   "code": "ENSv2 registries and registrars use hash functions (mostly Keccak-256) for names, lookup keys, interface IDs and fingerprints.",
+   "q": "Barely. Grover's search, the quantum attack that looks for an input with a given hash, halves a hash's strength: Keccak-256 and SHA-256 go from 256 bits to about 128, which is still far out of reach.",
+   "brk": "Nothing practical.",
+   "now": "No report affects Keccak-256 or SHA-256, and ethereum.org recommends Keccak-256 for the future.",
+   "do": "Nothing practical.",
+   "lim": "Most of these are names and lookup keys, not security checks.",
+   "title": "ENSv2 registries and registrars: Hashes"
+  },
+  "B2-T2": {
+   "t": "Role holders write records, and an admin can replace the Universal Resolver",
+   "code": "ENSv2 resolvers let holders of specific roles change records. An admin address can replace the code behind the Universal Resolver, the contract apps use to look up names.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the private key of any account whose public key is visible, and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Change records where an exposed wallet holds a role. If the admin were exposed, replace the Universal Resolver so that apps get false answers for every name.",
+   "lim": "A wallet's public key becomes public once the wallet sends a transaction or a signed message (such as an off-chain vote or a token approval). Until then, only its address is public. The address is a hash of the key, and a quantum computer cannot work back from the hash to the key. If the controller is a contract, such as a multisig or the DAO timelock, the risk moves to the keys of the people who sign for it and to any delay it enforces. The findings do not say which controllers are wallets and which are contracts. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance).",
+   "title": "ENSv2 resolvers: Role holders write records, and an admin can replace the Universal Resolver"
+  },
+  "B2-T8": {
+   "t": "Hashes",
+   "code": "ENSv2 resolvers use hash functions (mostly Keccak-256) for names, lookup keys, interface IDs and fingerprints.",
+   "q": "Barely. Grover's search, the quantum attack that looks for an input with a given hash, halves a hash's strength: Keccak-256 and SHA-256 go from 256 bits to about 128, which is still far out of reach.",
+   "brk": "Nothing practical.",
+   "now": "No report affects Keccak-256 or SHA-256, and ethereum.org recommends Keccak-256 for the future.",
+   "do": "Nothing practical.",
+   "lim": "Most of these are names and lookup keys, not security checks. Some files here show a change because the same code also checks a caller or sends a wallet transaction. That exposure is not in the hash.",
+   "title": "ENSv2 resolvers: Hashes"
+  },
+  "B2-T9": {
+   "t": "A key format that only fits today's keys",
+   "code": "ENSv2 resolvers keep the public-key record format.",
+   "q": "The record has room for one secp256k1 public key only, so a quantum-safe key cannot be published in it.",
+   "brk": "Keys published in this record could be broken: someone could work out the private key behind each one.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Work out the private key behind a published key and act as its holder wherever that key is used outside ENS.",
+   "lim": "The record only publishes a key. ENS itself checks nothing with it.",
+   "title": "ENSv2 resolvers: A key format that only fits today's keys"
+  },
+  "B3-T1": {
+   "t": "Signed requests use today's wallet signatures",
+   "code": "The ENSv2 L2 primary-name registrar accepts name changes that others relay, if the address signed them. It checks secp256k1 signatures, or the account's own check for smart accounts.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the private key of any account whose public key is visible, and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Set the primary name of any exposed wallet on L2 chains.",
+   "lim": "Only wallets whose public key is visible can be affected. Smart accounts depend on their own check.",
+   "title": "ENSv2 primary names: Signed requests use today's wallet signatures"
+  },
+  "B3-T2": {
+   "t": "Each address, or a namer it approves, sets its own name",
+   "code": "Each address, or a namer it approves, sets its own primary name. Smart accounts (HCA) are matched to the owner their factory recorded.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the private key of any account whose public key is visible, and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Change primary names of exposed wallets or of accounts whose approved namer is exposed.",
+   "lim": "A wallet's public key becomes public once the wallet sends a transaction or a signed message (such as an off-chain vote or a token approval). Until then, only its address is public. The address is a hash of the key, and a quantum computer cannot work back from the hash to the key. If the controller is a contract, such as a multisig or the DAO timelock, the risk moves to the keys of the people who sign for it and to any delay it enforces. The findings do not say which controllers are wallets and which are contracts.",
+   "title": "ENSv2 primary names: Each address, or a namer it approves, sets its own name"
+  },
+  "B3-T3": {
+   "t": "The account that deployed the contract",
+   "code": "A deploy step for primary names sends from a deployer account.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out a deployer account's private key and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Only what a deployer account still controls.",
+   "lim": "The findings do not say whether any deployer account still holds a role. A check of the contracts on the blockchain would answer it.",
+   "title": "ENSv2 primary names: The account that deployed the contract"
+  },
+  "B3-T8": {
+   "t": "Hashes",
+   "code": "ENSv2 primary names use hash functions (mostly Keccak-256) for names, lookup keys, interface IDs and fingerprints.",
+   "q": "Barely. Grover's search, the quantum attack that looks for an input with a given hash, halves a hash's strength: Keccak-256 and SHA-256 go from 256 bits to about 128, which is still far out of reach.",
+   "brk": "Nothing practical against the hashes.",
+   "now": "No report affects Keccak-256 or SHA-256, and ethereum.org recommends Keccak-256 for the future.",
+   "do": "Nothing practical.",
+   "lim": "Most of these are names and lookup keys, not security checks.",
+   "title": "ENSv2 primary names: Hashes"
+  },
+  "B4-T0": {
+   "t": "The ENSv1 DNSSEC contract is wired in at deployment",
+   "code": "The ENSv2 DNS resolver points to the ENSv1 DNSSEC contract, fixed when it was deployed.",
+   "q": "The link itself is not. What it points to uses RSA and P-256; see \"DNSSEC algorithm contracts\" under DNS in ENS.",
+   "brk": "Nothing new beyond the ENSv1 checks.",
+   "now": "Same as the ENSv1 checks.",
+   "do": "Nothing new beyond the ENSv1 checks.",
+   "lim": "The same limits apply as for the ENSv1 DNSSEC checks. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance).",
+   "title": "ENSv2 DNS in ENS: The ENSv1 DNSSEC contract is wired in at deployment"
+  },
+  "B4-T1": {
+   "t": "It relies on the ENSv1 DNSSEC checks",
+   "code": "The ENSv2 DNS resolver trusts DNS records only after the ENSv1 DNSSEC contract checks them, so it inherits the same RSA and P-256 checks.",
+   "q": "RSA is safe only because no one can split a very large number into its two prime factors. A large enough quantum computer could do that quickly. P-256 is an elliptic-curve signature. A large enough quantum computer could work out the private key from the public key.",
+   "brk": "The same as for DNS in ENS: someone could forge DNS signatures.",
+   "now": "Same as the DNS in ENS cards: no reported break of RSA or P-256; the NSA does not approve P-256 for U.S. national security systems and sets 3,072 bits for RSA roots.",
+   "do": "Make ENSv2 return false records for some web names imported into ENS.",
+   "lim": "It shares the ENSv1 root keys; see \"DNSSECImpl root keys\" under DNS in ENS. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance).",
+   "title": "ENSv2 DNS in ENS: It relies on the ENSv1 DNSSEC checks"
+  },
+  "B4-T2": {
+   "t": "An owner sets the default resolver",
+   "code": "The temporary DNS registrar has an owner who can set its default resolver.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the private key of any account whose public key is visible, and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Point newly imported web names to a resolver that returns false records.",
+   "lim": "A wallet's public key becomes public once the wallet sends a transaction or a signed message (such as an off-chain vote or a token approval). Until then, only its address is public. The address is a hash of the key, and a quantum computer cannot work back from the hash to the key. If the controller is a contract, such as a multisig or the DAO timelock, the risk moves to the keys of the people who sign for it and to any delay it enforces. The findings do not say which controllers are wallets and which are contracts. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance).",
+   "title": "ENSv2 DNS in ENS: An owner sets the default resolver"
+  },
+  "B4-T8": {
+   "t": "Hashes",
+   "code": "ENSv2 DNS in ENS uses hash functions (mostly Keccak-256) for names, lookup keys, interface IDs and fingerprints.",
+   "q": "Barely. Grover's search, the quantum attack that looks for an input with a given hash, halves a hash's strength: Keccak-256 and SHA-256 go from 256 bits to about 128, which is still far out of reach.",
+   "brk": "Nothing practical.",
+   "now": "No report affects Keccak-256 or SHA-256, and ethereum.org recommends Keccak-256 for the future.",
+   "do": "Nothing practical.",
+   "lim": "Most of these are names and lookup keys, not security checks.",
+   "title": "ENSv2 DNS in ENS: Hashes"
+  },
+  "B4-T9": {
+   "t": "A key format that only fits today's keys",
+   "code": "The DNS text-record resolver reads a secp256k1 public key from DNS text into the public-key record format.",
+   "q": "The record has room for one secp256k1 public key only, so a quantum-safe key cannot be published in it.",
+   "brk": "Keys published in this record could be broken: someone could work out the private key behind each one.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Work out the private key behind a published key and act as its holder wherever that key is used outside ENS.",
+   "lim": "The record only publishes a key. ENS itself checks nothing with it.",
+   "title": "ENSv2 DNS in ENS: A key format that only fits today's keys"
+  },
+  "B5-T0": {
+   "t": "The validator module picks the signature type, which is secp256k1 today",
+   "code": "Nexus smart accounts accept actions through a validator module, which decides the signature type. In the setup ENS uses, that type is secp256k1.",
+   "q": "Nexus itself checks no signature. It hands each action to the validator module. In the setup ENS uses, that module checks secp256k1 signatures; see \"HCAOwnerAndSessionValidator and HCASignatureLib\". A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the private key of any account whose public key is visible, and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Act as the account through its validator.",
+   "lim": "The module design allows a different signature type later; the code does not set one. ENS can ship a post-quantum validator now. Each existing account moves to it only when its owner switches.",
+   "title": "ENSv2 accounts: The validator module picks the signature type, which is secp256k1 today"
+  },
+  "B5-T1": {
+   "t": "Owner and session-key signatures use today's signatures",
+   "code": "ENSv2 smart accounts (HCA) check signatures from their owner and from temporary session keys with secp256k1. The registration scripts sign token approvals.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the private key of any account whose public key is visible, and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Act as any HCA account whose owner or session key is exposed: move its names and funds, or approve spending.",
+   "lim": "Session keys are temporary, which narrows their window. The owner key is fixed when the account is created; see \"StandaloneHCAFactory\". ENS can ship a post-quantum validator now. Each existing account moves to it only when its owner switches.",
+   "title": "ENSv2 accounts: Owner and session-key signatures use today's signatures"
+  },
+  "B5-T2": {
+   "t": "The account, its modules and its owner control it",
+   "code": "Each smart account is controlled by itself, its modules and its owner. Signed approvals tie each change to one account and one chain.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the private key of any account whose public key is visible, and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Change the account where an exposed key holds control.",
+   "lim": "A wallet's public key becomes public once the wallet sends a transaction or a signed message (such as an off-chain vote or a token approval). Until then, only its address is public. The address is a hash of the key, and a quantum computer cannot work back from the hash to the key. If the controller is a contract, such as a multisig or the DAO timelock, the risk moves to the keys of the people who sign for it and to any delay it enforces. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance). ENS can ship a post-quantum validator now. Each existing account moves to it only when its owner switches.",
+   "title": "ENSv2 accounts: The account, its modules and its owner control it"
+  },
+  "B5-T3": {
+   "t": "Relayer and owner keys in the registration script",
+   "code": "The live registration script sends from local relayer and owner keys.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the relayer or owner keys and send transactions as them.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Send registrations or move funds as those accounts.",
+   "lim": "The findings do not say what else these keys control.",
+   "title": "ENSv2 accounts: Relayer and owner keys in the registration script"
+  },
+  "B5-T6": {
+   "t": "Each account's owner is fixed when it is created",
+   "code": "Each standalone HCA account records one owner address when it is created and checks signatures against it. The default checking module cannot be changed.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the owner's private key and sign as the owner.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Take full control of the account, its names and its funds.",
+   "lim": "An owner's public key only appears after the owner signs. The findings do not say whether the owner can be replaced in other ways. The change is counted on the card \"HCAOwnerAndSessionValidator and HCASignatureLib\", where the owner's signature is checked.",
+   "title": "ENSv2 accounts: Each account's owner is fixed when it is created"
+  },
+  "B5-T7": {
+   "t": "Service API keys in the registration script",
+   "code": "The registration script uses API keys for the Circle and Rhinestone services.",
+   "q": "It is not, directly. This is a shared secret, like a password, not a key pair or a signature.",
+   "brk": "Nothing changes for the secret itself.",
+   "now": "Anyone who sees the secret can use it today. A secret sent over a connection without quantum-safe setup could be recorded now and decrypted later.",
+   "do": "Use those services under the configured accounts.",
+   "lim": "This is a security-hygiene item, not a quantum one.",
+   "title": "ENSv2 accounts: Service API keys in the registration script"
+  },
+  "B5-T8": {
+   "t": "Hashes",
+   "code": "ENSv2 accounts use hash functions (mostly Keccak-256) for names, lookup keys, interface IDs and fingerprints.",
+   "q": "Barely. Grover's search, the quantum attack that looks for an input with a given hash, halves a hash's strength: Keccak-256 and SHA-256 go from 256 bits to about 128, which is still far out of reach.",
+   "brk": "Nothing practical.",
+   "now": "No report affects Keccak-256 or SHA-256, and ethereum.org recommends Keccak-256 for the future.",
+   "do": "Nothing practical.",
+   "lim": "Most of these are names and lookup keys, not security checks. One file here shows a change because the same code also checks a caller. That exposure is not in the hash.",
+   "title": "ENSv2 accounts: Hashes"
+  },
+  "B6-T1": {
+   "t": "Migration helpers sign handoff transactions",
+   "code": "Migration helpers sign owner and handover transactions with secp256k1. A local test stand-in for the P-256 check verifies nothing.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out a deployer account's private key and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Only what a deployer account still controls.",
+   "lim": "The findings do not say whether any deployer account still holds a role. A check of the contracts on the blockchain would answer it.",
+   "title": "ENSv2 migration and deployment: Migration helpers sign handoff transactions"
+  },
+  "B6-T3": {
+   "t": "About 140 deploy and migration steps run from deployer and admin keys",
+   "code": "About 140 scripts and steps for the v1-to-v2 migration and the ENSv2 setup run from deployer and admin accounts. Some test paths use public test keys.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out a deployer account's private key and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Only what a deployer or admin account still controls.",
+   "lim": "The findings do not say whether any deployer account still holds a role. A check of the contracts on the blockchain would answer it. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance).",
+   "title": "ENSv2 migration and deployment: About 160 deploy and migration steps run from deployer and admin keys"
+  },
+  "B6-T5": {
+   "t": "A test compares blockchain state fingerprints",
+   "code": "A migration test compares two state fingerprints (state roots) to decide whether to reset a test chain.",
+   "q": "It is not. This code uses no cryptography that a quantum computer weakens.",
+   "brk": "Nothing.",
+   "now": "None.",
+   "do": "Nothing.",
+   "lim": "This comparison runs only in a test, not in deployed code.",
+   "title": "ENSv2 migration and deployment: A test compares blockchain state fingerprints"
+  },
+  "B6-T6": {
+   "t": "The release-signing key for coverage uploads isn't pinned",
+   "code": "The coverage upload script downloads a release-signing key (OpenPGP) from a fixed web address but does not check its fingerprint, type or size.",
+   "q": "Importing the key is not exposed itself. The script uses the key in the signature check of the coverage tool; see \"setupDevnet, migration utils.ts and uploadCoverage.ts\". The key type is not set, so it may be RSA or elliptic-curve, both of which a quantum computer could break.",
+   "brk": "Someone could forge a signature for that key.",
+   "now": "Anyone who can change what that web address serves could swap the key today.",
+   "do": "Make the script trust a changed coverage tool.",
+   "lim": "This affects the CI job, not the deployed contracts.",
+   "title": "ENSv2 migration and deployment: The release-signing key for coverage uploads isn't pinned"
+  },
+  "B6-T7": {
+   "t": "API keys and tokens in scripts",
+   "code": "Migration and tooling scripts use API keys and tokens for The Graph, Etherscan and Codecov.",
+   "q": "It is not, directly. This is a shared secret, like a password, not a key pair or a signature.",
+   "brk": "Nothing changes for the secret itself.",
+   "now": "Anyone who sees the secret can use it today. A secret sent over a connection without quantum-safe setup could be recorded now and decrypted later.",
+   "do": "Use those services under the configured accounts.",
+   "lim": "This is mostly a security-hygiene item, not a quantum one.",
+   "title": "ENSv2 migration and deployment: API keys and tokens in scripts"
+  },
+  "B6-T8": {
+   "t": "Hashes",
+   "code": "ENSv2 migration and deployment use hash functions (mostly Keccak-256) for names, lookup keys, interface IDs and fingerprints.",
+   "q": "Barely. Grover's search, the quantum attack that looks for an input with a given hash, halves a hash's strength: Keccak-256 and SHA-256 go from 256 bits to about 128, which is still far out of reach.",
+   "brk": "Nothing practical.",
+   "now": "No report affects Keccak-256 or SHA-256, and ethereum.org recommends Keccak-256 for the future.",
+   "do": "Nothing practical.",
+   "lim": "Some of these are names and lookup keys, not security checks. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance). Some files here show a change because the same code also uses a deployer or owner key. That exposure is not in the hash.",
+   "title": "ENSv2 migration and deployment: Hashes"
+  },
+  "B7-T1": {
+   "t": "Copied signature code uses today's signatures",
+   "code": "Copies of Solady and OpenZeppelin inside ENSv2 supply secp256k1 signature recovery and typed-data hashing (EIP-712).",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the private key of any account whose public key is visible, and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Wherever ENSv2 uses this code, forge a signature from any exposed wallet.",
+   "lim": "This is library code; the risk depends on where ENSv2 calls it (see \"HCAOwnerAndSessionValidator and HCASignatureLib\" and \"L2ReverseRegistrar._validateSignature\").",
+   "title": "ENSv2 code copied in from other projects: Copied signature code uses today's signatures"
+  },
+  "B7-T2": {
+   "t": "Copied helpers use the caller's address",
+   "code": "Copied helpers use the caller's address: one to work out new contract addresses, and one has a single owner.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the private key of any account whose public key is visible, and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Act as the owner of the copied gateway-provider contract, if that owner is an exposed wallet.",
+   "lim": "A wallet's public key becomes public once the wallet sends a transaction or a signed message (such as an off-chain vote or a token approval). Until then, only its address is public. The address is a hash of the key, and a quantum computer cannot work back from the hash to the key. If the controller is a contract, such as a multisig or the DAO timelock, the risk moves to the keys of the people who sign for it and to any delay it enforces. The findings do not say which controllers are wallets and which are contracts. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance).",
+   "title": "ENSv2 code copied in from other projects: Copied helpers use the caller's address"
+  },
+  "B7-T3": {
+   "t": "The copied packages carry their own deploy scripts",
+   "code": "The copied packages include their own deploy scripts. They use Keccak-256 to work out where a contract will be deployed.",
+   "q": "Barely. Grover's search, the quantum attack that looks for an input with a given hash, halves a hash's strength: Keccak-256 and SHA-256 go from 256 bits to about 128, which is still far out of reach.",
+   "brk": "Nothing practical against the hashes.",
+   "now": "No report affects Keccak-256 or SHA-256, and ethereum.org recommends Keccak-256 for the future.",
+   "do": "Nothing practical against the hashes.",
+   "lim": "The findings show no keys or signatures in these scripts.",
+   "title": "ENSv2 code copied in from other projects: The copied packages carry their own deploy scripts"
+  },
+  "B7-T8": {
+   "t": "Hashes",
+   "code": "ENSv2 code copied in from other projects uses hash functions (mostly Keccak-256) for names, lookup keys, interface IDs and fingerprints.",
+   "q": "Barely. Grover's search, the quantum attack that looks for an input with a given hash, halves a hash's strength: Keccak-256 and SHA-256 go from 256 bits to about 128, which is still far out of reach.",
+   "brk": "Nothing practical.",
+   "now": "No report affects Keccak-256 or SHA-256, and ethereum.org recommends Keccak-256 for the future.",
+   "do": "Nothing practical.",
+   "lim": "These hashes are not the weak point.",
+   "title": "ENSv2 code copied in from other projects: Hashes"
+  },
+  "B7-T9": {
+   "t": "A key format that only fits today's keys",
+   "code": "The copied public-key resolver keeps the public-key record format.",
+   "q": "The record has room for one secp256k1 public key only, so a quantum-safe key cannot be published in it.",
+   "brk": "Keys published in this record could be broken: someone could work out the private key behind each one.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Work out the private key behind a published key and act as its holder wherever that key is used outside ENS.",
+   "lim": "The record only publishes a key. ENS itself checks nothing with it.",
+   "title": "ENSv2 code copied in from other projects: A key format that only fits today's keys"
+  },
+  "B8-T1": {
+   "t": "A copy of the DNSSEC signature checks",
+   "code": "ENSv2 keeps a copy of the DNSSEC check code. It accepts RSA with SHA-1 (types 5 and 7), RSA with SHA-256 (type 8) and P-256 (type 13).",
+   "q": "RSA is safe only because no one can split a very large number into its two prime factors. A large enough quantum computer could do that quickly. P-256 is an elliptic-curve signature. A large enough quantum computer could work out the private key from the public key.",
+   "brk": "Someone could forge DNS signatures.",
+   "now": "No reported break of RSA or P-256; the NSA does not approve P-256 for U.S. national security systems. SHA-1 collisions are already practical on ordinary computers.",
+   "do": "Same as \"DNSSEC algorithm contracts\" under DNS in ENS.",
+   "lim": "The same limits apply as for the ENSv1 DNSSEC signature checks. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance).",
+   "title": "ENSv2 other shared code: A copy of the DNSSEC signature checks"
+  },
+  "B8-T2": {
+   "t": "Roles and owners control shared contracts",
+   "code": "Shared ENSv2 access-control code gives authority through roles and owners.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the private key of any account whose public key is visible, and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Use any role held by an exposed wallet.",
+   "lim": "A wallet's public key becomes public once the wallet sends a transaction or a signed message (such as an off-chain vote or a token approval). Until then, only its address is public. The address is a hash of the key, and a quantum computer cannot work back from the hash to the key. If the controller is a contract, such as a multisig or the DAO timelock, the risk moves to the keys of the people who sign for it and to any delay it enforces. The findings do not say which controllers are wallets and which are contracts. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance).",
+   "title": "ENSv2 other shared code: Roles and owners control shared contracts"
+  },
+  "B8-T3": {
+   "t": "Deployer accounts set in a config file",
+   "code": "An ENSv2 configuration file sets the deployer accounts that send deployments and setup transactions.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out a deployer account's private key and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Only what a deployer account still controls.",
+   "lim": "The findings do not say whether any deployer account still holds a role. A check of the contracts on the blockchain would answer it. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance).",
+   "title": "ENSv2 other shared code: Deployer accounts set in config files"
+  },
+  "B8-T6": {
+   "t": "A copy of the DNSSEC root keys",
+   "code": "ENSv2's copy of the DNSSEC contract stores digests of the DNS root keys as raw bytes. Its owner can replace them.",
+   "q": "RSA is safe only because no one can split a very large number into its two prime factors. A large enough quantum computer could do that quickly.",
+   "brk": "Same as \"DNSSECImpl root keys\" under DNS in ENS.",
+   "now": "No reported break of RSA; the NSA sets 3,072 bits for root keys.",
+   "do": "Same as \"DNSSECImpl root keys\" under DNS in ENS.",
+   "lim": "The same limits apply as for the ENSv1 DNSSEC root keys.",
+   "title": "ENSv2 other shared code: A copy of the DNSSEC root keys"
+  },
+  "B8-T8": {
+   "t": "Hashes",
+   "code": "ENSv2 other shared code uses hash functions (mostly Keccak-256) for names, lookup keys, interface IDs and fingerprints.",
+   "q": "Barely. Grover's search, the quantum attack that looks for an input with a given hash, halves a hash's strength: Keccak-256 and SHA-256 go from 256 bits to about 128, which is still far out of reach.",
+   "brk": "Nothing practical.",
+   "now": "No report affects Keccak-256 or SHA-256, and ethereum.org recommends Keccak-256 for the future.",
+   "do": "Nothing practical.",
+   "lim": "Most of these are names and lookup keys, not security checks. Some files here show a change because the same code also checks a caller or sends a wallet transaction. That exposure is not in the hash.",
+   "title": "ENSv2 other shared code: Hashes"
+  },
+  "C1-T1": {
+   "t": "Each answer is signed with today's wallet signatures",
+   "code": "Some ENS names keep their records outside the blockchain. A gateway server answers lookups and signs each answer with a secp256k1 key, and the resolver contract checks that signature (or a smart-account check).",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out a gateway's signing key and sign false answers.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Make ENS return false records, such as a different wallet address, for every name served by that gateway.",
+   "lim": "A gateway's public key is visible once it has signed any answer, so the key is exposed by design.",
+   "title": "Signed gateways: Each answer is signed with today's wallet signatures"
+  },
+  "C1-T2": {
+   "t": "Name owners and contract owners control the resolvers",
+   "code": "Gateway resolver contracts give control to the name owner, the Name Wrapper token owner or a contract owner. Deploy scripts send from an operator key.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the private key of any account whose public key is visible, and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Change the gateway settings of names or contracts controlled by exposed wallets.",
+   "lim": "A wallet's public key becomes public once the wallet sends a transaction or a signed message (such as an off-chain vote or a token approval). Until then, only its address is public. The address is a hash of the key, and a quantum computer cannot work back from the hash to the key. If the controller is a contract, such as a multisig or the DAO timelock, the risk moves to the keys of the people who sign for it and to any delay it enforces. The findings do not say which controllers are wallets and which are contracts.",
+   "title": "Signed gateways: Name owners and contract owners control the resolvers"
+  },
+  "C1-T3": {
+   "t": "The accounts that deployed the contracts",
+   "code": "Deploy scripts (Forge) sign deployment transactions.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out a deployer account's private key and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Only what a deployer account still controls.",
+   "lim": "The findings do not say whether any deployer account still holds a role. A check of the contracts on the blockchain would answer it.",
+   "title": "Signed gateways: The accounts that deployed the contracts"
+  },
+  "C1-T6": {
+   "t": "Each resolver accepts only the signers it stores",
+   "code": "Each signed-gateway resolver accepts answers only from signer addresses it stores: a list, or one named address.",
+   "q": "The stored list is not exposed itself. Each listed signer signs answers with secp256k1, and the resolver checks that signature; see \"OffchainResolver, SignatureVerifier and gateway server.ts\". A large enough quantum computer could work out a signer's private key from its public key.",
+   "brk": "Someone could work out a listed signer's key; a forged answer from that signer would be accepted.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Make ENS return false records for every name using that resolver.",
+   "lim": "OffchainResolver sets its signer list only when it is deployed, and no function changes it. The durin L1Resolver stores one signer, and its owner can replace it.",
+   "title": "Signed gateways: Each resolver accepts only the signers it stores"
+  },
+  "C1-T7": {
+   "t": "API keys and tokens in scripts and automated workflows",
+   "code": "Gateway scripts and automated workflows use block-explorer API keys, an RPC key and the GitHub workflow token.",
+   "q": "It is not, directly. This is a shared secret, like a password, not a key pair or a signature.",
+   "brk": "Nothing changes for the secret itself.",
+   "now": "Anyone who sees the secret can use it today. A secret sent over a connection without quantum-safe setup could be recorded now and decrypted later.",
+   "do": "Use those services under the configured accounts.",
+   "lim": "This is a security-hygiene item, not a quantum one.",
+   "title": "Signed gateways: API keys and tokens in scripts and automated workflows"
+  },
+  "C1-T8": {
+   "t": "Hashes",
+   "code": "Signed gateways use hash functions (mostly Keccak-256) for names, lookup keys, interface IDs and fingerprints.",
+   "q": "Barely. Grover's search, the quantum attack that looks for an input with a given hash, halves a hash's strength: Keccak-256 and SHA-256 go from 256 bits to about 128, which is still far out of reach.",
+   "brk": "Nothing practical.",
+   "now": "No report affects Keccak-256 or SHA-256, and ethereum.org recommends Keccak-256 for the future.",
+   "do": "Nothing practical.",
+   "lim": "Most of these are names and lookup keys, not security checks. Some files here show a change because the same code also checks a caller or holds or derives a signing key. That exposure is not in the hash.",
+   "title": "Signed gateways: Hashes"
+  },
+  "C2-T1": {
+   "t": "\"Trusted\" checkers accept a signed answer with no proof",
+   "code": "Some checkers skip proofs and accept L2 state signed by one configured secp256k1 signer. Their owner can change the signers and gateway addresses.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the signer's key and sign any L2 state.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Make ENS accept false records for every name using that checker.",
+   "lim": "The signer's public key is visible once it has signed. The findings do not say which names use these checkers.",
+   "title": "Proof gateways: \"Trusted\" checkers accept a signed answer with no proof"
+  },
+  "C2-T2": {
+   "t": "An owner can replace the gateway addresses",
+   "code": "Proof checkers have an owner who can replace gateway addresses. The Polygon checker trusts a log from one configured contract.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the private key of any account whose public key is visible, and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Point a checker to a gateway the attacker runs; most checkers would still check proofs, so this mainly blocks answers.",
+   "lim": "A wallet's public key becomes public once the wallet sends a transaction or a signed message (such as an off-chain vote or a token approval). Until then, only its address is public. The address is a hash of the key, and a quantum computer cannot work back from the hash to the key. If the controller is a contract, such as a multisig or the DAO timelock, the risk moves to the keys of the people who sign for it and to any delay it enforces.",
+   "title": "Proof gateways: An owner can replace the gateway addresses"
+  },
+  "C2-T3": {
+   "t": "The accounts that deployed the contracts",
+   "code": "Proof-gateway deploy scripts send from deployer accounts. One server signs L2 state roots with a secp256k1 key.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out a deployer account's private key and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Only what a deployer account or the state-root signing key controls.",
+   "lim": "The findings do not say whether any deployer account still holds a role. A check of the contracts on the blockchain would answer it.",
+   "title": "Proof gateways: The accounts that deployed the contracts"
+  },
+  "C2-T4": {
+   "t": "Some L2 answers rely on blob data checked with pairing math",
+   "code": "For Scroll and Linea, the gateway links L2 data to the blobs those chains publish on Ethereum, by hashing their KZG commitments. The KZG check itself happens on Ethereum.",
+   "q": "KZG uses pairing math on the BLS12-381 curve. Pairing math rests on the same kind of problem a quantum computer can solve.",
+   "brk": "Someone could make false blob data pass the KZG check.",
+   "now": "No source reports BLS12-381 broken. The NSA lists pairing-based cryptography among the algorithms it does not approve for U.S. national security systems, and the Ethereum Foundation now calls a different pairing curve, BN254, insecure even against ordinary computers.",
+   "do": "Feed false L2 data, and so false records, to ENS.",
+   "lim": "The KZG check is Ethereum's own, so this exposure is shared with Ethereum itself.",
+   "title": "Proof gateways: Some L2 answers rely on blob data checked with pairing math"
+  },
+  "C2-T5": {
+   "t": "L2 proofs rest on hashes",
+   "code": "Proof gateways prove each answer from L2 chain data with Merkle proofs: Merkle-Patricia tries hashed with Keccak-256 (OP, Arbitrum, Scroll), and sparse Merkle trees hashed with MiMC or Poseidon2 (Linea) or BLAKE2s (zkSync).",
+   "q": "Barely. These proofs rest only on hash functions, and a quantum computer only halves a hash's strength.",
+   "brk": "Nothing practical against the hashes.",
+   "now": "No report affects Keccak-256 or SHA-256, and ethereum.org recommends Keccak-256 for the future.",
+   "do": "Nothing practical against the hashes.",
+   "lim": "A proof is only as good as the L2 state root it starts from; see \"OPVerifier and LineaVerifier\" and \"Linea, Scroll and zkSync L1 verifier contracts\".",
+   "title": "Proof gateways: L2 proofs rest on hashes"
+  },
+  "C2-T6": {
+   "t": "Each checker trusts one L2 chain's rollup contract on L1, fixed at deployment",
+   "code": "Each proof checker reads the L2 state root from one rollup contract on Ethereum (OP, Arbitrum, Linea or Scroll), fixed when the checker was deployed.",
+   "q": "The link itself is not. What the rollup contract accepts depends on that chain's own proofs and keys.",
+   "brk": "Whatever breaks in the rollup's own proof system passes through to ENS.",
+   "now": "See the BN254 card: two of these chains (Linea and Scroll) check their proofs with BN254.",
+   "do": "If a rollup accepted a false state root, make ENS accept false records for names on that chain.",
+   "lim": "ENS does not control these rollups. Their own safeguards (delays, challenge periods) apply, except where a checker accepts roots that are not yet final.",
+   "title": "Proof gateways: Each checker trusts one L2 chain's rollup contract on L1, fixed at deployment"
+  },
+  "C2-T7": {
+   "t": "RPC and API keys in config files",
+   "code": "Gateway servers and scripts use RPC keys (Alchemy, dRPC) and explorer API keys.",
+   "q": "It is not, directly. This is a shared secret, like a password, not a key pair or a signature.",
+   "brk": "Nothing changes for the secret itself.",
+   "now": "Anyone who sees the secret can use it today. A secret sent over a connection without quantum-safe setup could be recorded now and decrypted later.",
+   "do": "Use those services under the configured accounts.",
+   "lim": "This is a security-hygiene item, not a quantum one.",
+   "title": "Proof gateways: RPC and API keys in config files"
+  },
+  "C2-T8": {
+   "t": "Hashes",
+   "code": "Proof gateways use hash functions (mostly Keccak-256) for names, lookup keys, interface IDs and fingerprints.",
+   "q": "Barely. Grover's search, the quantum attack that looks for an input with a given hash, halves a hash's strength: Keccak-256 and SHA-256 go from 256 bits to about 128, which is still far out of reach.",
+   "brk": "Nothing practical against the hashes.",
+   "now": "No report affects Keccak-256 or SHA-256, and ethereum.org recommends Keccak-256 for the future.",
+   "do": "Nothing practical against the hashes.",
+   "lim": "These hashes are not the weak point. Some files here show a change because the same code also checks a caller or sends a wallet transaction. That exposure is not in the hash.",
+   "title": "Proof gateways: Hashes"
+  },
+  "D1-T0": {
+   "t": "The package manager is pinned by its hash",
+   "code": "The governance repository pins the pnpm package manager by its SHA-512 fingerprint.",
+   "q": "Barely. Grover's search, the quantum attack that looks for an input with a given hash, halves a hash's strength: the SHA-512 pin goes from 512 bits to about 256, which is still far out of reach.",
+   "brk": "Nothing practical.",
+   "now": "No report affects Keccak-256 or SHA-256, and ethereum.org recommends Keccak-256 for the future.",
+   "do": "Nothing practical.",
+   "lim": "SHA-512 keeps about 256 bits of strength against a quantum computer, far out of reach.",
+   "title": "DAO governance: The package manager is pinned by its hash"
+  },
+  "D1-T1": {
+   "t": "Votes, delegations and token approvals can be signed",
+   "code": "The ENS token and the governor accept votes, delegations and token approvals sent as signed messages, checked with secp256k1.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the private key of any account whose public key is visible, and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Vote, delegate or approve spending on behalf of any exposed token holder.",
+   "lim": "A wallet's public key becomes public once the wallet sends a transaction or a signed message (such as an off-chain vote or a token approval). Until then, only its address is public. The address is a hash of the key, and a quantum computer cannot work back from the hash to the key. If the controller is a contract, such as a multisig or the DAO timelock, the risk moves to the keys of the people who sign for it and to any delay it enforces. The findings do not say which controllers are wallets and which are contracts.",
+   "title": "DAO governance: Votes, delegations and token approvals can be signed"
+  },
+  "D1-T2": {
+   "t": "Delegates, the timelock and owners control governance",
+   "code": "Governance power comes from the calling account: delegates vote with their voting weight, the timelock (the delay contract) carries out passed proposals, and single owners run the token stream and the multi-delegate contract.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the private key of any account whose public key is visible, and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Vote with the weight of exposed delegates (see ENSToken and ENSGovernor). With enough of that weight, pass a proposal; the timelock would then carry it out after its delay.",
+   "lim": "Votes and the timelock delay are public, so a takeover would be visible before it took effect. Delegates' public keys become public once they send a transaction or a signed message, such as an off-chain vote.",
+   "title": "DAO governance: Delegates, the timelock and owners control governance"
+  },
+  "D1-T3": {
+   "t": "The accounts that deployed the governance contracts",
+   "code": "Deploy scripts created the timelock, the token, the governor and helper contracts from a deployer account.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out a deployer account's private key and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Only what a deployer account still controls.",
+   "lim": "The findings do not say whether any deployer account still holds a role. A check of the contracts on the blockchain would answer it.",
+   "title": "DAO governance: The accounts that deployed the governance contracts"
+  },
+  "D1-T5": {
+   "t": "The airdrop proves claims with a hash tree",
+   "code": "The token airdrop proves each claim with a Merkle tree hashed with Keccak-256 over the address and amount.",
+   "q": "Barely. These proofs rest only on hash functions, and a quantum computer only halves a hash's strength.",
+   "brk": "Nothing practical.",
+   "now": "No report affects Keccak-256 or SHA-256, and ethereum.org recommends Keccak-256 for the future.",
+   "do": "Nothing practical.",
+   "lim": "The airdrop is historical.",
+   "title": "DAO governance: The airdrop proves claims with a hash tree"
+  },
+  "D1-T8": {
+   "t": "Hashes",
+   "code": "DAO governance uses hash functions (mostly Keccak-256) for names, lookup keys, interface IDs and fingerprints.",
+   "q": "Barely. Grover's search, the quantum attack that looks for an input with a given hash, halves a hash's strength: Keccak-256 and SHA-256 go from 256 bits to about 128, which is still far out of reach.",
+   "brk": "Nothing practical against the hashes.",
+   "now": "No report affects Keccak-256 or SHA-256, and ethereum.org recommends Keccak-256 for the future.",
+   "do": "Nothing practical against the hashes.",
+   "lim": "Most of these are names and lookup keys, not security checks. Some files here show a change because the same code also checks a caller or sends a wallet transaction. That exposure is not in the hash.",
+   "title": "DAO governance: Hashes"
+  },
+  "E1-T0": {
+   "t": "Key types, encryption and random secrets",
+   "code": "Ed25519 and Ed448 in the DNSSEC debugging tool, AES-GCM encryption inside sessions, encryption of push messages, and random secrets for registration.",
+   "q": "This code is not exposed itself. The Ed25519 and Ed448 code only names the key type. AES-GCM is symmetric encryption and is only weakened slightly. The registration secrets are random values. The code relies on two exposed parts: the debugging tool's signature check, and the P-256 key exchange for push messages; see \"registration.machine.ts, crypto.ts and registration.hca.actors.ts\". That check accepts Ed25519 and Ed448, which are elliptic-curve signatures a quantum computer could break.",
+   "brk": "Someone could forge Ed25519 or Ed448 results in the debugging tool, or break the P-256 key exchange behind recorded push messages.",
+   "now": "No reported break. The NSA lists EdDSA (which includes Ed25519) among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Show false results in the debugging tool, or read recorded push notifications.",
+   "lim": "The debugging tool only displays results. It does not change what ENS accepts onchain.",
+   "title": "ENS apps: Key types, encryption and random secrets"
+  },
+  "E1-T1": {
+   "t": "The apps make and check signatures",
+   "code": "The apps make and check signatures: wallet sign-in (SIWE), signing for smart accounts and session keys, and DNSSEC checks in a debugging tool.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the private key of any account whose public key is visible, and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Sign in to the apps as an exposed wallet, or sign actions for its smart account.",
+   "lim": "The DNSSEC debugging tool only shows results; it does not change anything on the blockchain. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance).",
+   "title": "ENS apps: The apps make and check signatures"
+  },
+  "E1-T2": {
+   "t": "Users act through their connected wallet",
+   "code": "The ENS apps send transactions from the user's connected wallet. They show or hide actions by comparing the user's address with the name's owner, registrant or role holder.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the private key of any account whose public key is visible, and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "This comes from the user's wallet, not the app: an exposed wallet can lose its names however the app behaves.",
+   "lim": "Most of the app only reflects what the contracts allow. The real control is on the blockchain (see \"ENSRegistry and Root\" and \"PublicResolver and OwnedResolver\").",
+   "title": "ENS apps: Users act through their connected wallet"
+  },
+  "E1-T3": {
+   "t": "The NFT renderer trusts messages by which website they come from",
+   "code": "The commemorative NFT renderer accepts messages and frames by their website origin, not by a signature.",
+   "q": "It is not. This code uses no cryptography that a quantum computer weakens.",
+   "brk": "Nothing.",
+   "now": "A bug in the origin check would be a web-security issue.",
+   "do": "Interfere with NFT image export.",
+   "lim": "The check uses no key pair or signature, so a quantum computer has nothing to attack.",
+   "title": "ENS apps: The NFT renderer trusts messages by which website they come from"
+  },
+  "E1-T6": {
+   "t": "The DNSSEC debugging tool ships its own copy of the root keys",
+   "code": "The browser DNSSEC debugging tool bundles digests of the DNS root keys (RSA with SHA-256). Push notifications are tied to one P-256 server key.",
+   "q": "RSA is safe only because no one can split a very large number into its two prime factors. A large enough quantum computer could do that quickly. P-256 is an elliptic-curve signature. A large enough quantum computer could work out the private key from the public key.",
+   "brk": "Someone could forge results in the debugging tool, or send push notifications as the server.",
+   "now": "No reported break of RSA or P-256; the NSA does not approve P-256 for U.S. national security systems.",
+   "do": "Show a false DNSSEC result in the tool, or send fake notifications.",
+   "lim": "The tool only shows results. Notifications change nothing on the blockchain.",
+   "title": "ENS apps: The DNSSEC debugging tool ships its own copy of the root keys"
+  },
+  "E1-T7": {
+   "t": "Login sessions and service keys are shared secrets",
+   "code": "The apps and their servers hold shared secrets: login sessions (HS256 tokens) issued after wallet sign-in, and API keys for The Graph, SendGrid, Rhinestone, Crowdin and others.",
+   "q": "It is not, for most of these. Most are shared secrets, like passwords, not key pairs or signatures.",
+   "brk": "Nothing changes for the secret itself.",
+   "now": "Anyone who sees the secret can use it today. A secret sent over a connection without quantum-safe setup could be recorded now and decrypted later.",
+   "do": "Use a stolen session as that user, or use a service under the app's account.",
+   "lim": "This is mostly a security-hygiene item, not a quantum one.",
+   "title": "ENS apps: Login sessions and service keys are shared secrets"
+  },
+  "E1-T8": {
+   "t": "Hashes, including old SHA-1",
+   "code": "ENS apps use hash functions (mostly Keccak-256) for names, lookup keys, interface IDs and fingerprints, and SHA-1 in the DNSSEC debugging tool and the WebSocket handshake.",
+   "q": "Barely. Grover's search, the quantum attack that looks for an input with a given hash, halves a hash's strength: Keccak-256 and SHA-256 go from 256 bits to about 128, which is still far out of reach.",
+   "brk": "Nothing practical against the hashes.",
+   "now": "No report affects Keccak-256 or SHA-256, and ethereum.org recommends Keccak-256 for the future. SHA-1 is the exception: ordinary computers can already make SHA-1 collisions (6 uses here).",
+   "do": "Where SHA-1 is used for security, build two inputs with the same fingerprint.",
+   "lim": "Most of these are names and lookup keys, not security checks. Where the debugging tool checks DNS key fingerprints with SHA-1 (DS type 1), a collision could matter today; the tool only displays results. Some files here show a change because the same code also checks a caller or sends a wallet transaction. That exposure is not in the hash.",
+   "title": "ENS apps: Hashes, including old SHA-1"
+  },
+  "E1-T9": {
+   "t": "A key format that only fits today's keys",
+   "code": "The apps read and copy the public-key record when they move a name to a new resolver.",
+   "q": "The record has room for one secp256k1 public key only, so a quantum-safe key cannot be published in it.",
+   "brk": "Keys published in this record could be broken: someone could work out the private key behind each one.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Work out the private key behind a published key and act as its holder wherever that key is used outside ENS.",
+   "lim": "The record only publishes a key. ENS itself checks nothing with it. The change is counted on the card \"PubkeyResolver profile (EIP-619)\", where the record is defined.",
+   "title": "ENS apps: A key format that only fits today's keys"
+  },
+  "E2-T1": {
+   "t": "go-ens signs transactions with today's wallet signatures",
+   "code": "go-ens signs and checks transactions with secp256k1. One library package is published with signed build records (Sigstore).",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the private key of any account whose public key is visible, and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Sign transactions as an exposed wallet.",
+   "lim": "The build records use short-lived signing keys, which narrows that window.",
+   "title": "ENS app libraries: go-ens signs transactions with today's wallet signatures"
+  },
+  "E2-T2": {
+   "t": "The libraries check the sender before building a transaction",
+   "code": "The libraries compare the sending account with the registrant or controller before they build a transaction.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the private key of any account whose public key is visible, and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "This comes from the user's wallet, not the library.",
+   "lim": "The real control is on the blockchain.",
+   "title": "ENS app libraries: The libraries check the sender before building a transaction"
+  },
+  "E2-T8": {
+   "t": "Hashes, including old SHA-1",
+   "code": "ENS app libraries use hash functions (mostly Keccak-256) for names, lookup keys and interface IDs, and ensjs uses SHA-1 when it checks DNS import proofs (DS type 1).",
+   "q": "Barely. Grover's search, the quantum attack that looks for an input with a given hash, halves a hash's strength: Keccak-256 and SHA-256 go from 256 bits to about 128, which is still far out of reach.",
+   "brk": "Nothing practical.",
+   "now": "No report affects Keccak-256 or SHA-256, and ethereum.org recommends Keccak-256 for the future. SHA-1 is the exception: ordinary computers can already make SHA-1 collisions (1 uses here).",
+   "do": "Where SHA-1 is used for security, build two inputs with the same fingerprint.",
+   "lim": "Most of these are names and lookup keys, not security checks. Where SHA-1 checks a DNS key fingerprint for an import, a collision could matter today. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance). Some files here show a change because the same code also checks a caller or sends a wallet transaction. That exposure is not in the hash.",
+   "title": "ENS app libraries: Hashes, including old SHA-1"
+  },
+  "E2-T9": {
+   "t": "A key format that only fits today's keys",
+   "code": "go-ens reads and writes the public-key record format (EIP-619 and ENSIP-5).",
+   "q": "The record has room for one secp256k1 public key only, so a quantum-safe key cannot be published in it.",
+   "brk": "Keys published in this record could be broken: someone could work out the private key behind each one.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Work out the private key behind a published key and act as its holder wherever that key is used outside ENS.",
+   "lim": "The record only publishes a key. ENS itself checks nothing with it.",
+   "title": "ENS app libraries: A key format that only fits today's keys"
+  },
+  "F1-T1": {
+   "t": "Avatar uploads are approved by the name owner's signature",
+   "code": "The avatar and header upload service accepts an image only with a signed message from the name's owner, checked as secp256k1 or a smart-account signature.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the private key of any account whose public key is visible, and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Upload a different avatar or header for names owned by exposed wallets.",
+   "lim": "A wallet's public key becomes public once the wallet sends a transaction or a signed message (such as an off-chain vote or a token approval). Until then, only its address is public. The address is a hash of the key, and a quantum computer cannot work back from the hash to the key. If the controller is a contract, such as a multisig or the DAO timelock, the risk moves to the keys of the people who sign for it and to any delay it enforces. The findings do not say which controllers are wallets and which are contracts.",
+   "title": "Name image and data services: Avatar uploads are approved by the name owner's signature"
+  },
+  "F1-T7": {
+   "t": "Service keys, allowed-website lists and webhook secrets",
+   "code": "The image and data services use Infura and OpenSea API keys, lists of allowed websites, and webhook secrets.",
+   "q": "It is not, for most of these. Most are shared secrets, like passwords, not key pairs or signatures.",
+   "brk": "Nothing changes for the secret itself.",
+   "now": "Anyone who sees the secret can use it today. A secret sent over a connection without quantum-safe setup could be recorded now and decrypted later.",
+   "do": "Use those services under the configured accounts.",
+   "lim": "This is mostly a security-hygiene item, not a quantum one.",
+   "title": "Name image and data services: Service keys, allowed-website lists and webhook secrets"
+  },
+  "F1-T8": {
+   "t": "Hashes, including old SHA-1",
+   "code": "Name image and data services use hash functions (mostly Keccak-256) for names, lookup keys and fingerprints, and SHA-1 for a cache tag (ETag).",
+   "q": "Barely. Grover's search, the quantum attack that looks for an input with a given hash, halves a hash's strength: Keccak-256 and SHA-256 go from 256 bits to about 128, which is still far out of reach.",
+   "brk": "Nothing practical.",
+   "now": "No report affects Keccak-256 or SHA-256, and ethereum.org recommends Keccak-256 for the future. SHA-1 is the exception: ordinary computers can already make SHA-1 collisions (1 uses here).",
+   "do": "Nothing practical.",
+   "lim": "Most of these are names and lookup keys. SHA-1 appears only in a cache tag, not a security check.",
+   "title": "Name image and data services: Hashes, including old SHA-1"
+  },
+  "F2-T7": {
+   "t": "Payment and data service keys",
+   "code": "Small web services use a MoonPay API key and signing secret (HMAC-SHA-256), an Alchemy key and a sign-in client secret.",
+   "q": "It is not, directly. This is a shared secret, like a password, not a key pair or a signature.",
+   "brk": "Nothing changes for the secret itself.",
+   "now": "Anyone who sees the secret can use it today. A secret sent over a connection without quantum-safe setup could be recorded now and decrypted later.",
+   "do": "Use those services under the configured accounts, or sign MoonPay requests.",
+   "lim": "This is a security-hygiene item, not a quantum one.",
+   "title": "Small web services: Payment and data service keys"
+  },
+  "F2-T8": {
+   "t": "Hashes",
+   "code": "Small web services use Keccak-256 for names, address checksums and call selectors.",
+   "q": "Barely. Grover's search, the quantum attack that looks for an input with a given hash, halves a hash's strength: Keccak-256 and SHA-256 go from 256 bits to about 128, which is still far out of reach.",
+   "brk": "Nothing practical.",
+   "now": "No report affects Keccak-256 or SHA-256, and ethereum.org recommends Keccak-256 for the future.",
+   "do": "Nothing practical.",
+   "lim": "Most of these are names and lookup keys, not security checks.",
+   "title": "Small web services: Hashes"
+  },
+  "F3-T1": {
+   "t": "Release workflows hold private keys that sign app releases",
+   "code": "Release workflows hold secp256k1 private keys. One signs multisig proposals to change where the portal website points (its contenthash). One signs storage receipts for Swarm, a decentralized file store.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the private key of any account whose public key is visible, and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Propose a change to where the portal points; the multisig signers would still have to approve it.",
+   "lim": "These keys sit in the workflow's secrets, so anyone who can read them can already use them today. The multisig still needs its signers.",
+   "title": "Release and automation workflows: Release workflows hold private keys that sign app releases"
+  },
+  "F3-T3": {
+   "t": "Workflow tokens for GitHub and Cloudflare",
+   "code": "Release and deploy workflows act with GitHub workflow tokens and Cloudflare deploy tokens.",
+   "q": "It is not, for most of these. Most are shared secrets, like passwords, not key pairs or signatures.",
+   "brk": "Nothing changes for the secret itself.",
+   "now": "Anyone who sees the secret can use it today. A secret sent over a connection without quantum-safe setup could be recorded now and decrypted later.",
+   "do": "Change releases or deploy changed services within the token's scope.",
+   "lim": "This is mostly a security-hygiene item, not a quantum one.",
+   "title": "Release and automation workflows: Workflow tokens for GitHub and Cloudflare"
+  },
+  "F3-T5": {
+   "t": "Portal releases are stored by their hash on Swarm",
+   "code": "Each portal release is addressed on Swarm by a Keccak-256 Merkle fingerprint.",
+   "q": "Barely. These proofs rest only on hash functions, and a quantum computer only halves a hash's strength.",
+   "brk": "Nothing practical.",
+   "now": "No report affects Keccak-256 or SHA-256, and ethereum.org recommends Keccak-256 for the future.",
+   "do": "Nothing practical.",
+   "lim": "The risk is in who can change which fingerprint the name points to; see \"release-portal.yml and deploy-docs.yml\".",
+   "title": "Release and automation workflows: Portal releases are stored by their hash on Swarm"
+  },
+  "F3-T7": {
+   "t": "Other workflow secrets",
+   "code": "Workflows use Slack webhook addresses, Cloudflare and GitHub tokens and other secrets.",
+   "q": "It is not, directly. This is a shared secret, like a password, not a key pair or a signature.",
+   "brk": "Nothing changes for the secret itself.",
+   "now": "Anyone who sees the secret can use it today. A secret sent over a connection without quantum-safe setup could be recorded now and decrypted later.",
+   "do": "Post messages or use services under the configured accounts.",
+   "lim": "This is a security-hygiene item, not a quantum one.",
+   "title": "Release and automation workflows: Other workflow secrets"
+  },
+  "F3-T8": {
+   "t": "Hashes",
+   "code": "Release and automation workflows use hash functions (mostly Keccak-256) for names, lookup keys, interface IDs and fingerprints.",
+   "q": "Barely. Grover's search, the quantum attack that looks for an input with a given hash, halves a hash's strength: Keccak-256 and SHA-256 go from 256 bits to about 128, which is still far out of reach.",
+   "brk": "Nothing practical.",
+   "now": "No report affects Keccak-256 or SHA-256, and ethereum.org recommends Keccak-256 for the future.",
+   "do": "Nothing practical.",
+   "lim": "Some of these are names and lookup keys, not security checks. Some files here show a change because the same code also checks a caller or sends a wallet transaction. That exposure is not in the hash.",
+   "title": "Release and automation workflows: Hashes"
+  },
+  "F4-T7": {
+   "t": "9 of 12 sites already use quantum-safe connection setup",
+   "code": "Of 12 public ENS websites, 9 set up their encrypted connection with a hybrid quantum-safe method (X25519 plus ML-KEM-768), 1 used a classical method only (ECDH on P-384), and 2 did not respond. The site certificates seen use classical signatures (ECDSA or RSA).",
+   "q": "A classical connection setup could be recorded today and decrypted once a quantum computer exists. Classical certificates could be forged once one exists.",
+   "brk": "Someone could decrypt recorded traffic from the one classical site, and impersonate any of the sites.",
+   "now": "No reported break. The NSA tells U.S. national security systems to move connections to TLS 1.3 with quantum-safe settings.",
+   "do": "Read recorded traffic to the classical site, or pose as an ENS website.",
+   "lim": "The hybrid sites are protected against record-now, decrypt-later. Impersonation needs a quantum computer to exist at the time.",
+   "title": "Public websites: 9 of 12 sites already use quantum-safe connection setup"
+  },
+  "F5-T2": {
+   "t": "A single owner controls each old contract",
+   "code": "Old organization-level contracts (Controllable, Ownable) give control to one owner or approved account.",
+   "q": "Ordinary Ethereum wallets sign with secp256k1, a type of elliptic-curve signature. A large enough quantum computer could work out a wallet's private key from its public key.",
+   "brk": "Someone could work out the private key of any account whose public key is visible, and act as that account.",
+   "now": "No one has reported breaking secp256k1 with ordinary computers, and ethereum.org says no publicly known AI technique breaks account signatures. The NSA lists curves like this one among the algorithms it does not approve for U.S. national security systems.",
+   "do": "Use whatever control those old contracts still have.",
+   "lim": "The findings do not say whether these contracts are still in use. The DAO acts through votes from its delegates' wallets. Those wallets wait on Ethereum (see DAO governance).",
+   "title": "Old org-level contracts: A single owner controls each old contract"
+  },
+  "F5-T8": {
+   "t": "Hashes",
+   "code": "Old org-level contracts use Keccak-256 for an interface ID.",
+   "q": "Barely. Grover's search, the quantum attack that looks for an input with a given hash, halves a hash's strength: Keccak-256 and SHA-256 go from 256 bits to about 128, which is still far out of reach.",
+   "brk": "Nothing practical.",
+   "now": "No report affects Keccak-256 or SHA-256, and ethereum.org recommends Keccak-256 for the future.",
+   "do": "Nothing practical.",
+   "lim": "Most of these are names and lookup keys, not security checks.",
+   "title": "Old org-level contracts: Hashes"
+  },
+  "C2-BN254": {
+   "t": "The Linea, Scroll and zkSync proofs ENS trusts are checked on L1 with BN254",
+   "code": "Linea, Scroll and zkSync prove their L2 state to Ethereum with zero-knowledge proofs. Their Ethereum contracts check those proofs over the BN254 curve. ENS's proof gateways for these chains start from those state roots.",
+   "q": "BN254 is a pairing curve. A large enough quantum computer breaks it, as it breaks other elliptic curves.",
+   "brk": "Someone could forge a proof that a rollup contract accepts.",
+   "now": "The Ethereum Foundation says \"BN254 should now be treated as insecure, including against classical, non-quantum attackers\" (6 December 2026).",
+   "do": "If a forged proof finalized a false state root, make ENS accept false records for names on that chain.",
+   "lim": "Each rollup can add its own checks before it accepts a state root. The findings do not show whether a forged proof alone is enough.",
+   "title": "Proof gateways: The Linea, Scroll and zkSync proofs ENS trusts are checked on L1 with BN254"
+  }
+ }
+}
